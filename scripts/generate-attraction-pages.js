@@ -141,7 +141,7 @@ function buildPage(region, data, cards) {
   const tpl = fs.readFileSync(path.join(root, "about.html"), "utf8");
   const slug = `${region.id}-attractions`;
   const url = `https://taiwanbite.com/${slug}`;
-  const title = `${data.title} · 근처 맛집까지 · 나만 알고 싶은 대만 맛집`;
+  const title = `${data.title} · 근처 맛집까지 · 나만 아는 대만맛집`;
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
@@ -176,7 +176,7 @@ ${STYLE}\n<script type="application/ld+json">${JSON.stringify(ld)}</script>`);
   <div class="policy-wrap">
     <p class="policy-updated">${region.hasPage ? `<a href="/region-${region.id}">← ${esc(region.ko)} 여행 가이드</a>` : `<a href="/">← 홈</a>`}</p>
     <h1>${esc(data.title)}</h1>
-    <p class="policy-updated">관광지 + 근처 맛집 · 나만 알고 싶은 대만 맛집</p>
+    <p class="policy-updated">관광지 + 근처 맛집 · 나만 아는 대만맛집</p>
     <p>${esc(data.intro)}</p>
     <ul class="att-toc">${toc}</ul>
     <div id="attractionsMap" data-region="${region.id}" style="height:360px;border-radius:12px;margin:20px 0 8px;"></div>

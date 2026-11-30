@@ -24,7 +24,7 @@ const {
 
 const root = path.join(__dirname, "..");
 const SITE = "https://taiwanbite.com";
-const AUTHOR_NAME = "나만 알고 싶은 대만 맛집 편집팀";
+const AUTHOR_NAME = "나만 아는 대만맛집 편집팀";
 const AUTHOR_DESCRIPTION = {
   ko: "대만에서 20년 산 현지인이 한국 여행자들의 실제 후기를 모으고 골라 정리한 대만 맛집.",
   en: "Taiwan restaurant picks gathered and curated from real reviews by Korean travelers, by a local who has lived in Taiwan for 20 years.",
@@ -177,6 +177,10 @@ function upsertJsonLd(html, slug, dates, lang = "ko") {
       ...(author.url ? { url: author.url } : { url: `${SITE}/` }),
       description,
     };
+    if (lang !== "en" && article.publisher && typeof article.publisher === "object") {
+      article.publisher.name = "나만 아는 대만맛집";
+      article.publisher.alternateName = ["나만 알고 싶은 대만 맛집"];
+    }
     article.mainEntityOfPage = `${SITE}/blog-${slug}`;
     article.inLanguage = lang === "en" ? "en" : "ko";
     return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;

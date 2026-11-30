@@ -21,7 +21,7 @@ const I18N = {
     blog_hero_sub: "교통, 선물, 맛집까지 — 대만 여행 전반에 도움되는 정보를 실제 여행자들의 경험을 바탕으로 정리해요.",
     nav_profile: "마이페이지",
     nav_community: "커뮤니티",
-    brand_name: "나만 알고 싶은 대만 맛집",
+    brand_name: "나만 아는 대만맛집",
     brand_tagline: "My Secret Taiwan Eats",
     btn_register: "맛집 등록하기",
 
@@ -36,7 +36,7 @@ const I18N = {
     footer_community: "커뮤니티",
     footer_mypage: "마이페이지",
     footer_lang: "언어",
-    footer_copyright: "© 2026 나만 알고 싶은 대만 맛집",
+    footer_copyright: "© 2026 나만 아는 대만맛집",
     footer_about: "소개",
     footer_privacy: "개인정보처리방침",
 

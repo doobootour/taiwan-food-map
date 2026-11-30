@@ -35,7 +35,7 @@
     const tag = contentByLang ? (lang === "en" ? contentByLang.tagEn : contentByLang.tagKo) : "";
     const sub = content ? content.sub : "";
 
-    document.title = lang === "en" ? `${name} in Taiwan · My Secret Taiwan Eats` : `대만 ${name} 맛집 가이드 · 나만 알고 싶은 대만 맛집`;
+    document.title = lang === "en" ? `${name} in Taiwan · My Secret Taiwan Eats` : `대만 ${name} 맛집 가이드 · 나만 아는 대만맛집`;
     const descEl = document.getElementById("pageDescription");
     if (descEl) descEl.setAttribute("content", lang === "en" ? `${name} in Taiwan — ${sub}` : `대만 ${name} 맛집 정보 — ${sub}`);
 
