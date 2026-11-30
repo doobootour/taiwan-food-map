@@ -559,7 +559,9 @@ const savedNickname = localStorage.getItem("tfm_nickname");
 if (savedNickname) nicknameInput.value = savedNickname;
 
 function updateSubmitState() {
-  submitBtn.disabled = !(pickedLatLng && selectedCat && nameInput.value.trim().length > 0);
+  // 새 등록은 구글맵 링크가 필수이고, 위치는 그 링크에서만 정한다 (지도 클릭·핀 끌기로 정하지 않음)
+  const linkOk = editingSpotId !== null || (linkInput.value.trim().length > 0 && gmapLinkInput.value.trim() === linkInput.value.trim());
+  submitBtn.disabled = !(pickedLatLng && linkOk && selectedCat && nameInput.value.trim().length > 0);
   updateDuplicateWarning();
 }
 
@@ -632,10 +634,14 @@ autofillBtn.addEventListener("click", async () => {
   const sharedName = urlMatch ? raw.replace(urlMatch[0], "").replace(/\s+/g, " ").trim() : "";
   if (urlMatch && val !== raw) gmapLinkInput.value = val;
 
+  // 링크를 다시 확인하는 동안에는 이전 위치를 지운다
+  if (editingSpotId === null) { pickedLatLng = null; clearDraftMarker(); linkInput.value = ""; updateSubmitState(); }
+
   const applyResult = (lat, lng, name) => {
     setPickedLatLng(lat, lng);
-    map.panTo([lat, lng]);
-    if (!linkInput.value.trim()) linkInput.value = val;
+    map.setView([lat, lng], Math.max(map.getZoom(), 16));
+    // 붙여 넣은 링크를 그대로 저장한다 (「구글맵에서 보기」가 그 업체 페이지를 연다)
+    linkInput.value = val;
     name = name || sharedName || null;
     if (name && !nameInput.value.trim()) nameInput.value = name;
     updateSubmitState();
@@ -664,12 +670,35 @@ autofillBtn.addEventListener("click", async () => {
     });
     const data = await res.json();
     if (!res.ok || typeof data.lat !== "number") {
-      // 좌표를 못 찾아도 가게 이름은 채워 두고, 위치만 지도에서 직접 고르게 한다
-      const fallbackName = data.name || sharedName;
-      if (fallbackName && !nameInput.value.trim()) nameInput.value = fallbackName;
-      if (!linkInput.value.trim()) linkInput.value = val;
-      updateSubmitState();
-      showToast(t("toast_link_no_coords"));
+      // 구글이 좌표를 주지 않으면(자동 요청 차단 등) 링크 속 장소명·주소로 위치를 찾는다
+      let g = null;
+      if (res.status === 422) {
+        const qs = [...new Set([...(data.addressCandidates || []), data.address, data.placeText].filter(Boolean))];
+        for (const q of qs) {
+          try {
+            const r2 = await fetch("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=tw&q=" + encodeURIComponent(q));
+            const a = await r2.json();
+            if (a && a[0]) { g = { lat: +a[0].lat, lng: +a[0].lon }; break; }
+          } catch (_) { /* next */ }
+        }
+        // 대만 안(위도 21.8~25.4, 경도 119.3~122.1)으로 범위를 한정한 두 번째 지오코더
+        for (const q of g ? [] : qs) {
+          try {
+            const r3 = await fetch("https://photon.komoot.io/api/?limit=1&bbox=119.3,21.8,122.1,25.4&q=" + encodeURIComponent(q));
+            const f = ((await r3.json()).features || [])[0];
+            if (f) { g = { lat: f.geometry.coordinates[1], lng: f.geometry.coordinates[0] }; break; }
+          } catch (_) { /* next */ }
+        }
+      }
+      if (!g) {
+        const fallbackName = data.name || sharedName;
+        if (fallbackName && !nameInput.value.trim()) nameInput.value = fallbackName;
+        updateSubmitState();
+        showToast(t("toast_link_no_coords"));
+        return;
+      }
+      applyResult(g.lat, g.lng, data.name);
+      showToast((data.name || sharedName) ? t("toast_found_loc_name") : t("toast_found_loc"));
       return;
     }
     applyResult(data.lat, data.lng, data.name);
@@ -684,6 +713,12 @@ autofillBtn.addEventListener("click", async () => {
 });
 
 // 링크를 붙여넣으면 버튼을 누르지 않아도 바로 위치/가게 이름을 채운다
+gmapLinkInput.addEventListener("input", () => {
+  // 확인한 링크와 다르게 고치면 위치를 다시 확인해야 한다
+  if (editingSpotId === null && linkInput.value && gmapLinkInput.value.trim() !== linkInput.value.trim()) {
+    pickedLatLng = null; clearDraftMarker(); linkInput.value = ""; updateSubmitState();
+  }
+});
 gmapLinkInput.addEventListener("paste", () => {
   setTimeout(() => { if (gmapLinkInput.value.trim() && !autofillBtn.disabled) autofillBtn.click(); }, 0);
 });
@@ -696,7 +731,7 @@ function setSheetMode(isEdit) {
 }
 
 function openSheet(latlng) {
-  setPickedLatLng(latlng.lat, latlng.lng);
+  if (latlng) setPickedLatLng(latlng.lat, latlng.lng);
   sheetOverlay.classList.add("open");
 }
 
@@ -708,9 +743,13 @@ function startAddFlow(latlng) {
   nameInput.value = "";
   reviewInput.value = "";
   linkInput.value = "";
+  gmapLinkInput.value = "";
   sheetCatSelect.selectedIndex = 0;
   selectedCat = null;
-  openSheet(latlng);
+  pickedLatLng = null;
+  clearDraftMarker();
+  updateSubmitState();
+  openSheet(null);
 }
 
 // 관리자 팝업의 "수정" 버튼 — 기존 값으로 시트를 채우고 수정 모드로 연다
@@ -748,8 +787,8 @@ function closeSheet() {
 document.getElementById("addFab").addEventListener("click", () => startAddFlow(map.getCenter()));
 document.getElementById("registerBtn").addEventListener("click", () => startAddFlow(map.getCenter()));
 document.getElementById("cancelBtn").addEventListener("click", closeSheet);
-// 지도를 클릭하면 (등록이든 수정이든) 현재 열려 있는 핀 위치만 옮긴다 — 모드 자체는 건드리지 않음
-map.on("click", (e) => { filterPanel.classList.remove("expanded"); openSheet(e.latlng); });
+// 지도 클릭으로는 등록 위치를 정하지 않는다 (위치는 붙여 넣은 구글맵 링크로만 정함)
+map.on("click", () => { filterPanel.classList.remove("expanded"); });
 
 // 다른 페이지의 "추가하기" 버튼에서 ?add=1 로 넘어온 경우 자동으로 등록 시트 열기
 if (initialAdd) startAddFlow(map.getCenter());

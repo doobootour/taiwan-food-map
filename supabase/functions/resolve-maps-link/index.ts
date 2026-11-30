@@ -69,7 +69,7 @@ async function get(url: string) {
   const res = await fetch(url, { redirect: "follow", headers: { "User-Agent": UA, "Accept-Language": "zh-TW,ko;q=0.8,en;q=0.6" } });
   let finalUrl = res.url || url;
   // EU 등에서 consent.google.com 으로 튕기면 continue 파라미터에 원래 주소가 들어 있다
-  if (/consent\.google\./.test(finalUrl)) {
+  if (/consent\.google\.|google\.com\/sorry\//.test(finalUrl)) {
     const cont = new URL(finalUrl).searchParams.get("continue");
     if (cont) finalUrl = cont;
   }
@@ -105,6 +105,26 @@ async function placeFromPreview(pageUrl: string): Promise<Place> {
   return { coords, name };
 }
 
+// 지오코더(OSM)가 찾기 쉬운 순서로 주소 후보를 만든다: 번지 포함 → 도로 단위까지 (구·시 단위처럼 넓은 범위는 쓰지 않는다)
+function addressCandidates(addr: string | null): string[] {
+  if (!addr) return [];
+  const out: string[] = [addr];
+  const parts = addr.split(",").map((x) => x.trim()).filter((x) => x && !/^\d{3,6}$/.test(x));
+  if (parts.length >= 2) {
+    const last = parts[parts.length - 1];
+    const num = (last.match(/^(\d+[-\d]*)\s*[號号]?$/) || [])[1];
+    const body = num ? parts.slice(0, -1) : parts;
+    const rev = body.slice().reverse();
+    if (num) out.push(`${num} ${rev.join(", ")}`);
+    out.push(rev.join(", "));
+    const norm = (x: string) => x.replace(/\bRd\b\.?/g, "Road").replace(/\bSt\b\.?/g, "Street").replace(/\bAve\b\.?/g, "Avenue").replace(/\bSec\.?\s*(\d)/g, "Section $1").replace(/\s+(District|City|Township|Dist\.?)$/i, "").trim();
+    const nr = rev.map(norm);
+    if (num) out.push(`${num} ${nr.join(", ")}`);
+    out.push(nr.join(", "));
+  }
+  return [...new Set(out)];
+}
+
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { ...corsHeaders, "Content-Type": "application/json" } });
 
@@ -115,6 +135,10 @@ Deno.serve(async (req: Request) => {
     const raw = typeof body?.url === "string" ? body.url : "";
     const url = (raw.match(/https?:\/\/\S+/) || [])[0];
     if (!url) return json({ error: "url이 필요합니다" }, 400);
+    // 구글맵 링크만 허용 (다른 주소로 요청을 보내지 않도록)
+    if (!/^https:\/\/(maps\.app\.goo\.gl|goo\.gl\/maps|(www\.)?google\.[a-z.]+\/maps|maps\.google\.[a-z.]+)\b/i.test(url)) {
+      return json({ error: "구글맵 링크만 사용할 수 있습니다" }, 400);
+    }
 
     let coords = extractLatLng(url);
     let name = nameFromUrl(url);
@@ -136,8 +160,38 @@ Deno.serve(async (req: Request) => {
       }
     }
 
-    if (!coords) return json({ error: "좌표를 찾을 수 없습니다", name, finalUrl }, 422);
-    return json({ ...coords, name, finalUrl });
+    // 구글이 자동 요청을 막으면(sorry 페이지) 링크 속 장소명·주소만 돌려주고, 브라우저가 그 주소로 위치를 찾는다
+    let placeText: string | null = null;
+    try {
+      const m = finalUrl.match(/\/maps\/place\/([^/@?]+)/);
+      if (m) { let t = m[1]; for (let i = 0; i < 3 && /%[0-9A-F]{2}/i.test(t); i++) t = decodeURIComponent(t); placeText = t.replace(/\+/g, " ").trim(); }
+    } catch { /* ignore */ }
+    // 단축 링크가 ?q=주소+가게이름&ftid=... 로 풀리는 경우 (좌표 없음)
+    let qAddr: string | null = null;
+    try {
+      if (!placeText) {
+        const q = new URL(finalUrl).searchParams.get("q");
+        if (q && !/^-?\d+\.\d+,\s*-?\d+\.\d+$/.test(q)) {
+          placeText = q.trim();
+          // "…, Zhongzheng Rd, 36號名廚鐵板燒" → 번지(號/号) 뒤의 가게 이름을 떼어 낸다
+          const mm = placeText.match(/^(.*?\d+\s*[號号])\s*(.+)$/);
+          if (mm) { qAddr = mm[1].trim(); const pn = validName(mm[2]); if (pn && !name) name = pn; }
+          else qAddr = placeText;
+        }
+      }
+    } catch { /* ignore */ }
+    if (placeText) {
+      const parts = placeText.split(",");
+      const pn = validName(parts[0]);
+      if (pn && (!name || name.includes(",") || /%[0-9A-F]{2}|\+/.test(name))) name = pn;
+    }
+    const ftid0 = (() => { try { return (decodeURIComponent(finalUrl).match(/(0x[0-9a-f]+:0x[0-9a-f]+)/i) || [])[1] || null; } catch { return null; } })();
+    if (!coords) {
+      const address = qAddr || (placeText && placeText.includes(",") ? placeText.split(",").slice(1).join(",").trim() : null);
+      return json({ error: "좌표를 찾을 수 없습니다", name, address, placeText, addressCandidates: addressCandidates(address), ftid: ftid0, finalUrl }, 422);
+    }
+    const ft = (() => { try { return (decodeURIComponent(finalUrl).match(/(0x[0-9a-f]+:0x[0-9a-f]+)/i) || [])[1] || null; } catch { return null; } })();
+    return json({ ...coords, name, finalUrl, ftid: ft });
   } catch (err) {
     return json({ error: String(err) }, 500);
   }
