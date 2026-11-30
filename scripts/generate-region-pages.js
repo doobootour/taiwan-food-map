@@ -168,7 +168,7 @@ function englishRegionPage(region, en, spots) {
 
   out = out.replace("<html lang=\"ko\">", "<html lang=\"en\">");
   out = out.replace(
-    '<title id="pageTitle">지역 가이드 · 나만 알고 싶은 대만 맛집</title>',
+    '<title id="pageTitle">지역 가이드 · 나만 아는 대만맛집</title>',
     `<title id="pageTitle">${escAttr(title)}</title>\n<link rel="canonical" href="${canonicalUrl}" />`
   );
   out = out.replace(
@@ -378,7 +378,7 @@ for (const region of REGIONS) {
   if (!content || !content.ko) continue;
   const ko = content.ko;
 
-  const title = `${region.ko} 여행 가이드 · 나만 알고 싶은 대만 맛집`;
+  const title = `${region.ko} 여행 가이드 · 나만 아는 대만맛집`;
   const description = `${region.ko} 여행 정보와 맛집 지도 — ${region.subKo}`;
   const canonicalUrl = `https://taiwanbite.com/region-${region.id}`;
   const enUrl = `https://taiwanbite.com/en/region-${region.id}`;
@@ -387,7 +387,7 @@ for (const region of REGIONS) {
   let out = template;
 
   out = out.replace(
-    '<title id="pageTitle">지역 가이드 · 나만 알고 싶은 대만 맛집</title>',
+    '<title id="pageTitle">지역 가이드 · 나만 아는 대만맛집</title>',
     `<title id="pageTitle">${escAttr(title)}</title>\n<link rel="canonical" href="${canonicalUrl}" />`
   );
   out = out.replace(

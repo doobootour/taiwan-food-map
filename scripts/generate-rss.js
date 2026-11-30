@@ -8,7 +8,7 @@ const { loadFileHistory, blogDates } = require("./lib/git-dates");
 
 const root = path.join(__dirname, "..");
 const SITE = "https://taiwanbite.com";
-const RSS_LINK = '<link rel="alternate" type="application/rss+xml" title="나만 알고 싶은 대만 맛집 블로그" href="/rss.xml" />\n';
+const RSS_LINK = '<link rel="alternate" type="application/rss+xml" title="나만 아는 대만맛집 블로그" href="/rss.xml" />\n';
 
 function loadGlobals(files) {
   const code = files
@@ -79,7 +79,7 @@ const itemXml = items.map(item => `    <item>
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>나만 알고 싶은 대만 맛집 블로그</title>
+    <title>나만 아는 대만맛집 블로그</title>
     <link>${SITE}/blog</link>
     <description>대만 여행 맛집·일정 가이드. 타이베이와 다른 도시의 먹을 곳과 동선을 정리합니다.</description>
     <language>ko</language>

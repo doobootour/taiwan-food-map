@@ -27,7 +27,7 @@
       return;
     }
     post = data;
-    document.getElementById("pageTitle").textContent = `${post.title} · 나만 알고 싶은 대만 맛집`;
+    document.getElementById("pageTitle").textContent = `${post.title} · 나만 아는 대만맛집`;
 
     postCard.innerHTML = `
       <span class="board-cat-tag">${boardCatLabel(post.category)}</span>

@@ -136,7 +136,7 @@ function englishCategoryPage(category, content, spots) {
 
   out = out.replace("<html lang=\"ko\">", "<html lang=\"en\">");
   out = out.replace(
-    '<title id="pageTitle">카테고리 가이드 · 나만 알고 싶은 대만 맛집</title>',
+    '<title id="pageTitle">카테고리 가이드 · 나만 아는 대만맛집</title>',
     `<title id="pageTitle">${escAttr(title)}</title>\n<link rel="canonical" href="${canonicalUrl}" />`
   );
   out = out.replace(
@@ -262,7 +262,7 @@ for (const category of CATEGORIES) {
   if (!content || !content.ko) continue;
   const ko = content.ko;
 
-  const title = `대만 ${category.ko} 맛집 가이드 · 나만 알고 싶은 대만 맛집`;
+  const title = `대만 ${category.ko} 맛집 가이드 · 나만 아는 대만맛집`;
   const description = `대만 ${category.ko} 맛집 정보 — ${ko.sub}`;
   const canonicalUrl = `https://taiwanbite.com/category-${category.id}`;
   const enUrl = `https://taiwanbite.com/en/category-${category.id}`;
@@ -272,7 +272,7 @@ for (const category of CATEGORIES) {
   let out = template;
 
   out = out.replace(
-    '<title id="pageTitle">카테고리 가이드 · 나만 알고 싶은 대만 맛집</title>',
+    '<title id="pageTitle">카테고리 가이드 · 나만 아는 대만맛집</title>',
     `<title id="pageTitle">${escAttr(title)}</title>\n<link rel="canonical" href="${canonicalUrl}" />`
   );
   out = out.replace(

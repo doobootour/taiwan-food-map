@@ -1,4 +1,4 @@
-# 나만 알고 싶은 대만 맛집 · My Secret Taiwan Eats
+# 나만 아는 대만맛집 · My Secret Taiwan Eats
 
 대만 여행을 계획 중인 2030 여성을 타겟으로 한 "Golden Hour Taipei" 톤의 프리미엄 대만 맛집 지도 웹앱.
 한국 여행자들의 실제 후기를 모아 고른 32개 카테고리 맛집 지도입니다.

@@ -35,7 +35,7 @@
     const sub = lang === "en" ? region.subEn : region.subKo;
     const content = contentByLang && (contentByLang[lang] || contentByLang.ko);
 
-    document.title = lang === "en" ? `${name} Travel Guide · My Secret Taiwan Eats` : `${name} 여행 가이드 · 나만 알고 싶은 대만 맛집`;
+    document.title = lang === "en" ? `${name} Travel Guide · My Secret Taiwan Eats` : `${name} 여행 가이드 · 나만 아는 대만맛집`;
     const descEl = document.getElementById("pageDescription");
     if (descEl) descEl.setAttribute("content", lang === "en" ? `${name} travel guide and food map — ${sub}` : `${name} 여행 정보와 맛집 지도 — ${sub}`);
 

@@ -147,9 +147,9 @@
   }
 
   function updateListSeo(lang, current) {
-    const baseTitleKo = "블로그 · 나만 알고 싶은 대만 맛집";
+    const baseTitleKo = "블로그 · 나만 아는 대만맛집";
     const baseTitleEn = "Blog · My Secret Taiwan Eats";
-    const baseDescKo = "교통, 선물, 맛집까지 — 대만 여행 전반에 도움되는 정보를 담은 나만 알고 싶은 대만 맛집 블로그.";
+    const baseDescKo = "교통, 선물, 맛집까지 — 대만 여행 전반에 도움되는 정보를 담은 나만 아는 대만맛집 블로그.";
     const baseDescEn = "Transportation, souvenirs, restaurants, and more — practical Taiwan travel guides from My Secret Taiwan Eats.";
     const pageSuffixKo = current > 1 ? ` - ${current}페이지` : "";
     const pageSuffixEn = current > 1 ? ` - Page ${current}` : "";

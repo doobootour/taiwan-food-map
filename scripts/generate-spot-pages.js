@@ -137,7 +137,7 @@ function pageShell({ title, description, canonicalPath, ogImage, ldJson, activeN
 <meta name="description" content="${escapeHtml(description)}" />
 ${robots ? `<meta name="robots" content="${robots}" />\n` : ""}<meta property="og:type" content="article" />
 <meta property="og:url" content="${canonicalUrl}" />
-<meta property="og:site_name" content="나만 알고 싶은 대만 맛집" />
+<meta property="og:site_name" content="나만 아는 대만맛집" />
 <meta property="og:locale" content="ko_KR" />
 <meta property="og:title" content="${escapeHtml(title)}" />
 <meta property="og:description" content="${escapeHtml(description)}" />
@@ -158,8 +158,8 @@ ${robots ? `<meta name="robots" content="${robots}" />\n` : ""}<meta property="o
 <header id="site-header">
   <div class="wrap">
     <a href="/" class="brand">
-      <img class="mark" src="assets/images/logo.webp" data-i18n-alt="brand_name" alt="나만 알고 싶은 대만 맛집" />
-      <div class="name"><span data-i18n="brand_name">나만 알고 싶은 대만 맛집</span><small data-i18n="brand_tagline">My Secret Taiwan Eats</small></div>
+      <img class="mark" src="assets/images/logo.webp" data-i18n-alt="brand_name" alt="나만 아는 대만맛집" />
+      <div class="name"><span data-i18n="brand_name">나만 아는 대만맛집</span><small data-i18n="brand_tagline">My Secret Taiwan Eats</small></div>
     </a>
 
     <nav id="site-nav">
@@ -193,8 +193,8 @@ ${bodyHtml}
     <div class="footer-grid">
       <div>
         <div class="brand">
-          <img class="mark" src="assets/images/logo.webp" data-i18n-alt="brand_name" alt="나만 알고 싶은 대만 맛집" />
-          <div class="name"><span data-i18n="brand_name">나만 알고 싶은 대만 맛집</span><small data-i18n="brand_tagline">My Secret Taiwan Eats</small></div>
+          <img class="mark" src="assets/images/logo.webp" data-i18n-alt="brand_name" alt="나만 아는 대만맛집" />
+          <div class="name"><span data-i18n="brand_name">나만 아는 대만맛집</span><small data-i18n="brand_tagline">My Secret Taiwan Eats</small></div>
         </div>
         <p class="desc" data-i18n="footer_desc">한국 여행자들의 실제 후기를 모아 고른 대만 맛집 지도. 함께 만들어가는 진짜 로컬 가이드입니다.</p>
       </div>
@@ -225,7 +225,7 @@ ${bodyHtml}
       </div>
     </div>
     <div class="footer-bottom">
-      <span data-i18n="footer_copyright">© 2026 나만 알고 싶은 대만 맛집</span>
+      <span data-i18n="footer_copyright">© 2026 나만 아는 대만맛집</span>
       <span>Made for travelers, by travelers</span>
     </div>
   </div>
@@ -309,7 +309,7 @@ function buildSpotPage(spot, region, category, siblingPick, hasCombo) {
   const enrich = ENRICH_BY_ID[String(spot.id)] || null;
   const slug = slugForSpot(spot);
   const name = spot.name || `${region.ko} ${category.ko} 맛집`;
-  const title = `${name} · ${region.ko} ${category.ko} 맛집 · 나만 알고 싶은 대만 맛집`;
+  const title = `${name} · ${region.ko} ${category.ko} 맛집 · 나만 아는 대만맛집`;
   const reviewSnippet = spot.review && spot.review.trim() ? spot.review.trim() : "";
   const description = enrich && enrich.intro
     ? `${enrich.intro}`.slice(0, 110)
@@ -428,7 +428,7 @@ ${ctaBandHtml()}`;
 /* ===================== 지역 × 메뉴 조합 페이지 ===================== */
 function buildComboPage(region, category, spots) {
   const slug = comboSlug(region.id, category.id);
-  const title = `${region.ko} ${category.ko} 맛집 · 나만 알고 싶은 대만 맛집`;
+  const title = `${region.ko} ${category.ko} 맛집 · 나만 아는 대만맛집`;
   const regionIntro = (REGION_CONTENT[region.id] && REGION_CONTENT[region.id].ko && REGION_CONTENT[region.id].ko.intro) || "";
   const categoryIntro = (CATEGORY_CONTENT[category.id] && CATEGORY_CONTENT[category.id].ko && CATEGORY_CONTENT[category.id].ko.intro) || "";
   const description = `여행자들이 직접 등록한 ${region.ko}의 ${category.ko} 맛집 ${spots.length}곳. 위치, 구글맵 링크와 함께 한눈에 모아봤어요.`;

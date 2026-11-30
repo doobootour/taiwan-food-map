@@ -126,7 +126,7 @@ function bakeEnglishCopy(html, dict) {
   });
   out = out.replace('aria-label="메뉴"', 'aria-label="Menu"');
   out = out.replace(
-    '<meta property="og:site_name" content="나만 알고 싶은 대만 맛집" />',
+    '<meta property="og:site_name" content="나만 아는 대만맛집" />',
     `<meta property="og:site_name" content="${SITE_NAME_EN}" />`
   );
   return out;
