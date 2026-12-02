@@ -105,7 +105,6 @@ const AD_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS
           <textarea class="reply-input" placeholder="답변을 입력하세요 (예약 가능 여부, 안내 등)" maxlength="5000"></textarea>
           <div style="margin-top:8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
             <button class="ad-btn primary" data-reply-btn>답변 등록</button>
-            <span class="ad-hint">등록하면 신청자 이메일과 내 이메일(doobootour)로 답변이 발송돼요.</span>
           </div>
         </div>
       </div>`;
