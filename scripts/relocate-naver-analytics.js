@@ -21,7 +21,11 @@ function relocate(html) {
   return { html: without.replace("</body>", block + "</body>"), status: "moved" };
 }
 
-const files = fs.readdirSync(root).filter(name => name.endsWith(".html"));
+// Private noindex admin pages should not get public analytics, so they are
+// left out of this check rather than treated as a missing-snippet failure.
+const SKIP = new Set(["reservation-admin.html"]);
+
+const files = fs.readdirSync(root).filter(name => name.endsWith(".html") && !SKIP.has(name));
 const counts = { moved: 0, already: 0, missing: 0, "no-body": 0 };
 const problems = [];
 
