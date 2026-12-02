@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow, noarchive" />
+<meta name="theme-color" content="#c2703f" />
+<link rel="icon" type="image/png" href="assets/favicon.png" />
+<title>관리자 | 나만 아는 대만맛집</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/styles.css?v=1793710000" />
+<style>
+  body { background: var(--surface-alt, #faf6f1); }
+  .ad-top { background: var(--surface); border-bottom: 1px solid var(--border-soft); }
+  .ad-top-in { max-width: 860px; margin: 0 auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .ad-brand { font-weight: 700; color: var(--ink); text-decoration: none; font-size: 15px; }
+  .ad-wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 80px; }
+  .hidden { display: none !important; }
+  .ad-login { max-width: 420px; margin: 40px auto; background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--radius-md); padding: 28px 24px; box-shadow: var(--shadow-sm); display: grid; gap: 14px; }
+  .ad-login h1, .ad-toolbar h1 { font-size: 22px; font-weight: 700; margin: 0; }
+  .ad-login p { margin: 0; font-size: 14px; color: var(--ink-soft); line-height: 1.7; }
+  .ad-input, .ad-item textarea { width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: var(--bg, #fff); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px 14px; -webkit-appearance: none; appearance: none; box-sizing: border-box; }
+  .ad-item textarea { min-height: 100px; resize: vertical; }
+  .ad-input:focus, .ad-item textarea:focus { outline: none; border-color: var(--terracotta); box-shadow: 0 0 0 3px var(--terracotta-tint); }
+  .ad-err { color: #c0392b; font-size: 13px; font-weight: 600; min-height: 1.2em; }
+  .ad-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+  .ad-toolbar .btns { display: flex; gap: 8px; }
+  .ad-btn { font: inherit; font-size: 14px; font-weight: 700; padding: 10px 18px; border-radius: var(--radius-full); border: 1px solid var(--border); background: var(--surface); color: var(--ink); cursor: pointer; }
+  .ad-btn.primary { background: var(--terracotta); border-color: var(--terracotta); color: #fff; }
+  .ad-btn:disabled { opacity: .55; cursor: default; }
+  .ad-tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+  .ad-tabs button { font: inherit; font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: var(--radius-full); border: 1px solid var(--border-soft); background: var(--surface); color: var(--ink-soft); cursor: pointer; }
+  .ad-tabs button.on { background: var(--terracotta); border-color: var(--terracotta); color: #fff; }
+  .ad-item { background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--radius-md); padding: 18px 20px; box-shadow: var(--shadow-sm); margin-bottom: 14px; display: grid; gap: 10px; }
+  .ad-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .ad-title { font-size: 16px; font-weight: 700; color: var(--ink); word-break: break-word; }
+  .ad-sub { font-size: 13px; color: var(--ink-soft); line-height: 1.65; word-break: break-word; }
+  .ad-pill { flex: 0 0 auto; font-size: 11.5px; font-weight: 700; padding: 5px 11px; border-radius: var(--radius-full); white-space: nowrap; }
+  .ad-pill.pending { background: var(--gold-tint); color: var(--ink); }
+  .ad-pill.answered { background: var(--terracotta-tint); color: var(--terracotta-dark); }
+  .ad-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; font-size: 13.5px; }
+  .ad-grid .k { color: var(--ink-faint); font-weight: 600; margin-right: 6px; }
+  .ad-grid .v { color: var(--ink); word-break: break-all; }
+  .ad-note { font-size: 13.5px; line-height: 1.7; word-break: break-word; }
+  .ad-msg { font-size: 14px; line-height: 1.75; color: var(--ink); border-left: 3px solid var(--terracotta); background: var(--surface-alt); padding: 10px 14px; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; word-break: break-word; }
+  .ad-msg.cust { border-left-color: var(--border); }
+  .ad-msg .lb { display: block; font-size: 12px; font-weight: 700; color: var(--ink-faint); margin-bottom: 3px; }
+  .ad-hint { font-size: 12.5px; color: var(--ink-faint); line-height: 1.6; }
+  .ad-empty { text-align: center; color: var(--ink-faint); padding: 40px 0; }
+  @media (max-width: 600px) { .ad-grid { grid-template-columns: 1fr; } .ad-item { padding: 16px; } }
+</style>
+</head>
+<body>
+<div class="ad-top"><div class="ad-top-in">
+  <a href="/" class="ad-brand">나만 아는 대만맛집 · 관리자</a>
+  <a href="/" class="ad-btn" style="text-decoration:none;">사이트로</a>
+</div></div>
+
+<main class="ad-wrap">
+  <section id="login-view" class="ad-login">
+    <h1>관리자 로그인</h1>
+    <p>예약 신청 확인 및 답변은 비밀번호 확인 후 이용할 수 있어요.</p>
+    <form id="login-form" style="display:grid;gap:12px;">
+      <label for="login-password" style="font-weight:700;font-size:14px;">관리자 비밀번호</label>
+      <input class="ad-input" type="password" id="login-password" autocomplete="current-password" required />
+      <div class="ad-err" id="login-error"></div>
+      <button type="submit" class="ad-btn primary">로그인</button>
+    </form>
+  </section>
+
+  <section id="panel-view" class="hidden">
+    <div class="ad-toolbar">
+      <h1>예약 신청 관리</h1>
+      <div class="btns">
+        <button class="ad-btn" id="refresh-btn">새로고침</button>
+        <button class="ad-btn" id="logout-btn">로그아웃</button>
+      </div>
+    </div>
+    <div class="ad-tabs" id="ad-tabs"></div>
+    <div id="admin-list"></div>
+  </section>
+</main>
+
+<script src="js/reservation-admin.js"></script>
+</body>
+</html>
