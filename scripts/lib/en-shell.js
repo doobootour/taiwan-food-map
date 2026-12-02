@@ -53,9 +53,9 @@ function applyLangSwitcher(html, koHref, enHref, activeLang) {
 function englishSiteNav(html, active) {
   const items = [
     ["home", "/en", "nav_home", "Home"],
+    ["map", "/map", "nav_map", "View Map"],
     ["categories", "/en#categories", "nav_categories", "Find Spots"],
     ["regions", "/en#regions", "nav_regions", "Explore by Region"],
-    ["map", "/map", "nav_map", "View Map"],
     ["blog", "/en/blog", "nav_blog", "Blog"],
   ];
   const links = items.map(([id, href, key, label]) => {
