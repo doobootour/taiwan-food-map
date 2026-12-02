@@ -11,6 +11,7 @@ on:
     paths:
       - "blog-*.html"
       - "js/blog-content.js"
+  workflow_dispatch: {}
 
 permissions:
   contents: write
