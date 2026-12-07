@@ -202,35 +202,110 @@ function googleMapsLinkLabel(spot, lang) {
   return useEn ? "View location" : "위치 보기";
 }
 
+// Mask a cafe poster ID for the ticker: first 3 characters + ***.
+// The database trigger also stores poster_id already masked, so this is idempotent.
+function maskPosterId(raw) {
+  if (typeof raw !== "string") return "";
+  const trimmed = raw.trim();
+  if (!trimmed) return "";
+  return [...trimmed].slice(0, 3).join("") + "***";
+}
+function josaEulReul(word) {
+  if (!word) return "를";
+  const c = word.charCodeAt(word.length - 1);
+  return (c >= 0xAC00 && c <= 0xD7A3 && (c - 0xAC00) % 28) ? "을" : "를";
+}
+function regionLabel(id, lang) {
+  const r = (typeof REGIONS !== "undefined" ? REGIONS : []).find(x => x.id === id);
+  return r ? (lang === "en" ? r.en : r.ko) : (id || "");
+}
+function categoryLabel(id, lang) {
+  const c = (typeof CATEGORIES !== "undefined" ? CATEGORIES : []).find(x => x.id === id);
+  return c ? (lang === "en" ? c.en : c.ko) : (id || "");
+}
+
+// Show the worldmatjip-style rotating ticker when at least 5 places have a real
+// poster_id (Naver cafe ID). Until then, do not invent IDs — fall back to
+// "최근 등록된 맛집" lines so the bar still shows that new spots are being added.
+const POSTER_ID_BANNER_MIN = 5;
+
+function startBannerRotation(msgsEl) {
+  const ms = [...msgsEl.children];
+  if (ms.length < 2) return;
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let k = 0;
+  setInterval(() => {
+    ms[k].classList.remove("on");
+    ms[k].classList.add("off");
+    const pk = k;
+    setTimeout(() => ms[pk].classList.remove("off"), 700);
+    k = (k + 1) % ms.length;
+    ms[k].classList.add("on");
+  }, 3500);
+}
+
+function showRecentBanner(banner, msgsEl, html) {
+  if (!html) return;
+  msgsEl.innerHTML = html;
+  banner.hidden = false;
+  banner.style.display = "flex";
+  startBannerRotation(msgsEl);
+}
+
+function sharerMessage(row, i, lang) {
+  const who = escapeHtml(maskPosterId(row.poster_id));
+  const region = escapeHtml(regionLabel(row.region, lang));
+  const cat = escapeHtml(categoryLabel(row.category, lang));
+  const on = i ? "" : "on";
+  if (lang === "en") {
+    return `<div class="rb-msg ${on}"><b>${who}</b> found a ${region} ${cat} spot! 🎉</div>`;
+  }
+  const place = `${region} ${cat} 맛집`.trim();
+  return `<div class="rb-msg ${on}"><b>${who}</b> 님이 ${place}${josaEulReul(place)} 발견했어요! 🎉</div>`;
+}
+
+function recentPlaceMessage(row, i, lang) {
+  const region = escapeHtml(regionLabel(row.region, lang));
+  const cat = escapeHtml(categoryLabel(row.category, lang));
+  const name = escapeHtml(row.name || "");
+  const on = i ? "" : "on";
+  if (lang === "en") {
+    return `<div class="rb-msg ${on}">Recently added: ${region} ${cat} · ${name}</div>`;
+  }
+  return `<div class="rb-msg ${on}">최근 등록된 맛집 — ${region} ${cat} ${name}</div>`;
+}
+
 async function loadRecentContributors() {
   const banner = document.getElementById("recentBanner");
-  const trackEl = document.getElementById("recentBannerNames");
-  if (!banner || typeof sb === "undefined") return;
-  // Latest visible row per nickname (view is read-only, hidden=false). Sort by that time, max 8.
-  const { data, error } = await sb.from("eats_recent_contributors").select("nickname, region, created_at").order("created_at", { ascending: false }).limit(8);
-  if (error || !data) return;
+  const msgsEl = document.getElementById("recentBannerMsgs");
+  if (!banner || !msgsEl || typeof sb === "undefined") return;
   const lang = getLang();
-  const seen = new Set();
-  const items = [];
-  for (const row of data) {
-    if (row.nickname && !seen.has(row.nickname)) {
-      seen.add(row.nickname);
-      const region = REGIONS.find(r => r.id === row.region);
-      items.push({ nickname: row.nickname, regionName: region ? (lang === "en" ? region.en : region.ko) : "" });
-    }
-    if (items.length >= 8) break;
+
+  let sharers = [];
+  const { data: posterRows, error: posterErr } = await sb
+    .from("eats")
+    .select("poster_id, name, category, region, created_at")
+    .not("poster_id", "is", null)
+    .eq("hidden", false)
+    .order("created_at", { ascending: false })
+    .limit(15);
+  if (!posterErr && posterRows) {
+    sharers = posterRows.filter(s => maskPosterId(s.poster_id));
   }
-  if (!items.length) return;
-  const chipsHtml = items.map(it => `<span class="name-chip">${escapeHtml(it.nickname)}${it.regionName ? ` · ${escapeHtml(it.regionName)}` : ''}</span>`).join("");
-  // 끊김 없이 무한 루프되도록 목록을 두 번 이어붙인다
-  trackEl.innerHTML = chipsHtml + chipsHtml;
-  banner.style.display = "flex";
-  // 항목이 적어 트랙이 짧을 때도 체감 속도가 일정하도록, 고정 시간이 아니라
-  // 실제 폭(px)에 맞춰 애니메이션 지속 시간을 계산한다
-  const RB_SPEED_PX_PER_SEC = 45;
-  const halfWidth = trackEl.scrollWidth / 2;
-  const duration = Math.min(30, Math.max(6, halfWidth / RB_SPEED_PX_PER_SEC));
-  trackEl.style.animationDuration = `${duration}s`;
+
+  if (sharers.length >= POSTER_ID_BANNER_MIN) {
+    showRecentBanner(banner, msgsEl, sharers.map((s, i) => sharerMessage(s, i, lang)).join(""));
+    return;
+  }
+
+  const { data: recent, error } = await sb
+    .from("eats")
+    .select("name, category, region, created_at")
+    .eq("hidden", false)
+    .order("created_at", { ascending: false })
+    .limit(15);
+  if (error || !recent || !recent.length) return;
+  showRecentBanner(banner, msgsEl, recent.map((s, i) => recentPlaceMessage(s, i, lang)).join(""));
 }
 loadRecentContributors();
 
