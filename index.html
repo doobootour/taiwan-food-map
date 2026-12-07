@@ -111,12 +111,10 @@
 
   <!-- ================= RECENT CONTRIBUTORS BANNER ================= -->
   <div class="recent-banner-wrap">
-    <div class="recent-banner reveal" id="recentBanner" style="display:none;">
-      <span class="rb-emoji">🎉</span>
-      <span class="rb-label" data-i18n="recent_contributors_label">최근 맛집을 공유해준 여행자</span>
-      <div class="rb-marquee">
-        <div class="rb-track" id="recentBannerNames"></div>
-      </div>
+    <div class="recent-banner reveal" id="recentBanner" style="display:none;" hidden>
+      <span class="rb-emoji" aria-hidden="true">🎉</span>
+      <span class="rb-label" data-i18n="recent_contributors_label">최근 맛집을 공유한 여행자</span>
+      <div class="rb-msgs" id="recentBannerMsgs"></div>
     </div>
   </div>
 

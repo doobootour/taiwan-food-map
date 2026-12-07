@@ -66,7 +66,7 @@ const I18N = {
     map_search_no_results: "일치하는 맛집이 없어요",
     map_search_more: "그 외 {n}곳 더 있음 — 카테고리를 넓혀보세요",
 
-    recent_contributors_label: "최근 맛집을 공유해준 여행자",
+    recent_contributors_label: "최근 맛집을 공유한 여행자",
 
     sec_regions_title: "지역별 대만 맛집 추천",
     sec_regions_desc: "대만은 지역마다 다른 매력의 로컬 푸드가 있어요. 여행 동선에 맞춰 골라보세요.",
