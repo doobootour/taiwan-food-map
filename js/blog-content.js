@@ -19,6 +19,25 @@
 
 const BLOG_LIST = [
   {
+    "slug": "kaohsiung-eda-theme-park-ticket-zuoying-eats",
+    "image": "assets/images/attractions/kaohsiung/e-da-theme-park.webp",
+    "regions": [
+      "kaohsiung"
+    ],
+    "ko": {
+      "eyebrow": "가오슝 여행 가이드 · 볼거리·먹거리",
+      "title": "이다(E-DA) 테마파크 입장권, 오가는 길 쭤잉에선 뭘 먹을까?",
+      "desc": "가오슝 이다(E-DA) 테마파크는 어떤 곳인지, 세 구역과 고속철 쭤잉역에서 가는 버스, 오가는 길에 들르기 좋은 쭤잉역 근처 지도 속 맛집을 정리했어요.",
+      "meta": "가오슝 · 볼거리·먹거리"
+    },
+    "en": {
+      "eyebrow": "Kaohsiung Travel Guide · Sights & Food",
+      "title": "E-DA Theme Park Tickets: What to Eat in Zuoying on the Way",
+      "desc": "What Kaohsiung's E-DA Theme Park is, its three zones, buses from THSR Zuoying Station, and restaurants from our map near Zuoying Station for the trip there or back.",
+      "meta": "Kaohsiung · Sights & Food"
+    }
+  },
+  {
     "slug": "taichung-lihpao-land-ticket-houli-eats",
     "image": "assets/images/attractions/taichung/lihpao-land.webp",
     "regions": [
@@ -2093,6 +2112,271 @@ const BLOG_LIST = [
 ];
 
 const BLOG_POSTS = {
+  "kaohsiung-eda-theme-park-ticket-zuoying-eats": {
+    "heroImage": "assets/images/attractions/kaohsiung/e-da-theme-park.webp",
+    "ko": {
+      "pageTitle": "이다(E-DA) 테마파크 입장권·쭤잉 근처 맛집 — 가오슝 · 나만 알고 싶은 대만 맛집",
+      "metaDescription": "가오슝 이다(E-DA) 테마파크는 어떤 곳인지, 세 구역과 고속철 쭤잉역에서 가는 버스, 오가는 길에 들르기 좋은 쭤잉역 근처 지도 속 맛집을 정리했어요.",
+      "ogTitle": "이다(E-DA) 테마파크 입장권, 오가는 길 쭤잉에선 뭘 먹을까?",
+      "eyebrow": "가오슝 여행 가이드 · 볼거리·먹거리",
+      "title": "이다(E-DA) 테마파크 입장권, 오가는 길 쭤잉에선 뭘 먹을까?",
+      "dek": "그리스 마을 콘셉트 놀이공원에 가기 전에, 버스가 출발하는 고속철 쭤잉역 근처 맛집을 챙겨보세요.",
+      "metaAuthor": "나만 알고 싶은 대만 맛집 편집팀",
+      "metaTopic": "가오슝 · 볼거리·먹거리",
+      "intro": "이다(E-DA) 테마파크(義大遊樂世界)는 가오슝 다수구(大樹區)에 있는 그리스 콘셉트 놀이공원이에요. 지도에는 공원 근처에 등록된 식당이 없어서, 버스가 출발하는 고속철 쭤잉(左營)역 쪽에서 먹는 동선을 정리했어요. 交通部觀光署와 義大遊樂世界 공식 자료를 바탕으로 2026년 10월 기준으로 정리했어요.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "01 · 이다 테마파크는 어떤 곳일까"
+        },
+        {
+          "type": "p",
+          "html": "'아시아 유일의 그리스 테마 놀이공원'으로 소개되는 곳이에요. 공원은 세 구역으로 나뉘어 있어요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/attractions/kaohsiung/e-da-theme-park.webp",
+          "caption": "이다 테마파크의 모노레일이에요(사진: SSR2000 / Wikimedia Commons, CC BY-SA 3.0, 2014년 2월)."
+        },
+        {
+          "type": "h2",
+          "text": "02 · 세 구역"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "✓",
+              "b": "衛城",
+              "desc": "공원의 세 구역 가운데 하나예요."
+            },
+            {
+              "mark": "✓",
+              "b": "聖托里尼山城",
+              "desc": "산토리니 언덕 마을을 테마로 한 구역이에요."
+            },
+            {
+              "mark": "✓",
+              "b": "特洛伊城堡",
+              "desc": "대만 최대 규모의 실내 키즈 놀이관이에요."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "03 · 가는 법"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "고속철 쭤잉역에서",
+              "desc": "2번 출구 5번 승강장에서 義大客運 버스를 타요."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F3911-e-da-theme-park-ticket-kaohsiung%2F\" target=\"_blank\" rel=\"sponsored noopener\">클룩에서 이다 테마파크 입장권 보기 →</a>"
+        },
+        {
+          "type": "h2",
+          "text": "04 · 오가는 길 쭤잉역 근처 맛집"
+        },
+        {
+          "type": "p",
+          "html": "공원 근처에는 지도에 등록된 식당이 없어요. 고속철 쭤잉역 바로 옆에 카페 한 곳이 있고, 나머지는 2.4~3.2km 떨어져 있어요. 아래 거리는 고속철 쭤잉역에서 잰 직선거리예요."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "<a href=\"/kaohsiung-cafe-cafe-enoughsaid-957\">忘言咖啡 Cafe Enoughsaid</a> · 카페 · 남서쪽 약 0.3km",
+              "desc": "지도 메모: 쭤잉역 근처의 조용한 드립커피 카페로, 원두 종류가 다양하고 직원이 친절하다."
+            },
+            {
+              "mark": "2",
+              "b": "<a href=\"/kaohsiung-bbq-672\">帕里巴黎自助餐</a> · BBQ · 남쪽 약 2.4km",
+              "desc": "지도 메모: 고기 종류 맛있고 한 번쯤 가볼 만함."
+            },
+            {
+              "mark": "3",
+              "b": "<a href=\"/kaohsiung-cafe-mini-d-coffee-778\">MINI.D COFFEE</a> · 카페 · 남쪽 약 2.5km",
+              "desc": "지도에 카페(으)로 등록된 곳이에요."
+            },
+            {
+              "mark": "4",
+              "b": "<a href=\"/kaohsiung-cafe-741\">신촨 원앙 밀크티</a> · 카페 · 남쪽 약 2.5km",
+              "desc": "지도 메모: 홍차가 얼음이 녹으면서 적당히 달달해 괜찮았다고 평가함."
+            },
+            {
+              "mark": "5",
+              "b": "<a href=\"/kaohsiung-street_food-740\">천사지파이 루이펑점</a> · 노점 · 남쪽 약 2.5km",
+              "desc": "지도 메모: 타이베이의 핫스타보다 이곳이 더 맛있는 것 같고, 지파이와 맥주 조합이 좋다고 평가함."
+            },
+            {
+              "mark": "6",
+              "b": "<a href=\"/kaohsiung-bakery-812\">갑백이</a> · 베이커리 · 남쪽 약 2.6km",
+              "desc": "지도 메모: 흑당 용안 컵케이크가 달콤해서 아껴 먹게 되는 과자집이다."
+            },
+            {
+              "mark": "7",
+              "b": "<a href=\"/kaohsiung-goose-115-765\">115港式燒臘</a> · 거위 · 남서쪽 약 3.2km",
+              "desc": "지도 메모: 줄이 길 정도로 매우 많이 엄청 맛있었고, 오리고기 차슈도 아주 친절하고 좋았다고 함."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "가게마다 쉬는 날과 영업시간이 다르니 방문 전 구글맵에 등록된 영업시간을 확인하세요."
+        },
+        {
+          "type": "note",
+          "text": "이 글은 交通部觀光署의 義大遊樂世界 안내와 義大遊樂世界 공식 사이트의 교통 안내를 바탕으로 2026년 10월 기준으로 정리했습니다. 운영 시간과 요금은 공식 사이트에서 확인하세요. 맛집 거리는 지도에 등록된 좌표로 잰 직선거리예요. 사진: SSR2000, Wikimedia Commons, CC BY-SA 3.0."
+        },
+        {
+          "type": "cta",
+          "title": "지도에서 가오슝 맛집도 확인해보세요",
+          "desc": "놀이공원 일정 앞뒤로 들를 가오슝 맛집을 지도에서 함께 찜해두세요.",
+          "btn": "지도 열기 →",
+          "href": "/map?region=kaohsiung"
+        }
+      ]
+    },
+    "en": {
+      "pageTitle": "E-DA Theme Park Tickets & Zuoying Eats — Kaohsiung · My Secret Taiwan Eats",
+      "metaDescription": "What Kaohsiung's E-DA Theme Park is, its three zones, buses from THSR Zuoying Station, and restaurants from our map near Zuoying Station for the trip there or back.",
+      "ogTitle": "E-DA Theme Park Tickets: What to Eat in Zuoying on the Way",
+      "eyebrow": "Kaohsiung Travel Guide · Sights & Food",
+      "title": "E-DA Theme Park Tickets: What to Eat in Zuoying on the Way",
+      "dek": "Before visiting the Greek village-themed park, check restaurants near THSR Zuoying Station, where the bus departs.",
+      "metaAuthor": "My Secret Taiwan Eats Editorial",
+      "metaTopic": "Kaohsiung · Sights & Food",
+      "intro": "E-DA Theme Park (義大遊樂世界) is a Greek-themed amusement park in Dashu District (大樹區), Kaohsiung. Our map has no restaurants near the park, so we've laid out a route for eating near THSR Zuoying (左營) Station, where the bus departs. Based on 交通部觀光署 and official 義大遊樂世界 information, as of October 2026.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "01 · What Is E-DA Theme Park?"
+        },
+        {
+          "type": "p",
+          "html": "It's presented as 'Asia's only Greek-themed amusement park'. The park is divided into three zones."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/attractions/kaohsiung/e-da-theme-park.webp",
+          "caption": "The monorail at E-DA Theme Park (photo: SSR2000 / Wikimedia Commons, CC BY-SA 3.0, February 2014)."
+        },
+        {
+          "type": "h2",
+          "text": "02 · The Three Zones"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "✓",
+              "b": "衛城",
+              "desc": "One of the park's three zones."
+            },
+            {
+              "mark": "✓",
+              "b": "聖托里尼山城",
+              "desc": "A zone themed on a Santorini hillside village."
+            },
+            {
+              "mark": "✓",
+              "b": "特洛伊城堡",
+              "desc": "Taiwan's largest indoor kids' play hall."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "03 · Getting There"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "From THSR Zuoying Station",
+              "desc": "Take the 義大客運 bus from platform 5 at Exit 2."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F3911-e-da-theme-park-ticket-kaohsiung%2F\" target=\"_blank\" rel=\"sponsored noopener\">See E-DA Theme Park tickets on Klook →</a>"
+        },
+        {
+          "type": "h2",
+          "text": "04 · Eats Near Zuoying Station on the Way"
+        },
+        {
+          "type": "p",
+          "html": "There are no restaurants on our map near the park. There's a café right next to THSR Zuoying Station, and the rest are 2.4–3.2 km away. Distances below are straight-line from THSR Zuoying Station."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "<a href=\"/kaohsiung-cafe-cafe-enoughsaid-957\">忘言咖啡 Cafe Enoughsaid</a> · Café · about 0.3 km southwest",
+              "desc": "Map note: A quiet drip coffee café near Zuoying Station with a wide range of beans and friendly staff."
+            },
+            {
+              "mark": "2",
+              "b": "<a href=\"/kaohsiung-bbq-672\">帕里巴黎自助餐</a> · BBQ · about 2.4 km south",
+              "desc": "Map note: The meat dishes are tasty; worth a visit at least once."
+            },
+            {
+              "mark": "3",
+              "b": "<a href=\"/kaohsiung-cafe-mini-d-coffee-778\">MINI.D COFFEE</a> · Café · about 2.5 km south",
+              "desc": "Listed as café on the map."
+            },
+            {
+              "mark": "4",
+              "b": "<a href=\"/kaohsiung-cafe-741\">Xinchuan Yuanyang Milk Tea</a> · Café · about 2.5 km south",
+              "desc": "Map note: The black tea gets pleasantly sweet as the ice melts. Rated it as good."
+            },
+            {
+              "mark": "5",
+              "b": "<a href=\"/kaohsiung-street_food-740\">Angel Chicken Cutlet, Ruifeng Branch</a> · Street Food · about 2.5 km south",
+              "desc": "Map note: Thinks this tastes better than Hot-Star in Taipei; the chicken cutlet and beer combo is great."
+            },
+            {
+              "mark": "6",
+              "b": "<a href=\"/kaohsiung-bakery-812\">Gapbaegi</a> · Bakery · about 2.6 km south",
+              "desc": "Map note: A sweets shop whose brown sugar longan cupcakes are so sweet you'll want to savour them slowly."
+            },
+            {
+              "mark": "7",
+              "b": "<a href=\"/kaohsiung-goose-115-765\">115港式燒臘</a> · Goose · about 3.2 km southwest",
+              "desc": "Map note: So tasty there was a long line, and the duck char siu and very friendly service were great too."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Each place has its own hours and closing days, so check the hours on Google Maps before you go."
+        },
+        {
+          "type": "note",
+          "text": "Based on 交通部觀光署's 義大遊樂世界 information and the official 義大遊樂世界 site's transport information, as of October 2026. Check hours and prices on the official site. Restaurant distances are straight-line from the coordinates registered on our map. Photo: SSR2000, Wikimedia Commons, CC BY-SA 3.0."
+        },
+        {
+          "type": "cta",
+          "title": "Find Kaohsiung eats on the map",
+          "desc": "Save Kaohsiung restaurants to visit before or after the park.",
+          "btn": "Open Map →",
+          "href": "/map?region=kaohsiung"
+        }
+      ]
+    }
+  },
   "taichung-lihpao-land-ticket-houli-eats": {
     "heroImage": "assets/images/attractions/taichung/lihpao-land.webp",
     "ko": {
