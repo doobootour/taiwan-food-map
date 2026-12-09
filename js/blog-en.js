@@ -35,6 +35,7 @@
     "taipei-beitou-yangmingshan-day-tour-nearby-eats",
     "kenting-classic-day-tour-from-kaohsiung-eats",
     "taichung-lihpao-land-ticket-houli-eats",
+    "yilan-taipingshan-forest-ticket-luodong-eats",
     "kaohsiung-eda-theme-park-ticket-zuoying-eats",
     "kaohsiung-shoushan-zoo-tickets-kids-tips",
   ];

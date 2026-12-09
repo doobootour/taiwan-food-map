@@ -19,6 +19,25 @@
 
 const BLOG_LIST = [
   {
+    "slug": "yilan-taipingshan-forest-ticket-luodong-eats",
+    "image": "assets/images/attractions/yilan/taipingshan.webp",
+    "regions": [
+      "yilan"
+    ],
+    "ko": {
+      "eyebrow": "이란 여행 가이드 · 볼거리·먹거리",
+      "title": "타이핑산 국가삼림유락구 입장권, 오르기 전 뤄둥에선 뭘 먹을까?",
+      "desc": "이란 타이핑산 국가삼림유락구는 어떤 곳인지, 꼭 볼 것과 1750번 버스, 산에 오르기 전후 들르기 좋은 뤄둥역 근처 지도 속 맛집을 정리했어요.",
+      "meta": "이란 · 볼거리·먹거리"
+    },
+    "en": {
+      "eyebrow": "Yilan Travel Guide · Sights & Food",
+      "title": "Taipingshan National Forest Recreation Area Tickets: What to Eat in Luodong Before You Go Up",
+      "desc": "What Yilan's Taipingshan National Forest Recreation Area is, what not to miss, bus 1750, and restaurants from our map near Luodong Station for before or after the mountain.",
+      "meta": "Yilan · Sights & Food"
+    }
+  },
+  {
     "slug": "kaohsiung-eda-theme-park-ticket-zuoying-eats",
     "image": "assets/images/attractions/kaohsiung/e-da-theme-park.webp",
     "regions": [
@@ -2112,6 +2131,251 @@ const BLOG_LIST = [
 ];
 
 const BLOG_POSTS = {
+  "yilan-taipingshan-forest-ticket-luodong-eats": {
+    "heroImage": "assets/images/attractions/yilan/taipingshan.webp",
+    "ko": {
+      "pageTitle": "타이핑산 국가삼림유락구 입장권·뤄둥 맛집 — 이란 · 나만 알고 싶은 대만 맛집",
+      "metaDescription": "이란 타이핑산 국가삼림유락구는 어떤 곳인지, 꼭 볼 것과 1750번 버스, 산에 오르기 전후 들르기 좋은 뤄둥역 근처 지도 속 맛집을 정리했어요.",
+      "ogTitle": "타이핑산 국가삼림유락구 입장권, 오르기 전 뤄둥에선 뭘 먹을까?",
+      "eyebrow": "이란 여행 가이드 · 볼거리·먹거리",
+      "title": "타이핑산 국가삼림유락구 입장권, 오르기 전 뤄둥에선 뭘 먹을까?",
+      "dek": "산 위 숲길과 꼬마기차를 둘러보기 전에, 버스가 출발하는 뤄둥역 근처 맛집을 챙겨보세요.",
+      "metaAuthor": "나만 알고 싶은 대만 맛집 편집팀",
+      "metaTopic": "이란 · 볼거리·먹거리",
+      "intro": "타이핑산(太平山)은 이란(宜蘭) 산속 깊이 있는 국가 삼림 휴양지예요. 지도에는 산 근처에 등록된 식당이 없어서, 버스가 출발하는 뤄둥(羅東)역 근처에서 먼저 한 끼를 해결하는 편이 편해요. 交通部觀光署 자료를 바탕으로 2026년 10월 기준으로 정리했어요.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "01 · 타이핑산은 어떤 곳일까"
+        },
+        {
+          "type": "p",
+          "html": "1915년부터 벌목이 이뤄지던 산으로, 1983년 국가 삼림 휴양지로 바뀌었어요. 옛 이름은 타이얄족 말로 '울창하다'는 뜻의 '眠腦'였고, 뒤에 '天下太平'에서 따와 '太平山'이 됐어요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/attractions/yilan/taipingshan.webp",
+          "caption": "숲에 둘러싸인 타이핑산 산림철도 역이에요(사진: Bob Tan / Wikimedia Commons, CC BY 4.0)."
+        },
+        {
+          "type": "h2",
+          "text": "02 · 꼭 볼 것"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "✓",
+              "b": "蹦蹦車",
+              "desc": "옛 산림 철도를 달리는 작은 기차예요."
+            },
+            {
+              "mark": "✓",
+              "b": "見晴步道",
+              "desc": "숲길을 따라 걷는 대표 산책로예요."
+            },
+            {
+              "mark": "✓",
+              "b": "翠峰湖",
+              "desc": "해발 1,840m에 있는 대만에서 가장 큰 고산 호수예요."
+            },
+            {
+              "mark": "✓",
+              "b": "鳩之澤 온천",
+              "desc": "산 아래 鳩之澤에서는 탄산 온천을 즐길 수 있어요."
+            },
+            {
+              "mark": "✓",
+              "b": "가을 단풍",
+              "desc": "가을에는 너도밤나무(山毛櫸)가 노랗게 물들어요. 산 위는 평지보다 많이 서늘하니 겉옷을 챙기세요."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "03 · 가는 법"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "버스",
+              "desc": "이란역이나 뤄둥역에서 國光客運 1750번 버스를 타고 가요."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F40635-taipingshan-national-forest-recreation-area-ticket-yilan%2F\" target=\"_blank\" rel=\"sponsored noopener\">클룩에서 타이핑산 입장권 보기 →</a>"
+        },
+        {
+          "type": "h2",
+          "text": "04 · 오르기 전후 뤄둥역 근처 맛집"
+        },
+        {
+          "type": "p",
+          "html": "타이핑산 근처에는 지도에 등록된 식당이 없어요. 대신 1750번 버스가 서는 뤄둥역에서 1km 안쪽에 가게가 모여 있어요. 아래 거리는 뤄둥역에서 잰 직선거리예요."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "<a href=\"/yilan-taiwanese-110\">林場肉羹</a> · 대만식 · 북쪽 약 0.6km",
+              "desc": "지도에 대만식(으)로 등록된 곳이에요."
+            },
+            {
+              "mark": "2",
+              "b": "<a href=\"/yilan-pasta-112\">窯。麵義式餐坊</a> · 파스타 · 북서쪽 약 0.7km",
+              "desc": "지도에 파스타(으)로 등록된 곳이에요."
+            },
+            {
+              "mark": "3",
+              "b": "<a href=\"/yilan-shaved_ice-bei-men-milking-126\">Bei Men Milking</a> · 빙수 · 북쪽 약 0.8km",
+              "desc": "지도에 빙수(으)로 등록된 곳이에요."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "가게마다 쉬는 날과 영업시간이 다르니 방문 전 구글맵에 등록된 영업시간을 확인하세요."
+        },
+        {
+          "type": "note",
+          "text": "이 글은 交通部觀光署의 太平山國家森林遊樂區 안내를 바탕으로 2026년 10월 기준으로 정리했습니다. 운영 시간과 요금, 도로 상황은 공식 사이트에서 확인하세요. 맛집 거리는 지도에 등록된 좌표로 잰 직선거리예요. 사진: Bob Tan, Wikimedia Commons, CC BY 4.0."
+        },
+        {
+          "type": "cta",
+          "title": "지도에서 이란 맛집도 확인해보세요",
+          "desc": "산에 오르기 전후로 들를 이란 맛집을 지도에서 함께 찜해두세요.",
+          "btn": "지도 열기 →",
+          "href": "/map?region=yilan"
+        }
+      ]
+    },
+    "en": {
+      "pageTitle": "Taipingshan National Forest Recreation Area Tickets & Luodong Eats — Yilan · My Secret Taiwan Eats",
+      "metaDescription": "What Yilan's Taipingshan National Forest Recreation Area is, what not to miss, bus 1750, and restaurants from our map near Luodong Station for before or after the mountain.",
+      "ogTitle": "Taipingshan National Forest Recreation Area Tickets: What to Eat in Luodong Before You Go Up",
+      "eyebrow": "Yilan Travel Guide · Sights & Food",
+      "title": "Taipingshan National Forest Recreation Area Tickets: What to Eat in Luodong Before You Go Up",
+      "dek": "Before exploring the mountain forest trails and little train, check restaurants near Luodong Station, where the bus departs.",
+      "metaAuthor": "My Secret Taiwan Eats Editorial",
+      "metaTopic": "Yilan · Sights & Food",
+      "intro": "Taipingshan (太平山) is a national forest recreation area deep in the mountains of Yilan (宜蘭). Our map has no restaurants near the mountain, so it's easier to eat first near Luodong (羅東) Station, where the bus departs. Based on 交通部觀光署 information, as of October 2026.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "01 · What Is Taipingshan?"
+        },
+        {
+          "type": "p",
+          "html": "Logging took place on the mountain from 1915, and it became a national forest recreation area in 1983. Its old name was '眠腦', meaning 'lush' in the Atayal language, and it later became '太平山', taken from '天下太平'."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/attractions/yilan/taipingshan.webp",
+          "caption": "A Taipingshan forest railway station surrounded by forest (photo: Bob Tan / Wikimedia Commons, CC BY 4.0)."
+        },
+        {
+          "type": "h2",
+          "text": "02 · What Not to Miss"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "✓",
+              "b": "蹦蹦車",
+              "desc": "A small train running on the old forest railway."
+            },
+            {
+              "mark": "✓",
+              "b": "見晴步道",
+              "desc": "The signature walking trail through the forest."
+            },
+            {
+              "mark": "✓",
+              "b": "翠峰湖",
+              "desc": "Taiwan's largest alpine lake, at 1,840 m above sea level."
+            },
+            {
+              "mark": "✓",
+              "b": "鳩之澤 hot springs",
+              "desc": "At 鳩之澤 at the foot of the mountain you can enjoy carbonated hot springs."
+            },
+            {
+              "mark": "✓",
+              "b": "Autumn leaves",
+              "desc": "In autumn the beech trees (山毛櫸) turn yellow. It's much cooler on the mountain than in the lowlands, so bring a jacket."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "03 · Getting There"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "Bus",
+              "desc": "Take 國光客運 bus 1750 from Yilan Station or Luodong Station."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F40635-taipingshan-national-forest-recreation-area-ticket-yilan%2F\" target=\"_blank\" rel=\"sponsored noopener\">See Taipingshan tickets on Klook →</a>"
+        },
+        {
+          "type": "h2",
+          "text": "04 · Eats Near Luodong Station for Before or After"
+        },
+        {
+          "type": "p",
+          "html": "There are no restaurants on our map near Taipingshan. Instead, places cluster within 1 km of Luodong Station, where bus 1750 stops. Distances below are straight-line from Luodong Station."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "<a href=\"/yilan-taiwanese-110\">林場肉羹</a> · Taiwanese · about 0.6 km north",
+              "desc": "Listed as Taiwanese on the map."
+            },
+            {
+              "mark": "2",
+              "b": "<a href=\"/yilan-pasta-112\">窯。麵義式餐坊</a> · Pasta · about 0.7 km northwest",
+              "desc": "Listed as pasta on the map."
+            },
+            {
+              "mark": "3",
+              "b": "<a href=\"/yilan-shaved_ice-bei-men-milking-126\">Bei Men Milking</a> · Shaved Ice · about 0.8 km north",
+              "desc": "Listed as shaved ice on the map."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Each place has its own hours and closing days, so check the hours on Google Maps before you go."
+        },
+        {
+          "type": "note",
+          "text": "Based on 交通部觀光署's 太平山國家森林遊樂區 information, as of October 2026. Check hours, prices and road conditions on the official site. Restaurant distances are straight-line from the coordinates registered on our map. Photo: Bob Tan, Wikimedia Commons, CC BY 4.0."
+        },
+        {
+          "type": "cta",
+          "title": "Find Yilan eats on the map",
+          "desc": "Save Yilan restaurants to visit before or after the mountain.",
+          "btn": "Open Map →",
+          "href": "/map?region=yilan"
+        }
+      ]
+    }
+  },
   "kaohsiung-eda-theme-park-ticket-zuoying-eats": {
     "heroImage": "assets/images/attractions/kaohsiung/e-da-theme-park.webp",
     "ko": {
