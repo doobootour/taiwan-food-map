@@ -19,6 +19,25 @@
 
 const BLOG_LIST = [
   {
+    "slug": "kaohsiung-suzuka-circuit-park-ticket-nearby-eats",
+    "image": "assets/images/attractions/kaohsiung/suzuka-circuit-park.webp",
+    "regions": [
+      "kaohsiung"
+    ],
+    "ko": {
+      "eyebrow": "가오슝 여행 가이드 · 볼거리·먹거리",
+      "title": "스즈카 서킷 파크 입장권과 근처 맛집, 카트 타고 어디서 먹을까?",
+      "desc": "가오슝 스즈카 서킷 파크는 어떤 곳인지, 미니 스즈카 서킷과 MRT 차오야역에서 가는 법, 놀고 나서 들르기 좋은 지도 속 근처 맛집을 정리했어요.",
+      "meta": "가오슝 · 볼거리·먹거리"
+    },
+    "en": {
+      "eyebrow": "Kaohsiung Travel Guide · Sights & Food",
+      "title": "Suzuka Circuit Park Tickets and Nearby Eats: Where to Eat After Karting",
+      "desc": "What Kaohsiung's Suzuka Circuit Park is, the Mini Suzuka Circuit, how to get there from MRT Caoya Station, and nearby restaurants from our map for after your visit.",
+      "meta": "Kaohsiung · Sights & Food"
+    }
+  },
+  {
     "slug": "yilan-taipingshan-forest-ticket-luodong-eats",
     "image": "assets/images/attractions/yilan/taipingshan.webp",
     "regions": [
@@ -2131,6 +2150,251 @@ const BLOG_LIST = [
 ];
 
 const BLOG_POSTS = {
+  "kaohsiung-suzuka-circuit-park-ticket-nearby-eats": {
+    "heroImage": "assets/images/attractions/kaohsiung/suzuka-circuit-park.webp",
+    "ko": {
+      "pageTitle": "스즈카 서킷 파크 입장권·근처 맛집 — 가오슝 · 나만 알고 싶은 대만 맛집",
+      "metaDescription": "가오슝 스즈카 서킷 파크는 어떤 곳인지, 미니 스즈카 서킷과 MRT 차오야역에서 가는 법, 놀고 나서 들르기 좋은 지도 속 근처 맛집을 정리했어요.",
+      "ogTitle": "스즈카 서킷 파크 입장권과 근처 맛집, 카트 타고 어디서 먹을까?",
+      "eyebrow": "가오슝 여행 가이드 · 볼거리·먹거리",
+      "title": "스즈카 서킷 파크 입장권과 근처 맛집, 카트 타고 어디서 먹을까?",
+      "dek": "가오슝 SKM Park 안 레이싱 테마파크에서 논 다음, 지도에 등록된 근처 맛집까지 챙겨보세요.",
+      "metaAuthor": "나만 알고 싶은 대만 맛집 편집팀",
+      "metaTopic": "가오슝 · 볼거리·먹거리",
+      "intro": "스즈카 서킷 파크(鈴鹿賽道樂園)는 가오슝 첸전구(前鎮區) SKM Park 안에 있는 레이싱 테마 놀이공원이에요. 鈴鹿賽道樂園 공식 사이트를 바탕으로 2026년 10월 기준으로 정리했어요.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "01 · 스즈카 서킷 파크는 어떤 곳일까"
+        },
+        {
+          "type": "p",
+          "html": "일본 스즈카 서킷을 콘셉트로 한 놀이공원으로, 입장은 무료이고 놀이기구마다 따로 요금을 내는 방식이에요. 주소는 가오슝시 前鎮區 中安路 1-1호예요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/attractions/kaohsiung/suzuka-circuit-park.webp",
+          "caption": "사진: MiNe · CC BY 2.0"
+        },
+        {
+          "type": "h2",
+          "text": "02 · 꼭 볼 것"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "✓",
+              "b": "미니 스즈카 서킷",
+              "desc": "일본 스즈카 서킷을 1:10으로 줄인 약 600m 카트 트랙이에요."
+            },
+            {
+              "mark": "✓",
+              "b": "요금 방식",
+              "desc": "클룩 상품에 어떤 시설이 들어 있는지 예약 전에 꼭 확인하세요."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "03 · 가는 법"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "MRT",
+              "desc": "가오슝 MRT 草衙역(R4A) 2번 출구에서 걸어서 가요."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F8302-suzuka-circuit-park-ticket-kaohsiung%2F\" target=\"_blank\" rel=\"sponsored noopener\">클룩에서 스즈카 서킷 파크 상품 보기 →</a>"
+        },
+        {
+          "type": "h2",
+          "text": "04 · 놀고 나서 들르기 좋은 근처 맛집"
+        },
+        {
+          "type": "p",
+          "html": "파크 근처에는 지도에 등록된 식당이 없어요. 가까운 곳들이 4.6~6.2km 떨어진 가오슝 시내 쪽이라 MRT나 택시로 이동하는 편이 편해요. 아래 거리는 지도에 등록된 좌표로 잰 직선거리라 실제 이동 거리는 더 길 수 있어요."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "<a href=\"/kaohsiung-dimsum-662\">古猗園灌湯包</a> · 딤섬 · 북서쪽 약 4.6km",
+              "desc": "지도 메모: 딘타이펑보다 낫다는 소룡포."
+            },
+            {
+              "mark": "2",
+              "b": "<a href=\"/kaohsiung-cafe-ruh-cafe-no-1-669\">Ruh Cafe No.1</a> · 카페 · 북서쪽 약 4.7km",
+              "desc": "지도 메모: 우롱차·라떼·드립 괜찮음, 가오슝 추천."
+            },
+            {
+              "mark": "3",
+              "b": "<a href=\"/kaohsiung-dimsum-710\">후덕복</a> · 딤섬 · 북서쪽 약 5.5km",
+              "desc": "지도 메모: 오픈런으로 방문해 메뉴들이 모두 맛있었다며 유명한 이유를 알겠다고 소개."
+            },
+            {
+              "mark": "4",
+              "b": "<a href=\"/kaohsiung-dimsum-old-chuan-s-pot-sticker-steamed-dumpling-712\">Old Chuan's Pot Sticker & Steamed Dumpling House</a> · 딤섬 · 북서쪽 약 5.7km",
+              "desc": "지도 메모: 새우군만두가 진짜 맛있었고 종합군만두도 식어도 맛있었다고 소개."
+            },
+            {
+              "mark": "5",
+              "b": "<a href=\"/kaohsiung-bakery-293\">猜心泡芙 泰順店</a> · 베이커리 · 북쪽 약 5.7km",
+              "desc": "지도에 베이커리(으)로 등록된 곳이에요."
+            },
+            {
+              "mark": "6",
+              "b": "<a href=\"/kaohsiung-taiwanese-687\">촉부장궤(蜀府掌)</a> · 대만식 · 북서쪽 약 6.1km",
+              "desc": "지도 메모: 든든한 한 끼, 계란두부튀김이 특히 맛나서 생각난다고 함."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "가게마다 쉬는 날과 영업시간이 다르니 방문 전 구글맵에 등록된 영업시간을 확인하세요."
+        },
+        {
+          "type": "note",
+          "text": "이 글은 鈴鹿賽道樂園 공식 사이트의 교통 안내·FAQ·파크 안내를 바탕으로 2026년 10월 기준으로 정리했습니다. 시설 요금과 운영 시간은 공식 사이트에서 확인하세요. 맛집 거리는 지도에 등록된 좌표로 잰 직선거리예요."
+        },
+        {
+          "type": "cta",
+          "title": "지도에서 가오슝 맛집도 확인해보세요",
+          "desc": "파크 일정 앞뒤로 들를 가오슝 맛집을 지도에서 함께 찜해두세요.",
+          "btn": "지도 열기 →",
+          "href": "/map?region=kaohsiung"
+        }
+      ]
+    },
+    "en": {
+      "pageTitle": "Suzuka Circuit Park Tickets & Nearby Eats — Kaohsiung · My Secret Taiwan Eats",
+      "metaDescription": "What Kaohsiung's Suzuka Circuit Park is, the Mini Suzuka Circuit, how to get there from MRT Caoya Station, and nearby restaurants from our map for after your visit.",
+      "ogTitle": "Suzuka Circuit Park Tickets and Nearby Eats: Where to Eat After Karting",
+      "eyebrow": "Kaohsiung Travel Guide · Sights & Food",
+      "title": "Suzuka Circuit Park Tickets and Nearby Eats: Where to Eat After Karting",
+      "dek": "Play at the racing theme park inside Kaohsiung's SKM Park, then check out nearby restaurants on our map.",
+      "metaAuthor": "My Secret Taiwan Eats Editorial",
+      "metaTopic": "Kaohsiung · Sights & Food",
+      "intro": "Suzuka Circuit Park (鈴鹿賽道樂園) is a racing-themed amusement park inside SKM Park in Qianzhen District (前鎮區), Kaohsiung. Based on the official 鈴鹿賽道樂園 site, as of October 2026.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "01 · What Is Suzuka Circuit Park?"
+        },
+        {
+          "type": "p",
+          "html": "An amusement park themed on Japan's Suzuka Circuit. Entry is free and you pay separately for each ride. The address is No. 1-1, 中安路, 前鎮區, Kaohsiung."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/attractions/kaohsiung/suzuka-circuit-park.webp",
+          "caption": "Photo: MiNe · CC BY 2.0"
+        },
+        {
+          "type": "h2",
+          "text": "02 · What Not to Miss"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "✓",
+              "b": "Mini Suzuka Circuit",
+              "desc": "A roughly 600 m kart track that reproduces Japan's Suzuka Circuit at 1:10 scale."
+            },
+            {
+              "mark": "✓",
+              "b": "How pricing works",
+              "desc": "Check which facilities the Klook product includes before you book."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "03 · Getting There"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "MRT",
+              "desc": "Walk from Exit 2 of Kaohsiung MRT 草衙 Station (R4A)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F8302-suzuka-circuit-park-ticket-kaohsiung%2F\" target=\"_blank\" rel=\"sponsored noopener\">See Suzuka Circuit Park products on Klook →</a>"
+        },
+        {
+          "type": "h2",
+          "text": "04 · Nearby Restaurants for After the Park"
+        },
+        {
+          "type": "p",
+          "html": "There are no restaurants on our map near the park. The closest are 4.6–6.2 km away in central Kaohsiung, so the MRT or a taxi is easier. Distances below are straight-line from the coordinates on our map, so the actual route may be longer."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1",
+              "b": "<a href=\"/kaohsiung-dimsum-662\">古猗園灌湯包</a> · Dim Sum · about 4.6 km northwest",
+              "desc": "Map note: Xiaolongbao said to be better than Din Tai Fung."
+            },
+            {
+              "mark": "2",
+              "b": "<a href=\"/kaohsiung-cafe-ruh-cafe-no-1-669\">Ruh Cafe No.1</a> · Café · about 4.7 km northwest",
+              "desc": "Map note: Oolong tea, latte and drip coffee are good. Recommended in Kaohsiung."
+            },
+            {
+              "mark": "3",
+              "b": "<a href=\"/kaohsiung-dimsum-710\">Houdefu</a> · Dim Sum · about 5.5 km northwest",
+              "desc": "Map note: Went right at opening and every dish was tasty. Now understands why it's famous."
+            },
+            {
+              "mark": "4",
+              "b": "<a href=\"/kaohsiung-dimsum-old-chuan-s-pot-sticker-steamed-dumpling-712\">Old Chuan's Pot Sticker & Steamed Dumpling House</a> · Dim Sum · about 5.7 km northwest",
+              "desc": "Map note: The shrimp potstickers were really tasty, and the mixed potstickers were good even when cold."
+            },
+            {
+              "mark": "5",
+              "b": "<a href=\"/kaohsiung-bakery-293\">猜心泡芙 泰順店</a> · Bakery · about 5.7 km north",
+              "desc": "Listed as bakery on the map."
+            },
+            {
+              "mark": "6",
+              "b": "<a href=\"/kaohsiung-taiwanese-687\">蜀府掌 (Shufu Zhang)</a> · Taiwanese · about 6.1 km northwest",
+              "desc": "Map note: A filling meal; the fried egg tofu was especially tasty and memorable."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Each place has its own hours and closing days, so check the hours on Google Maps before you go."
+        },
+        {
+          "type": "note",
+          "text": "Based on the official 鈴鹿賽道樂園 site's transport information, FAQ and park information, as of October 2026. Check ride prices and hours on the official site. Restaurant distances are straight-line from the coordinates registered on our map."
+        },
+        {
+          "type": "cta",
+          "title": "Find Kaohsiung eats on the map",
+          "desc": "Save Kaohsiung restaurants to visit before or after the park.",
+          "btn": "Open Map →",
+          "href": "/map?region=kaohsiung"
+        }
+      ]
+    }
+  },
   "yilan-taipingshan-forest-ticket-luodong-eats": {
     "heroImage": "assets/images/attractions/yilan/taipingshan.webp",
     "ko": {
