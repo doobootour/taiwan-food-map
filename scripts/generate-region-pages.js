@@ -292,8 +292,9 @@ const EN_HOME_DESC = "A Taiwan food map picked from real reviews by Korean trave
 
 function writeEnglishHome(koHtml) {
   let out = koHtml.replace("<html lang=\"ko\">", "<html lang=\"en\">");
-  // 홈의 한국어 지역·메뉴 조합 링크 문단(#homeComboLinks)은 한국어 페이지 전용이다.
-  out = out.replace(/\n\s*<p id="homeComboLinks">[\s\S]*?<\/p>/, "");
+  // 홈의 한국어 지역·메뉴 조합 링크 블록(#homeComboLinks)은 한국어 페이지 전용이다.
+  // 예전 <p> 문단과 현재 <nav> 칩 블록 모두 제거한다(태그 이름이 바뀌어도 한국어 링크가 영문 홈에 남지 않게).
+  out = out.replace(/\n\s*<(p|nav|div)\b[^>]*\bid="homeComboLinks"[^>]*>[\s\S]*?<\/\1>/, "");
   out = out.replace(/<title>[^<]*<\/title>/, `<title>${SITE_NAME_EN}</title>`);
   out = out.replace(
     /<link rel="canonical" href="[^"]*" \/>/,
