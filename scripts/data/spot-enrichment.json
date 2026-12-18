@@ -28830,6 +28830,300 @@
    },
    "method": "auto",
    "checked_at": "2026-11-25"
+  },
+  "1042": {
+   "name_zh": "100k Books百書咖啡",
+   "address_zh": "54225南投縣草屯鎮平林里健行路150巷26號",
+   "address_en": "54225, Nantou County, Caotun Township, Pinglin Village, Lane 150, Jianxing Rd, 26號100k Books百書咖啡",
+   "hours_summary": [
+    "화~수 오전 10:00~오후 5:00",
+    "목 오전 10:00~오후 3:00",
+    "금~일 오전 10:00~오후 5:00"
+   ],
+   "closed_days": "월요일",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "목서 라떼(桂花拿鐵)"
+    },
+    {
+     "name": "초코 파운드케이크"
+    },
+    {
+     "name": "샐러드"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 약 NT$200~400 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$200-400",
+   "intro": "난터우 草屯鎮 平林里의 위슈(毓繡) 미술관 단지 안에 있는 카페로, 커피·차와 케이크·파이·샐러드 같은 간단한 메뉴를 팔아요. 미술·건축·문학 분야 책 100권을 전시한 공간이며, 구글 지도 기준 월요일은 쉬고 목요일은 오후 3시까지 열어요.",
+   "google": {
+    "place_id": "ChIJUVJTN1IlaTQRyW2YNCwLiFM",
+    "rating": 4.2,
+    "reviews": 22
+   },
+   "method": "polished",
+   "checked_at": "2026-12-18"
+  },
+  "1043": {
+   "name_zh": "Herbs Table 香草餐桌 薰衣草森林南投九九峰園區",
+   "address_zh": "542南投縣草屯鎮平林里藝術路258號",
+   "address_en": "542, Nantou County, Caotun Township, Pinglin Village, 藝術路258號Herbs Table 香草餐桌 薰衣草森林南投九九峰園區",
+   "hours_summary": [
+    "수~일 오전 10:00~오후 7:00"
+   ],
+   "closed_days": "월요일, 화요일",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "로즈마리 스파이시 소스 수비드 닭가슴살 덮밥(迷迭香辣醬舒肥雞胸飯)"
+    },
+    {
+     "name": "청장 치킨 파스타(青醬雞肉義大利麵)"
+    },
+    {
+     "name": "버섯과 치즈 피자"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "난터우 草屯鎮 平林里의 라벤더 숲(薰衣草森林) 난터우 지지우펑 원구 안에 있는 서양식 레스토랑이에요. 로즈마리 스파이시 소스 수비드 닭가슴살 덮밥, 청장 치킨 파스타, 피자 등을 내고, 구글 지도 기준 월요일과 화요일은 쉬어요.",
+   "google": {
+    "place_id": "ChIJvczOeQAlaTQRwGYOpvHiwqE",
+    "rating": 4.4,
+    "reviews": 80
+   },
+   "method": "polished",
+   "checked_at": "2026-12-18"
+  },
+  "1044": {
+   "name_zh": "阿春美食",
+   "address_zh": "23341新北市烏來區烏來里烏來街109號",
+   "address_en": "아춘미식 No. 109號, Wulai St, Wulai Village, Wulai District, New Taipei City, 23341",
+   "hours_summary": [
+    "월~수 오전 11:00~오후 8:00",
+    "금~일 오전 11:00~오후 8:00"
+   ],
+   "closed_days": "목요일",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "대나무통밥(竹筒飯)"
+    },
+    {
+     "name": "두부조림"
+    },
+    {
+     "name": "볶음 미펀(炒米粉)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "신베이 우라이(烏來) 老街에 있는 대만 가정식 식당으로, 대나무통밥과 두부조림, 볶음 미펀, 산나물 요리를 내요. 한국어 메뉴가 있고, 구글 지도 기준 목요일은 쉬어요.",
+   "google": {
+    "place_id": "ChIJcYyEEWQGaDQR6p3w3Aqd8DE",
+    "rating": 4,
+    "reviews": 957
+   },
+   "method": "polished",
+   "checked_at": "2026-12-18"
+  },
+  "1045": {
+   "name_zh": "星寶蔥達人 三星蔥牛肉麵",
+   "address_zh": "262宜蘭縣礁溪鄉德陽村信義路1號",
+   "address_en": "262, Yilan County, Jiaoxi Township, Deyang Village, Xinyi Rd, 1號星寶蔥達人 三星蔥牛肉麵",
+   "hours_summary": [
+    "수~일 오전 11:30~오후 8:00"
+   ],
+   "closed_days": "월요일, 화요일",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "삼성파 우육면(三星蔥牛肉麵)"
+    },
+    {
+     "name": "물만두(水餃)"
+    },
+    {
+     "name": "루러우판(滷肉飯)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 약 NT$200~400 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$200-400",
+   "intro": "이란 자오시(礁溪) 信義路에 있는 삼성파 우육면 가게로, 삼성파를 올린 우육면과 물만두, 루러우판을 팔아요. 구글 지도 기준 월요일과 화요일은 쉬어요.",
+   "google": {
+    "place_id": "ChIJsYkXSwD7ZzQR0YAOFjQxbTQ",
+    "rating": 4.5,
+    "reviews": 116
+   },
+   "method": "polished",
+   "checked_at": "2026-12-18"
+  },
+  "1046": {
+   "name_zh": "正好鮮肉小籠包-礁溪店",
+   "address_zh": "262宜蘭縣礁溪鄉大忠村仁愛路122號",
+   "address_en": "262, Yilan County, Jiaoxi Township, Dazhong Village, Ren'ai Rd, 122號正好鮮肉小籠包-礁溪店",
+   "hours_summary": [
+    "월~금 오전 10:30~오후 2:00, 오후 4:00~6:45"
+   ],
+   "closed_days": "토요일, 일요일",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "샤오롱바오(鮮肉小籠包)"
+    },
+    {
+     "name": "쏸라탕(酸辣湯)"
+    },
+    {
+     "name": "두유(豆漿)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "이란 자오시(礁溪) 仁愛路에 있는 샤오롱바오 가게 礁溪店으로, 샤오롱바오와 쏸라탕, 두유를 팔아요. 점심과 늦은 오후 두 차례 영업하며, 구글 지도 기준 토요일과 일요일은 쉬어요.",
+   "google": {
+    "place_id": "ChIJZ0Zj6Tj7ZzQRl0C-PjRkjBY",
+    "rating": 4.3,
+    "reviews": 2617
+   },
+   "method": "polished",
+   "checked_at": "2026-12-18"
+  },
+  "1047": {
+   "name_zh": "添喜海鮮小吃",
+   "address_zh": "262宜蘭縣礁溪鄉德陽村德陽路91號",
+   "address_en": "262, Yilan County, Jiaoxi Township, Deyang Village, Deyang Rd, 91號添喜海鮮小吃",
+   "hours_summary": [
+    "화~금 오전 11:00~오후 1:00, 오후 5:00~7:30",
+    "토 오전 11:00~오후 1:30, 오후 5:00~7:30",
+    "일 오전 11:00~오후 1:00, 오후 5:00~7:30"
+   ],
+   "closed_days": "월요일",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "생선찜"
+    },
+    {
+     "name": "조개 요리"
+    },
+    {
+     "name": "시루러우(西魯肉)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 약 NT$200~400 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$200-400",
+   "intro": "이란 자오시(礁溪) 德陽路에 있는 해산물 요리 식당으로, 생선찜과 조개 요리가 대표 메뉴이고 시루러우, 볶음밥 등도 내요. 점심과 저녁에 영업하며, 구글 지도 기준 월요일은 쉬어요.",
+   "google": {
+    "place_id": "ChIJP9m__kn6ZzQRSAHBzbadIZI",
+    "rating": 4.3,
+    "reviews": 2543
+   },
+   "method": "polished",
+   "checked_at": "2026-12-18"
+  },
+  "1048": {
+   "name_zh": "阿咪米苔目（店休公告於臉書專頁）",
+   "address_zh": "950臺東縣臺東市中正里福建路78號",
+   "address_en": "950, Taitung County, Taitung City, Zhongzheng Village, Fujian Rd, 78號阿咪米苔目（店休公告於臉書專頁）",
+   "hours_summary": [
+    "월 오전 7:30~오후 3:00, 오후 5:00~8:30",
+    "목~일 오전 7:30~오후 3:00, 오후 5:00~8:30"
+   ],
+   "closed_days": "화요일, 수요일",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "미태목(米苔目)"
+    },
+    {
+     "name": "러우짜오(肉燥)"
+    },
+    {
+     "name": "루웨이(滷味)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 NT$200 이하 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$1-200",
+   "intro": "타이둥시 福建路에 있는 미태목(米苔目) 국수집으로, 대표 메뉴인 미태목과 함께 루웨이 반찬을 골라 곁들일 수 있어요. 아침부터 오후, 저녁 두 차례 영업하며, 구글 지도 기준 화요일과 수요일은 쉬고 휴무 공지는 페이스북 페이지에 올라와요.",
+   "google": {
+    "place_id": "ChIJpWgClji5bzQROx5Ndw6fmAs",
+    "rating": 4.4,
+    "reviews": 2979
+   },
+   "method": "polished",
+   "checked_at": "2026-12-18"
+  },
+  "1049": {
+   "name_zh": "雅米早餐店",
+   "address_zh": "No. 107, 寶桑路臺東市臺東縣950",
+   "address_en": "Ya Mi Breakfast Restaurant, No. 107, Baosang Rd, Taitung City, Taitung County, 950",
+   "hours_summary": [
+    "매일 오전 6:00~11:00"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "단빙(蛋餅)"
+    },
+    {
+     "name": "밀크티(奶茶)"
+    },
+    {
+     "name": "감자튀김(薯條)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "타이둥시 寶桑路에 있는 아침 식사 가게로, 겉이 바삭한 단빙(참치·소고기구이·바질 등)과 밀크티, 감자튀김을 팔아요. 구글 지도 기준 휴무일 없이 매일 오전 6시부터 11시까지 열어요.",
+   "google": {
+    "place_id": "ChIJwbpdXzi5bzQRzM3tzF7N32U",
+    "rating": 4.2,
+    "reviews": 665
+   },
+   "method": "polished",
+   "checked_at": "2026-12-18"
+  },
+  "1050": {
+   "name_zh": "台東客來吃樂（店休不固定，請查詢粉絲專頁））",
+   "address_zh": "950臺東縣臺東市民族里新生路218號",
+   "address_en": "950, Taitung County, Taitung City, Minzu Village, Xinsheng Rd, 218號台東客來吃樂（店休不固定，請查詢粉絲專頁））",
+   "hours_summary": [
+    "매일 오전 10:00~오후 8:00"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "곱창 굴 면선(大腸蚵仔麵線)"
+    },
+    {
+     "name": "녹두 요리(綠豆蒜)"
+    },
+    {
+     "name": "흑당 계원 녹두 요리(黑糖桂圓綠豆蒜)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "타이둥시 新生路에 있는 면선 가게로, 곱창 굴 면선과 녹두 요리(綠豆蒜)가 대표 메뉴이고 계절에 따라 빙수도 팔아요. 구글 지도에는 매일 오전 10시부터 오후 8시까지로 나와 있지만, 휴무가 일정하지 않아 가게 이름에 팬페이지 확인 안내가 붙어 있어요.",
+   "google": {
+    "place_id": "ChIJTSs5txW5bzQRGZX_u1cA9Vs",
+    "rating": 4.5,
+    "reviews": 3955
+   },
+   "method": "polished",
+   "checked_at": "2026-12-18"
   }
  },
  "skipped": {
