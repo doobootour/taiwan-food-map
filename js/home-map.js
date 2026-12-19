@@ -32,48 +32,6 @@
     maxZoom: 19,
   }).addTo(map);
 
-  // 홈(KO) 기본 화면 전용 광고 말풍선: 화롄 동쪽 바다 → 타이루거 투어(/taroko). 줌을 바꾸면 사라짐.
-  let armTarokoPromo = () => {};
-  (function addTarokoPromo() {
-    const p = (location.pathname || "/").replace(/\/+$/, "") || "/";
-    if (!(p === "/" || p === "/index.html" || p === "/index") || embeddedRegion || embeddedCategory) return;
-    if (typeof getLang === "function" && getLang() !== "ko") return;
-    // 사진 교체: 이 경로만 바꾸면 됨 (가로 800px 내외 webp/jpg 권장)
-    const TAROKO_PROMO_PHOTO = "assets/images/promo/taroko-sea.webp";
-    const TAROKO_PROMO_TEXT = "부모님과 당일치기 타이루거 협곡 바로가기";
-    const HUALIEN = [23.98, 121.6];
-    map.createPane("promoPane").style.zIndex = 590; // 마커/클러스터(600) 아래
-    const html = '<a class="taroko-promo" href="/taroko" target="_blank" rel="noopener">' +
-      '<span class="tp-text">' + TAROKO_PROMO_TEXT + '</span>' +
-      '<img class="tp-photo" src="' + TAROKO_PROMO_PHOTO + '" alt="타이루거 협곡" loading="lazy" /></a>';
-    const isNarrow = mapEl.clientWidth < 640;
-    const promo = L.marker(HUALIEN, {
-      pane: "promoPane", keyboard: false,
-      icon: L.divIcon({ html, className: "taroko-promo-wrap" + (isNarrow ? " narrow" : ""), iconSize: null, iconAnchor: [0, 0] }),
-    }).addTo(map);
-    // 화롄 숫자 클러스터 바로 오른쪽에 붙이기: 화롄에 가장 가까운 핀의 보이는 부모(클러스터) 위치로 이동
-    function snapToHualienCluster() {
-      let best = null, bd = Infinity;
-      markerLayer.getLayers().forEach(m => {
-        const ll = m.getLatLng(); const d = (ll.lat - HUALIEN[0]) ** 2 + (ll.lng - HUALIEN[1]) ** 2;
-        if (d < bd) { bd = d; best = m; }
-      });
-      if (!best || bd > 0.25) return;
-      const vp = markerLayer.getVisibleParent(best) || best;
-      promo.setLatLng(vp.getLatLng());
-    }
-    const el = promo.getElement();
-    const a = el && el.querySelector(".taroko-promo");
-    if (a) {
-      L.DomEvent.disableClickPropagation(a);
-    }
-    // 첫 로드 때 fitBounds가 일으키는 줌은 무시하고, 그 뒤 사용자의 줌에서만 숨김
-    let armed = false;
-    armTarokoPromo = () => setTimeout(() => { snapToHualienCluster(); armed = true; }, 1200);
-    map.on("zoomstart", function hide() { if (!armed) return; map.removeLayer(promo); map.off("zoomstart", hide); });
-    setTimeout(() => { armed = true; }, 8000); // 데이터 로드 실패 대비
-  })();
-
   function catById(id) { return CATEGORIES.find(c => c.id === id); }
 
   const NEW_SPOT_WINDOW_MS = 1000 * 60 * 60 * 72; // 최근 등록 뱃지 노출 기간(72시간)
@@ -194,10 +152,9 @@
     const loadingPill = document.getElementById("homeMapLoading");
     const { data, error } = await sb.from("eats").select("*").order("created_at", { ascending: false });
     if (loadingPill) loadingPill.style.display = "none";
-    if (error) { console.error(error); armTarokoPromo(); return; }
+    if (error) { console.error(error); return; }
     spots = data || [];
     renderMarkers();
-    armTarokoPromo();
     // region.html에서 특정 지역으로 들어온 경우엔 그 지역 줌을 유지하고,
     // category-*.html처럼 카테고리 하나로 들어온 경우엔 그 카테고리 핀들만 기준으로 범위를 맞추며,
     // 홈 화면의 전체 지도일 때만 등록된 핀 전체가 보이도록 범위를 맞춘다

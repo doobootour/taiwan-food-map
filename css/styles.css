@@ -1893,18 +1893,6 @@ body.tfm-admin-editing [data-i18n], body.tfm-admin-editing [data-i18n-html] {
   .tfm-admin-panel { right: 10px; width: 190px; padding: 14px 12px; }
 }
 
-/* 홈 지도 타이루거 광고 말풍선 */
-.taroko-promo-wrap { background: none; border: 0; }
-.taroko-promo { position: absolute; left: 0; top: 0; transform: translate(40px, -50%); display: block; width: max-content; max-width: 220px; padding: 12px 16px; background: #fff; color: #1f3b57; border: 3px solid #1ea7c5; border-radius: 16px; box-shadow: 0 6px 18px rgba(0,0,0,.25); font-size: 16px; font-weight: 800; line-height: 1.35; text-decoration: none; white-space: normal; cursor: pointer; }
-.taroko-promo::after { content: ""; position: absolute; left: -22px; top: 50%; margin-top: -10px; border: 10px solid transparent; border-right: 12px solid #1ea7c5; }
-.taroko-promo:hover { background: #effbfe; }
-.tp-photo { display: none; position: absolute; left: 0; top: calc(100% + 10px); width: 280px; height: auto; border-radius: 12px; border: 3px solid #fff; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
-.taroko-promo:hover .tp-photo, .taroko-promo.open .tp-photo { display: block; }
-.taroko-promo-wrap.narrow .taroko-promo { transform: translate(30px, -50%); max-width: 120px; padding: 8px 10px; font-size: 14px; border-width: 2px; }
-.taroko-promo-wrap.narrow .taroko-promo::after { left: -20px; border-right-width: 10px; }
-@media (hover: none) { .taroko-promo .tp-photo { display: none !important; } }
-/* 모바일: 말풍선 바로 위에 작은 사진 상시 노출 (탭하면 링크로 이동) */
-.taroko-promo-wrap.narrow .tp-photo { display: block !important; position: absolute; left: 0; top: auto; bottom: calc(100% + 6px); width: 120px; height: 68px; object-fit: cover; border-radius: 10px; border: 2px solid #fff; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
 @media (max-width: 640px) {
   .map-fab-col { flex-direction: row; align-items: flex-end; }
 }
@@ -1969,4 +1957,43 @@ body.tfm-admin-editing [data-i18n], body.tfm-admin-editing [data-i18n-html] {
 }
 @media (prefers-reduced-motion: reduce) {
   .my-loc-pulse { animation: none; opacity: 0.5; }
+}
+
+/* ===================== 홈 지도 아래 타이루거 배너 (KO 홈 전용) ===================== */
+.taroko-banner {
+  display: block;
+  margin-top: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  color: var(--ink);
+  text-decoration: none;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.taroko-banner:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+.taroko-banner-media { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--surface-sunk); }
+.taroko-banner-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+.taroko-banner-body {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px 16px 14px 18px;
+}
+.taroko-banner-copy { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.taroko-banner-eyebrow { font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; color: var(--terracotta-dark); text-transform: uppercase; }
+.taroko-banner-title { font-size: 17px; font-weight: 800; line-height: 1.35; letter-spacing: -0.01em; word-break: keep-all; }
+.taroko-banner-cta {
+  flex: none; display: inline-flex; align-items: center; gap: 4px;
+  padding: 8px 13px; border-radius: var(--radius-full);
+  background: var(--terracotta); color: #fff; font-size: 13px; font-weight: 700; white-space: nowrap;
+}
+.taroko-banner:hover .taroko-banner-cta { background: var(--terracotta-dark); }
+@media (min-width: 721px) {
+  .taroko-banner { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(280px, 1fr); margin-top: 24px; }
+  .taroko-banner-media { aspect-ratio: 21 / 9; min-height: 260px; }
+  .taroko-banner-body { flex-direction: column; align-items: flex-start; justify-content: center; gap: 18px; padding: 28px 32px; background: var(--surface); }
+  .taroko-banner-copy { gap: 8px; }
+  .taroko-banner-eyebrow { font-size: 12.5px; }
+  .taroko-banner-title { font-size: clamp(22px, 2.1vw, 28px); line-height: 1.3; }
+  .taroko-banner-cta { padding: 10px 18px; font-size: 14px; }
 }
