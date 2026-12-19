@@ -417,7 +417,10 @@ if (initialRegion) {
 document.getElementById("locateBtn").addEventListener("click", () => {
   if (!navigator.geolocation) { showToast(t("toast_no_geolocation")); return; }
   navigator.geolocation.getCurrentPosition(
-    pos => map.setView([pos.coords.latitude, pos.coords.longitude], 15),
+    pos => {
+      showMyLocation(map, pos.coords.latitude, pos.coords.longitude, pos.coords.accuracy);
+      map.setView([pos.coords.latitude, pos.coords.longitude], 15);
+    },
     () => showToast(t("toast_check_permission"))
   );
 });

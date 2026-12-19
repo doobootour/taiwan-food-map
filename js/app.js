@@ -419,3 +419,63 @@ function registerReveal(root = document) {
 window.registerReveal = registerReveal;
 
 registerReveal(document);
+
+// ===================== 내 위치 핀 (홈·지역·카테고리 지도 + 전체 지도 공용) =====================
+// '내 주변 맛집 찾기'를 눌러 위치를 받으면, 맛집 핀(갈색 물방울)과 확실히 구분되는 파란 핀 + 퍼지는 파란 점을
+// 현재 위치에 꽂고 "내 위치" 라벨을 붙인다. 지도마다 하나만 두고, 다시 누르면 같은 핀을 새 위치로 옮긴다.
+const myLocationLayers = new Map(); // map -> { marker, circle }
+
+function myLocationLabel() {
+  return typeof t === "function" ? t("my_location") : "내 위치";
+}
+
+function myLocationIcon() {
+  const html = `
+    <div class="my-loc">
+      <span class="my-loc-label">${escapeHtml(myLocationLabel())}</span>
+      <span class="my-loc-pulse"></span>
+      <svg class="my-loc-pin" viewBox="0 0 32 42" width="32" height="42" aria-hidden="true">
+        <path d="M16 1C8 1 2 7 2 15c0 10.5 14 26 14 26s14-15.5 14-26C30 7 24 1 16 1z" fill="#1a73e8" stroke="#fff" stroke-width="2.5"/>
+        <circle cx="16" cy="15" r="5.5" fill="#fff"/>
+      </svg>
+    </div>`;
+  return L.divIcon({ html, className: "my-loc-wrap", iconSize: [32, 42], iconAnchor: [16, 41] });
+}
+
+function showMyLocation(map, lat, lng, accuracy) {
+  if (!map || typeof L === "undefined") return;
+  const latlng = L.latLng(lat, lng);
+  let entry = myLocationLayers.get(map);
+  if (entry) {
+    entry.marker.setLatLng(latlng).setIcon(myLocationIcon());
+  } else {
+    const marker = L.marker(latlng, {
+      icon: myLocationIcon(),
+      zIndexOffset: 1000,
+      interactive: false,
+      keyboard: false,
+      title: myLocationLabel(),
+      alt: myLocationLabel(),
+    }).addTo(map);
+    entry = { marker, circle: null };
+    myLocationLayers.set(map, entry);
+  }
+  // 위치 정확도 반경: 너무 작거나(실내 GPS 오차 수준) 너무 크면 그리지 않는다
+  const radius = Number(accuracy);
+  const showCircle = Number.isFinite(radius) && radius >= 30 && radius <= 3000;
+  if (showCircle) {
+    if (entry.circle) entry.circle.setLatLng(latlng).setRadius(radius);
+    else entry.circle = L.circle(latlng, {
+      radius, interactive: false,
+      color: "#1a73e8", weight: 1, opacity: 0.35,
+      fillColor: "#1a73e8", fillOpacity: 0.08,
+    }).addTo(map);
+  } else if (entry.circle) {
+    map.removeLayer(entry.circle);
+    entry.circle = null;
+  }
+}
+
+document.addEventListener("tfm:langchange", () => {
+  myLocationLayers.forEach(entry => entry.marker.setIcon(myLocationIcon()));
+});
