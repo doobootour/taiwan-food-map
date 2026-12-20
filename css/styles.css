@@ -1997,3 +1997,87 @@ body.tfm-admin-editing [data-i18n], body.tfm-admin-editing [data-i18n-html] {
   .taroko-banner-title { font-size: clamp(22px, 2.1vw, 28px); line-height: 1.3; }
   .taroko-banner-cta { padding: 10px 18px; font-size: 14px; }
 }
+
+
+/* ===== 지도 카테고리 칩: 항상 보이는 가로 스크롤 바 (구글맵/네이버지도 방식) ===== */
+.chip-strip .filter-panel-body,
+.map-filter-panel.embedded.chip-strip .filter-panel-body {
+  max-height: none;
+  overflow: visible;
+  padding: 10px 0 10px 14px;
+}
+.map-filter-panel.embedded.chip-strip .filter-panel-body { padding: 10px 0 10px 24px; }
+.chip-strip-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  padding-right: 10px;
+}
+.chip-strip .map-filter-bar {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-wrap: nowrap;
+  gap: 6px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  padding: 2px 22px 2px 0;
+  /* 오른쪽 끝 흐림: 옆으로 더 넘길 수 있다는 표시 */
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 22px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 22px), transparent);
+}
+.chip-strip .map-filter-bar::-webkit-scrollbar { display: none; }
+.chip-strip .filter-chip {
+  padding: 7px 12px;
+  font-size: 12.5px;
+  background: var(--surface);
+  border-color: var(--border);
+  cursor: pointer;
+}
+.chip-strip .filter-chip-all { padding: 7px 14px; }
+.chip-strip .filter-chip:hover { border-color: var(--terracotta); color: var(--terracotta-dark); }
+.chip-strip .filter-chip.active,
+.chip-strip .filter-chip.active:hover {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: #fff;
+}
+.chip-strip-expand {
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  margin-top: 1px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.chip-strip-expand-ico {
+  font-size: 12px;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+.chip-strip.chips-expanded .chip-strip-expand-ico { transform: rotate(180deg); }
+.chip-strip.chips-expanded .chip-strip-expand { background: var(--terracotta-tint); border-color: var(--terracotta-tint); color: var(--terracotta-dark); }
+.chip-strip.chips-expanded .map-filter-bar {
+  flex-wrap: wrap;
+  overflow: visible;
+  padding-right: 0;
+  -webkit-mask-image: none;
+  mask-image: none;
+  max-height: min(52vh, 360px);
+  overflow-y: auto;
+}
+@media (max-width: 720px) {
+  .map-filter-panel.embedded.chip-strip .filter-panel-body { padding: 8px 0 8px 14px; }
+  .chip-strip .filter-panel-body { padding: 8px 0 8px 10px; }
+  .chip-strip-row { padding-right: 8px; }
+}

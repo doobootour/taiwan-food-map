@@ -205,7 +205,7 @@ function renderMarkers() {
         popupEl.addEventListener("mouseenter", clearHoverCloseTimer);
         popupEl.addEventListener("mouseleave", scheduleHoverClose);
       }
-      filterPanel.classList.remove("expanded");
+      collapseChipGrid();
       document.querySelectorAll(".vote-btn").forEach(btn => {
         btn.onclick = (e) => {
           e.stopPropagation();
@@ -249,79 +249,116 @@ async function loadSpots() {
   renderMarkers();
 }
 
-/* ===================== Filter chips (다중 선택) ===================== */
+/* ===================== Filter chips ===================== */
 const filterBar = document.getElementById("mapFilterBar");
-const filterCountEl = document.getElementById("filterCount");
 const filterPanel = document.getElementById("mapFilterPanel");
-const filterToggleBtn = document.getElementById("filterToggleBtn");
-
-filterToggleBtn.addEventListener("click", () => {
-  filterPanel.classList.toggle("expanded");
-});
-
-/* ===================== Hualien tour promo ===================== */
-// 화롄 근처를 보고 있을 때(진입 경로와 무관하게, 지도를 팬/줌해서 들어와도) 항상 뜨도록
-// 지도 중심이 화롄 좌표에서 일정 거리 이내인지를 이동할 때마다 체크한다.
-const tourPromoEl = document.getElementById("mapTourPromo");
-const [HUALIEN_LAT, HUALIEN_LNG] = REGION_VIEWS.hualien.center;
-let popupIsOpen = false; // 배너가 지도 상단에 고정되어 있어 열린 팝업과 겹칠 수 있으므로 팝업이 떠 있는 동안은 숨긴다
-function isViewingHualien() {
-  if (map.getZoom() < 10) return false; // 전국 축소 화면에서는 우연히 중심이 겹쳐도 노출하지 않음
-  const c = map.getCenter();
-  const dLat = c.lat - HUALIEN_LAT;
-  const dLng = (c.lng - HUALIEN_LNG) * Math.cos(HUALIEN_LAT * Math.PI / 180);
-  const distKm = Math.sqrt(dLat * dLat + dLng * dLng) * 111;
-  return distKm < 30; // 화롄 시내~타이루거~해안 도로를 넉넉히 포함하는 반경
+/* ---------- 카테고리 칩: 항상 보이는 가로 스크롤 바 + '전체' ----------
+   기본은 '전체'(모든 핀 표시, 개별 칩은 꺼진 상태).
+   '전체'에서 메뉴 칩을 누르면 그 메뉴만 보이고, 필터 중에는 칩을 눌러 더하거나 빼며,
+   마지막 칩을 다시 누르거나 '전체'를 누르면 '전체'로 돌아간다(핀 0개 상태 없음). */
+const ALL_CAT_IDS = CATEGORIES.map(c => c.id);
+function isAllCats() { return activeCats.size === ALL_CAT_IDS.length; }
+function selectAllCats() { activeCats = new Set(ALL_CAT_IDS); }
+function toggleCatChip(id) {
+  if (isAllCats()) { activeCats = new Set([id]); return; }
+  if (activeCats.has(id)) {
+    activeCats.delete(id);
+    if (activeCats.size === 0) selectAllCats();
+  } else {
+    activeCats.add(id);
+    if (activeCats.size === ALL_CAT_IDS.length) selectAllCats();
+  }
 }
-function updateTourPromoVisibility() {
-  if (sessionStorage.getItem("tfm_hualien_promo_dismissed")) { tourPromoEl.hidden = true; return; }
-  tourPromoEl.hidden = popupIsOpen || !isViewingHualien();
+// 홈 '무엇을 먹어볼까요?' 칩과 같은 순서: 추천 메뉴 먼저, 나머지는 언어별 가나다/A–Z
+function chipOrderCategories(lang) {
+  const quick = QUICK_PICK_IDS.map(id => catById(id)).filter(Boolean);
+  const rest = sortedCategories(lang).filter(c => !QUICK_PICK_IDS.includes(c.id));
+  return [...quick, ...rest];
 }
-map.on("moveend", updateTourPromoVisibility);
-map.on("popupopen", () => { popupIsOpen = true; updateTourPromoVisibility(); });
-map.on("popupclose", () => { popupIsOpen = false; updateTourPromoVisibility(); });
-updateTourPromoVisibility();
-document.getElementById("mapTourPromoClose").addEventListener("click", (e) => {
-  e.preventDefault();
-  e.stopPropagation();
-  tourPromoEl.hidden = true;
-  sessionStorage.setItem("tfm_hualien_promo_dismissed", "1");
-});
-
-function renderFilterBar() {
-  const lang = getLang();
-  filterBar.innerHTML = sortedCategories(lang).map(c => `
-    <button class="filter-chip ${activeCats.has(c.id) ? "active" : ""}" data-cat="${c.id}">
-      <span class="chip-ico">${catIconHtml(c)}</span>${c[lang]}
-    </button>
-  `).join("");
-  filterBar.querySelectorAll(".filter-chip").forEach(chip => {
-    chip.addEventListener("click", () => {
-      const id = chip.dataset.cat;
-      if (activeCats.has(id)) activeCats.delete(id); else activeCats.add(id);
-      renderFilterBar();
-      renderMarkers();
-    });
+function buildChipStrip(panel, bar, toggleBtn, selectBtn, clearBtn) {
+  if (!panel || !bar) return null;
+  panel.classList.add("chip-strip");
+  panel.classList.remove("expanded");
+  if (toggleBtn) toggleBtn.remove();
+  const head = (selectBtn && selectBtn.parentElement) || (clearBtn && clearBtn.parentElement);
+  if (head && head.classList.contains("filter-panel-head")) head.remove();
+  const body = bar.parentElement;
+  const row = document.createElement("div");
+  row.className = "chip-strip-row";
+  body.insertBefore(row, bar);
+  row.appendChild(bar);
+  const expandBtn = document.createElement("button");
+  expandBtn.type = "button";
+  expandBtn.className = "chip-strip-expand";
+  expandBtn.setAttribute("aria-expanded", "false");
+  expandBtn.innerHTML = '<span class="chip-strip-expand-ico" aria-hidden="true">▾</span>';
+  row.appendChild(expandBtn);
+  const updateExpandLabel = () => {
+    const label = panel.classList.contains("chips-expanded") ? t("filter_chips_collapse") : t("filter_chips_expand");
+    expandBtn.setAttribute("aria-label", label);
+    expandBtn.title = label;
+  };
+  expandBtn.addEventListener("click", () => {
+    const open = panel.classList.toggle("chips-expanded");
+    expandBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    updateExpandLabel();
+    if (!open) bar.scrollLeft = 0;
   });
-  if (filterCountEl) {
-    filterCountEl.textContent = activeCats.size === CATEGORIES.length
-      ? t("filter_all")
-      : t("filter_selected_count", { n: activeCats.size });
+  updateExpandLabel();
+  document.addEventListener("tfm:langchange", updateExpandLabel);
+  return { expandBtn, updateExpandLabel };
+}
+function chipStripHtml(lang) {
+  const all = isAllCats();
+  const allChip = `<button type="button" class="filter-chip filter-chip-all ${all ? "active" : ""}" data-cat="__all__" aria-pressed="${all}">${t("filter_all")}</button>`;
+  return allChip + chipOrderCategories(lang).map(c => {
+    const on = !all && activeCats.has(c.id);
+    return `<button type="button" class="filter-chip ${on ? "active" : ""}" data-cat="${c.id}" aria-pressed="${on}">
+      <span class="chip-ico">${catIconHtml(c)}</span>${c[lang]}
+    </button>`;
+  }).join("");
+}
+function scrollActiveChipIntoView(bar, panel) {
+  if (!bar || panel.classList.contains("chips-expanded")) return;
+  const chip = bar.querySelector(".filter-chip.active");
+  if (!chip || chip.dataset.cat === "__all__") { bar.scrollLeft = 0; return; }
+  const left = chip.offsetLeft - bar.offsetLeft;
+  const right = left + chip.offsetWidth;
+  if (left < bar.scrollLeft || right > bar.scrollLeft + bar.clientWidth) {
+    bar.scrollLeft = Math.max(0, left - 12);
   }
 }
 
-document.getElementById("selectAllBtn").addEventListener("click", () => {
-  activeCats = new Set(CATEGORIES.map(c => c.id));
-  renderFilterBar();
-  renderMarkers();
-});
-document.getElementById("clearAllBtn").addEventListener("click", () => {
-  activeCats = new Set();
-  renderFilterBar();
-  renderMarkers();
-});
+buildChipStrip(
+  filterPanel.querySelector(".map-filter-card"),
+  filterBar,
+  document.getElementById("filterToggleBtn"),
+  document.getElementById("selectAllBtn"),
+  document.getElementById("clearAllBtn")
+);
+function collapseChipGrid() {
+  const card = filterPanel.querySelector(".map-filter-card");
+  if (!card || !card.classList.contains("chips-expanded")) return;
+  const btn = card.querySelector(".chip-strip-expand");
+  if (btn) btn.click();
+}
+
+function renderFilterBar() {
+  const lang = getLang();
+  filterBar.innerHTML = chipStripHtml(lang);
+  filterBar.querySelectorAll(".filter-chip").forEach(chip => {
+    chip.addEventListener("click", () => {
+      const id = chip.dataset.cat;
+      if (id === "__all__") selectAllCats(); else toggleCatChip(id);
+      renderFilterBar();
+      renderMarkers();
+      scrollActiveChipIntoView(filterBar, filterPanel.querySelector(".map-filter-card"));
+    });
+  });
+}
 
 renderFilterBar();
+if (initialCat) scrollActiveChipIntoView(filterBar, filterPanel.querySelector(".map-filter-card"));
 loadSpots();
 
 /* ===================== Search by name/address ===================== */
@@ -337,7 +374,7 @@ function closeSearchResults() {
 
 function jumpToSpot(spot) {
   if (!activeCats.has(spot.category)) {
-    activeCats.add(spot.category);
+    if (isAllCats()) activeCats = new Set([spot.category]); else activeCats.add(spot.category);
     renderFilterBar();
     renderMarkers();
   }
@@ -392,7 +429,7 @@ function runSearch(query) {
 
 searchInput.addEventListener("input", () => runSearch(searchInput.value));
 searchInput.addEventListener("focus", () => {
-  filterPanel.classList.remove("expanded");
+  collapseChipGrid();
   if (searchInput.value.trim()) runSearch(searchInput.value);
 });
 searchClearBtn.addEventListener("click", () => {
@@ -791,7 +828,7 @@ document.getElementById("addFab").addEventListener("click", () => startAddFlow(m
 document.getElementById("registerBtn").addEventListener("click", () => startAddFlow(map.getCenter()));
 document.getElementById("cancelBtn").addEventListener("click", closeSheet);
 // 지도 클릭으로는 등록 위치를 정하지 않는다 (위치는 붙여 넣은 구글맵 링크로만 정함)
-map.on("click", () => { filterPanel.classList.remove("expanded"); });
+map.on("click", () => { collapseChipGrid(); });
 
 // 다른 페이지의 "추가하기" 버튼에서 ?add=1 로 넘어온 경우 자동으로 등록 시트 열기
 if (initialAdd) startAddFlow(map.getCenter());

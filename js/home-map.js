@@ -24,7 +24,7 @@
 
   // scrollWheelZoom을 꺼서 페이지 스크롤 중 지도가 갑자기 확대/축소되지 않게 함
   const map = L.map("homeMap", { zoomControl: false, scrollWheelZoom: false }).setView(embeddedStartView.center, embeddedStartView.zoom);
-  map.on("click", () => { map.scrollWheelZoom.enable(); filterPanel.classList.remove("expanded"); });
+  map.on("click", () => { map.scrollWheelZoom.enable(); collapseChipGrid(); });
   map.on("mouseout", () => map.scrollWheelZoom.disable());
   L.control.zoom({ position: "bottomleft" }).addTo(map);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -136,7 +136,7 @@
       marker.bindPopup(popupHtml(spot));
       if (window.tfmHoverPopup) window.tfmHoverPopup(marker);
       marker.on("popupopen", () => {
-        filterPanel.classList.remove("expanded");
+        collapseChipGrid();
         document.querySelectorAll(".vote-btn").forEach(btn => {
           btn.onclick = (e) => {
             e.stopPropagation();
@@ -166,46 +166,114 @@
   }
 
   const filterBar = document.getElementById("homeFilterBar");
-  const filterCountEl = document.getElementById("homeFilterCount");
   const filterPanel = document.getElementById("homeFilterPanel");
-  const filterToggleBtn = document.getElementById("homeFilterToggleBtn");
 
-  filterToggleBtn.addEventListener("click", () => {
-    filterPanel.classList.toggle("expanded");
-  });
-
-  function renderFilterBar() {
-    const lang = getLang();
-    filterBar.innerHTML = sortedCategories(lang).map(c => `
-      <button class="filter-chip ${activeCats.has(c.id) ? "active" : ""}" data-cat="${c.id}">
-        <span class="chip-ico">${catIconHtml(c)}</span>${c[lang]}
-      </button>
-    `).join("");
-    filterBar.querySelectorAll(".filter-chip").forEach(chip => {
-      chip.addEventListener("click", () => {
-        const id = chip.dataset.cat;
-        if (activeCats.has(id)) activeCats.delete(id); else activeCats.add(id);
-        renderFilterBar();
-        renderMarkers();
-      });
+  /* ---------- 카테고리 칩: 항상 보이는 가로 스크롤 바 + '전체' ----------
+     기본은 '전체'(모든 핀 표시, 개별 칩은 꺼진 상태).
+     '전체'에서 메뉴 칩을 누르면 그 메뉴만 보이고, 필터 중에는 칩을 눌러 더하거나 빼며,
+     마지막 칩을 다시 누르거나 '전체'를 누르면 '전체'로 돌아간다(핀 0개 상태 없음). */
+  const ALL_CAT_IDS = CATEGORIES.map(c => c.id);
+  function isAllCats() { return activeCats.size === ALL_CAT_IDS.length; }
+  function selectAllCats() { activeCats = new Set(ALL_CAT_IDS); }
+  function toggleCatChip(id) {
+    if (isAllCats()) { activeCats = new Set([id]); return; }
+    if (activeCats.has(id)) {
+      activeCats.delete(id);
+      if (activeCats.size === 0) selectAllCats();
+    } else {
+      activeCats.add(id);
+      if (activeCats.size === ALL_CAT_IDS.length) selectAllCats();
+    }
+  }
+  // 홈 '무엇을 먹어볼까요?' 칩과 같은 순서: 추천 메뉴 먼저, 나머지는 언어별 가나다/A–Z
+  function chipOrderCategories(lang) {
+    const quick = QUICK_PICK_IDS.map(id => catById(id)).filter(Boolean);
+    const rest = sortedCategories(lang).filter(c => !QUICK_PICK_IDS.includes(c.id));
+    return [...quick, ...rest];
+  }
+  function buildChipStrip(panel, bar, toggleBtn, selectBtn, clearBtn) {
+    if (!panel || !bar) return null;
+    panel.classList.add("chip-strip");
+    panel.classList.remove("expanded");
+    if (toggleBtn) toggleBtn.remove();
+    const head = (selectBtn && selectBtn.parentElement) || (clearBtn && clearBtn.parentElement);
+    if (head && head.classList.contains("filter-panel-head")) head.remove();
+    const body = bar.parentElement;
+    const row = document.createElement("div");
+    row.className = "chip-strip-row";
+    body.insertBefore(row, bar);
+    row.appendChild(bar);
+    const expandBtn = document.createElement("button");
+    expandBtn.type = "button";
+    expandBtn.className = "chip-strip-expand";
+    expandBtn.setAttribute("aria-expanded", "false");
+    expandBtn.innerHTML = '<span class="chip-strip-expand-ico" aria-hidden="true">▾</span>';
+    row.appendChild(expandBtn);
+    const updateExpandLabel = () => {
+      const label = panel.classList.contains("chips-expanded") ? t("filter_chips_collapse") : t("filter_chips_expand");
+      expandBtn.setAttribute("aria-label", label);
+      expandBtn.title = label;
+    };
+    expandBtn.addEventListener("click", () => {
+      const open = panel.classList.toggle("chips-expanded");
+      expandBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      updateExpandLabel();
+      if (!open) bar.scrollLeft = 0;
     });
-    if (filterCountEl) {
-      filterCountEl.textContent = activeCats.size === CATEGORIES.length ? t("filter_all") : t("filter_selected_count", { n: activeCats.size });
+    updateExpandLabel();
+    document.addEventListener("tfm:langchange", updateExpandLabel);
+    return { expandBtn, updateExpandLabel };
+  }
+  function chipStripHtml(lang) {
+    const all = isAllCats();
+    const allChip = `<button type="button" class="filter-chip filter-chip-all ${all ? "active" : ""}" data-cat="__all__" aria-pressed="${all}">${t("filter_all")}</button>`;
+    return allChip + chipOrderCategories(lang).map(c => {
+      const on = !all && activeCats.has(c.id);
+      return `<button type="button" class="filter-chip ${on ? "active" : ""}" data-cat="${c.id}" aria-pressed="${on}">
+        <span class="chip-ico">${catIconHtml(c)}</span>${c[lang]}
+      </button>`;
+    }).join("");
+  }
+  function scrollActiveChipIntoView(bar, panel) {
+    if (!bar || panel.classList.contains("chips-expanded")) return;
+    const chip = bar.querySelector(".filter-chip.active");
+    if (!chip || chip.dataset.cat === "__all__") { bar.scrollLeft = 0; return; }
+    const left = chip.offsetLeft - bar.offsetLeft;
+    const right = left + chip.offsetWidth;
+    if (left < bar.scrollLeft || right > bar.scrollLeft + bar.clientWidth) {
+      bar.scrollLeft = Math.max(0, left - 12);
     }
   }
 
-  document.getElementById("homeSelectAllBtn").addEventListener("click", () => {
-    activeCats = new Set(CATEGORIES.map(c => c.id));
-    renderFilterBar();
-    renderMarkers();
-  });
-  document.getElementById("homeClearAllBtn").addEventListener("click", () => {
-    activeCats = new Set();
-    renderFilterBar();
-    renderMarkers();
-  });
+  buildChipStrip(
+    filterPanel, filterBar,
+    document.getElementById("homeFilterToggleBtn"),
+    document.getElementById("homeSelectAllBtn"),
+    document.getElementById("homeClearAllBtn")
+  );
+  // 지도나 핀 팝업을 누르면 펼쳐 둔 칩 그리드를 다시 한 줄로 접는다
+  function collapseChipGrid() {
+    if (!filterPanel.classList.contains("chips-expanded")) return;
+    const btn = filterPanel.querySelector(".chip-strip-expand");
+    if (btn) btn.click();
+  }
+
+  function renderFilterBar() {
+    const lang = getLang();
+    filterBar.innerHTML = chipStripHtml(lang);
+    filterBar.querySelectorAll(".filter-chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        const id = chip.dataset.cat;
+        if (id === "__all__") selectAllCats(); else toggleCatChip(id);
+        renderFilterBar();
+        renderMarkers();
+        scrollActiveChipIntoView(filterBar, filterPanel);
+      });
+    });
+  }
 
   renderFilterBar();
+  if (embeddedCategory) scrollActiveChipIntoView(filterBar, filterPanel);
   loadSpots();
 
   // ===================== FAB: 내 위치 / 맛집 추가 =====================
