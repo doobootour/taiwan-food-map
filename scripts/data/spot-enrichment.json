@@ -29124,6 +29124,206 @@
    },
    "method": "polished",
    "checked_at": "2026-12-18"
+  },
+  "1051": {
+   "name_zh": "泮咖啡",
+   "address_zh": "813高雄市左營區中南里蓮潭路176號",
+   "address_en": "PAMMA COFFEE, No. 176號, Liantan Rd, Zhongnan Village, Zuoying District, Kaohsiung City, 대만 813",
+   "hours_summary": [
+    "매일 오전 11:00~오후 8:00"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "리소토(燉飯)"
+    },
+    {
+     "name": "龍虎塔"
+    },
+    {
+     "name": "烘蛋"
+    }
+   ],
+   "menu_source": "topics",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "가오슝 左營區에 있는 카페예요. 구글 지도 기준 휴무일 없이 매일 열어요. 구글 리뷰에서는 리소토(燉飯), 龍虎塔, 烘蛋 등이 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJJ7owGnYFbjQR3I-lJEvjuVs",
+    "rating": 4.5,
+    "reviews": 3741
+   },
+   "method": "auto",
+   "checked_at": "2026-12-21"
+  },
+  "1052": {
+   "name_zh": "悅品中餐廳-Hotel dùa 林森館",
+   "address_zh": "800高雄市新興區東坡里林森一路165號3F",
+   "address_en": "800 대만 Kaohsiung City, Sinsing District, Dongpo Village, Linsen 1st Rd, 165號 열품항식찬청 3F",
+   "hours_summary": [
+    "월~금 오전 11:30~오후 2:00, 오후 5:30~9:00",
+    "토~일 오전 11:15~오후 2:30, 오후 5:15~9:00"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": {
+    "label": "메이리다오역 美麗島站",
+    "zh": "美麗島站",
+    "distance": "250m",
+    "meters": 250
+   },
+   "menu": [
+    {
+     "name": "오리구이(烤鴨)"
+    },
+    {
+     "name": "烤乳豬"
+    }
+   ],
+   "menu_source": "topics",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "가오슝 新興區에 있는 차찬탱이에요. 메이리다오역 美麗島站에서 직선 약 250m 거리예요. 구글 지도 기준 휴무일 없이 매일 열어요. 구글 리뷰에서는 오리구이(烤鴨), 烤乳豬 등이 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJn-aZvY4EbjQReAIpQ_a9Imc",
+    "rating": 4.3,
+    "reviews": 3890
+   },
+   "method": "auto",
+   "checked_at": "2026-12-21"
+  },
+  "1053": {
+   "name_zh": "喜園川菜小吃",
+   "address_zh": "801高雄市前金區青山里大同一路208號",
+   "address_en": "801 대만 Kaohsiung City, Qianjin District, Qingshan Village, Datong 1st Rd, 208號喜園川菜小吃",
+   "hours_summary": [
+    "월~화 오전 11:00~오후 2:00, 오후 5:00~9:00",
+    "목~일 오전 11:00~오후 2:00, 오후 5:00~9:00"
+   ],
+   "closed_days": "수요일",
+   "mrt": {
+    "label": "메이리다오역 美麗島站",
+    "zh": "美麗島站",
+    "distance": "400m",
+    "meters": 400
+   },
+   "menu": [
+    {
+     "name": "은사권(銀絲卷)"
+    },
+    {
+     "name": "우겅창왕(五更腸旺)"
+    },
+    {
+     "name": "파인애플(鳳梨)"
+    }
+   ],
+   "menu_source": "topics",
+   "price_range": "1인 약 NT$400~800 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$400-800",
+   "intro": "가오슝 前金區에 있는 사천 요리 전문식당이에요. 메이리다오역 美麗島站에서 직선 약 400m 거리예요. 구글 지도 기준 수요일은 쉬어요. 구글 리뷰에서는 은사권(銀絲卷), 우겅창왕(五更腸旺), 파인애플(鳳梨) 등이 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJixmUXIgEbjQRgqltxmKPn7o",
+    "rating": 4,
+    "reviews": 1055
+   },
+   "method": "auto",
+   "checked_at": "2026-12-21"
+  },
+  "1056": {
+   "name_zh": "阿泉爌肉飯",
+   "address_zh": "500彰化縣彰化市光華里成功路216號",
+   "address_en": "500 대만 Changhua County, Changhua City, Guanghua Village, Chenggong Rd, 216號阿泉爌肉飯",
+   "hours_summary": [
+    "월 오전 7:00~오후 1:30",
+    "목~일 오전 7:00~오후 1:30"
+   ],
+   "closed_days": "화요일, 수요일",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "콩러우판(爌肉飯)"
+    }
+   ],
+   "menu_source": "name",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "장화 彰化市에 있는 대만 레스토랑이에요. 구글 지도 기준 화요일, 수요일은 쉬어요.",
+   "google": {
+    "place_id": "ChIJW9I93pA4aTQR3qef2kWPv8Q",
+    "rating": 4.2,
+    "reviews": 7023
+   },
+   "method": "auto",
+   "checked_at": "2026-12-21"
+  },
+  "1057": {
+   "name_zh": "永和豆漿（正宗漢口店）",
+   "address_zh": "108臺北市萬華區萬壽里漢口街二段30號",
+   "address_en": "용허또우장 No. 30號, Section 2, Hankou St, Wanshou Village, Wanhua District, Taipei City, 대만 108",
+   "hours_summary": [
+    "매일 오전 12:00~오후 2:30, 오후 7:00~오전 12:00"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": {
+    "label": "시먼역 西門站",
+    "zh": "西門站",
+    "distance": "300m",
+    "meters": 300
+   },
+   "menu": [
+    {
+     "name": "샤오롱바오(小籠包)"
+    },
+    {
+     "name": "두유(豆漿)"
+    },
+    {
+     "name": "油炸麵團"
+    }
+   ],
+   "menu_source": "topics",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "타이베이 萬華區에 있는 아침식사 전문 식당이에요. 시먼역 西門站에서 직선 약 300m 거리예요. 구글 지도 기준 휴무일 없이 매일 열어요. 구글 리뷰에서는 샤오롱바오(小籠包), 두유(豆漿), 油炸麵團 등이 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJUZdmsQ6pQjQRIJAU5G6xJgs",
+    "rating": 3.6,
+    "reviews": 3622
+   },
+   "method": "auto",
+   "checked_at": "2026-12-21"
+  },
+  "1058": {
+   "name_zh": "北大行小籠包",
+   "address_zh": "110臺北市信義區正和里光復南路427號",
+   "address_en": "110 대만 Taipei City, Xinyi District, Zhenghe Village, Guangfu S Rd, 427號北大行小籠包",
+   "hours_summary": [
+    "수~일 오전 11:00~오후 1:50, 오후 5:00~8:00"
+   ],
+   "closed_days": "월요일, 화요일",
+   "mrt": {
+    "label": "국부기념관역 國父紀念館站",
+    "zh": "國父紀念館站",
+    "distance": "600m",
+    "meters": 600
+   },
+   "menu": [
+    {
+     "name": "샤오롱바오(小籠包)"
+    }
+   ],
+   "menu_source": "name",
+   "price_range": "1인 NT$200 이하 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$1-200",
+   "intro": "타이베이 信義區에 있는 중국 국수류 전문점이에요. 국부기념관역 國父紀念館站에서 직선 약 600m 거리예요. 구글 지도 기준 월요일, 화요일은 쉬어요.",
+   "google": {
+    "place_id": "ChIJaYaCVMirQjQRJ9HVrj8r94M",
+    "rating": 4.3,
+    "reviews": 1503
+   },
+   "method": "auto",
+   "checked_at": "2026-12-21"
   }
  },
  "skipped": {
@@ -29270,6 +29470,18 @@
   "967": {
    "reason": "구글 업체 정보 못 읽음(좌표형/이름형 링크)",
    "checked_at": "2026-12-16"
+  },
+  "1054": {
+   "reason": "구글 업체 정보 못 읽음(좌표형/이름형 링크)",
+   "checked_at": "2026-12-21"
+  },
+  "1055": {
+   "reason": "구글 업체 정보 못 읽음(좌표형/이름형 링크)",
+   "checked_at": "2026-12-21"
+  },
+  "1059": {
+   "reason": "구글 업체 정보 못 읽음(좌표형/이름형 링크)",
+   "checked_at": "2026-12-21"
   }
  }
 }
