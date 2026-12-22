@@ -1973,8 +1973,8 @@ body.tfm-admin-editing [data-i18n], body.tfm-admin-editing [data-i18n-html] {
   transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 .taroko-banner:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
-.taroko-banner-media { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--surface-sunk); }
-.taroko-banner-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+.taroko-banner-media { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--surface-sunk); }
+.taroko-banner-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 62%; }
 .taroko-banner-body {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 14px 16px 14px 18px;
@@ -1989,8 +1989,8 @@ body.tfm-admin-editing [data-i18n], body.tfm-admin-editing [data-i18n-html] {
 }
 .taroko-banner:hover .taroko-banner-cta { background: var(--terracotta-dark); }
 @media (min-width: 721px) {
-  .taroko-banner { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(280px, 1fr); margin-top: 24px; }
-  .taroko-banner-media { aspect-ratio: 21 / 9; min-height: 260px; }
+  .taroko-banner { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(280px, 1fr); margin-top: 24px; }
+  .taroko-banner-media { aspect-ratio: 4 / 3; min-height: 0; }
   .taroko-banner-body { flex-direction: column; align-items: flex-start; justify-content: center; gap: 18px; padding: 28px 32px; background: var(--surface); }
   .taroko-banner-copy { gap: 8px; }
   .taroko-banner-eyebrow { font-size: 12.5px; }
