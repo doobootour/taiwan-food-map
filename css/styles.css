@@ -1974,7 +1974,7 @@ body.tfm-admin-editing [data-i18n], body.tfm-admin-editing [data-i18n-html] {
 }
 .taroko-banner:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
 .taroko-banner-media { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--surface-sunk); }
-.taroko-banner-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 82%; }
+.taroko-banner-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
 .taroko-banner-body {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 14px 16px 14px 18px;
