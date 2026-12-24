@@ -39,6 +39,7 @@
     "kaohsiung-eda-theme-park-ticket-zuoying-eats",
     "kaohsiung-suzuka-circuit-park-ticket-nearby-eats",
     "kaohsiung-shoushan-zoo-tickets-kids-tips",
+    "taiwan-christmas-new-year-day-restaurants-night-markets",
   ];
   if (typeof module === "object" && module.exports) module.exports = { EN_BLOG_SLUGS };
   root.EN_BLOG_SLUGS = EN_BLOG_SLUGS;
