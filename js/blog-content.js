@@ -19,6 +19,28 @@
 
 const BLOG_LIST = [
   {
+    "slug": "taiwan-christmas-new-year-day-restaurants-night-markets",
+    "date": "2026-12-24",
+    "image": "assets/images/blog/taiwan-christmas-new-year-day-restaurants-night-markets-1.jpg",
+    "regions": [
+      "taipei",
+      "kaohsiung",
+      "tainan"
+    ],
+    "ko": {
+      "eyebrow": "대만 여행 정보 · 영업일·야시장",
+      "title": "크리스마스·1월 1일에 대만 식당과 야시장은 영업할까?",
+      "desc": "2026~2027 대만 국정 공휴일 기준 12월 25일(행헌기념일)과 1월 1일(원단) 휴일 여부, 백화점 식당가·야시장·개인 식당별 영업 경향과 구글맵·SNS 휴무 확인법을 정리했어요.",
+      "meta": "대만 전국 · 영업일·야시장"
+    },
+    "en": {
+      "eyebrow": "Taiwan Travel Guide · Holiday Hours & Night Markets",
+      "title": "Are Taiwan Restaurants and Night Markets Open on Christmas and January 1?",
+      "desc": "Official 2026–2027 Taiwan public holiday status for Dec 25 (Constitution Day) and Jan 1 (New Year's Day), typical hours for malls, night markets, and local eateries, and how to check closures in Chinese.",
+      "meta": "Taiwan-wide · Holiday Hours & Night Markets"
+    }
+  },
+  {
     "slug": "kaohsiung-suzuka-circuit-park-ticket-nearby-eats",
     "image": "assets/images/attractions/kaohsiung/suzuka-circuit-park.webp",
     "regions": [
@@ -2150,6 +2172,326 @@ const BLOG_LIST = [
 ];
 
 const BLOG_POSTS = {
+  "taiwan-christmas-new-year-day-restaurants-night-markets": {
+    "ko": {
+      "pageTitle": "크리스마스·1월 1일 대만 식당·야시장 영업 여부 | 2026~2027 휴무 확인법",
+      "metaDescription": "대만은 12월 25일(행헌기념일)과 1월 1일(원단)이 모두 국정 공휴일이에요. 백화점 식당가·야시장·개인 식당별 영업 경향, 연말 교통 통제, 구글맵·SNS 휴무 확인 키워드까지 한 번에 정리했어요.",
+      "ogTitle": "크리스마스·1월 1일에 대만 식당과 야시장은 영업할까?",
+      "eyebrow": "대만 여행 정보 · 영업일·야시장",
+      "title": "크리스마스·1월 1일에 대만 식당과 야시장은 영업할까?",
+      "dek": "대만은 12월 25일과 1월 1일이 모두 국정 공휴일이지만, 대부분의 백화점 식당가와 야시장은 평소처럼 문을 열어요. 헛걸음을 막으려면 가게 유형별 차이와 휴무 확인 중국어 표현만 챙기면 충분해요.",
+      "metaAuthor": "나만 아는 대만맛집 편집팀",
+      "metaTopic": "여행 정보 · 영업일·야시장",
+      "intro": "연말연시 대만 여행을 앞두고 가장 많이 걱정되는 부분이 “크리스마스나 1월 1일에 식당과 야시장이 쉬지 않을까?”예요. 결론부터 말하면 춘절(설 연휴)처럼 도시 전체가 길게 쉬는 시기와는 완전히 달라요. 쇼핑몰·체인점과 상설 야시장은 대체로 정상 영업하고, 개인 식당과 요일제 야시장만 개별 확인하면 식사 일정이 크게 흔들리지 않아요.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "01 · 12월 25일과 1월 1일, 대만 공휴일일까?"
+        },
+        {
+          "type": "p",
+          "html": "대만에서는 두 날짜 모두 <strong>국정 공휴일(國定假日)</strong>이에요. 특히 12월 25일은 과거 평일이었다가 2025년 개정된 기념일·절일 실시조례에 따라 <strong>행헌기념일(行憲紀念日)</strong> 공휴일로 복원됐어요. 그래서 크리스마스 당일과 1월 1일 원단(開國紀念日) 모두 관공서·학교와 일반 회사가 쉬는 날로 잡혀 있어요."
+        },
+        {
+          "type": "compareTable",
+          "cities": [
+            "날짜",
+            "2026년 연말연시",
+            "2027년",
+            "여행 시 참고"
+          ],
+          "rows": [
+            {
+              "label": "12월 25일 (行憲紀念日)",
+              "values": [
+                "금요일 · 공휴일 (12/25~27 3일 연휴)",
+                "토요일 · 공휴일 (대체휴일 포함 3일 연휴)",
+                "관광지·백화점 인파 증가, 주말 연장 영업시간 적용"
+              ]
+            },
+            {
+              "label": "12월 31일 (跨年)",
+              "values": [
+                "목요일 · 평일 (공휴일 아님)",
+                "금요일 · 평일 (2028년 1/1 대체휴일)",
+                "타이베이 신이 상권 야간 교통 통제·대기 혼잡"
+              ]
+            },
+            {
+              "label": "1월 1일 (開國紀念日)",
+              "values": [
+                "(2026년 목요일 · 공휴일)",
+                "금요일 · 공휴일 (1/1~3 3일 연휴)",
+                "개인 식당 임시 휴무·오전 단축 영업 확인 필요"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "9일 안팎으로 길게 쉬는 춘절 연휴는 식당·백화점 영업 패턴이 완전히 달라요. 춘절 일정과 신이 상권 백화점 영업은 <a href=\"/blog-taipei-lunar-new-year-xinyi-department-stores\">타이베이 춘절 백화점 영업 안내</a>에서 따로 확인해 두면 헷갈리지 않아요. 연휴 기간에 타이베이에서 가오슝처럼 도시 간 이동이 겹친다면 <a href=\"/blog-taipei-kaohsiung-train-ticket-booking\">연휴 기차표 예매 시기</a>도 미리 챙기는 편이 안전해요."
+        },
+        {
+          "type": "h2",
+          "text": "02 · 식당 유형별로 문 여는 정도가 달라요"
+        },
+        {
+          "type": "p",
+          "html": "공휴일이라고 해서 식당까지 법적으로 문을 닫지는 않아요. 업종과 운영 형태에 따라 평소와 거의 같은 곳과, 미리 확인해야 하는 곳이 뚜렷하게 갈려요."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "백화점",
+              "b": "백화점 식당가·대형 쇼핑몰 — 보통 정상 영업",
+              "desc": "대만 쇼핑몰은 공휴일 전날과 금·토요일에 오히려 마감 시간을 늦추는 곳이 많아요. 예를 들어 타이베이 101 쇼핑몰은 일~목 11:00~21:30, 금·토 및 국정 공휴일 전날 11:00~22:00로 운영해요. 2026년 12월 24일(목)처럼 공휴일 전날도 연장 시간 적용 대상이에요."
+            },
+            {
+              "mark": "야시장",
+              "b": "상설 야시장 — 기본 매일 개장, 노점별 휴무 주의",
+              "desc": "라오허제·닝샤·스린(타이베이), 리우허(가오슝) 같은 상설 야시장은 연말연시에도 기본적으로 문을 열어요. 다만 개별 노점은 개인 사정으로 쉬는 날이 생길 수 있어요."
+            },
+            {
+              "mark": "요일제",
+              "b": "요일제 야시장 — 공휴일보다 ‘방문 요일’이 먼저",
+              "desc": "가오슝 루이펑 야시장(瑞豐夜市)은 평소 월·수 휴무(화·목~일 영업), 타이난 화위안 야시장(花園夜市)은 목~일 18:00~24:00 개장이에요. 2026년 12월 25일과 2027년 1월 1일은 둘 다 금요일이라 평소 영업 요일에 해당해요."
+            },
+            {
+              "mark": "개인",
+              "b": "개인 식당·로컬 조식집 — 3일 연휴 임시 휴무 확인 필수",
+              "desc": "동네 우육면집·소룡포집·로컬 카페는 가게 주인이 연휴를 맞아 臨時公休(임시 휴무)를 공지하거나, 12월 31일 저녁·1월 1일 오전만 단축 영업하는 경우가 종종 있어요."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "연말 카운트다운이 열리는 12월 31일 밤 타이베이 신이 상권은 별도 변수예요. 2026년 12월 31일 19:00부터 2027년 1월 1일 03:00까지 3단계 교통 통제가 시행되고, 타이베이 MRT(北捷)는 42시간 연속 운행해요. 이 시간대에는 <a href=\"/blog-taipei-101-observatory-ticket-nearby-eats\">타이베이 101 근처 맛집</a>과 딘타이펑 같은 인기 매장 대기가 평소보다 훨씬 길어질 수 있으니, 번호표와 동선 팁은 <a href=\"/blog-taipei-101-din-tai-fung-queue-wait\">타이베이 101 딘타이펑 대기 정리</a>를 같이 보면 편해요."
+        },
+        {
+          "type": "h2",
+          "text": "03 · 방문 전 10초 휴무 확인법 (중국어 키워드)"
+        },
+        {
+          "type": "p",
+          "html": "가장 정확한 방법은 ① 구글맵에서 가게를 열어 ‘특별 영업시간(假日營業時間)’ 안내가 떠 있는지 보고, ② 가게 공식 페이스북·인스타그램 최근 게시물이나 고정 공지를 확인하는 순서예요. 구글맵 기본 영업시간표는 임시 휴무가 늦게 반영되는 경우가 많아서, 꼭 가고 싶은 개인 식당이라면 SNS 공지를 한 번 더 보는 게 확실해요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-christmas-new-year-day-restaurants-night-markets-2.jpg",
+          "caption": "대만 식당 공식 SNS와 구글맵 공지에서 자주 쓰이는 영업·휴무 중국어 키워드 6가지"
+        },
+        {
+          "type": "p",
+          "html": "대만 소규모 가게는 자체 홈페이지보다 페이스북 페이지에 ‘元旦公休(1월 1일 휴무)’나 ‘臨時公休(임시 휴무)’ 안내 한 줄을 올리는 경우가 많아요. 파파고나 구글 렌즈로 바로 번역해도 되지만, 위 여섯 단어만 눈에 익혀 두면 공지 이미지를 열자마자 1초 만에 영업 여부를 구분할 수 있어요."
+        },
+        {
+          "type": "h2",
+          "text": "04 · 가려던 가게가 쉬었을 때, 현실적인 대안"
+        },
+        {
+          "type": "p",
+          "html": "공휴일에 가려던 개인 식당이 닫았더라도 대만에서 식사를 해결하는 선택지는 넉넉해요. 동선 낭비를 줄이려면 아래 순서로 플랜 B를 잡아 두는 게 편해요."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1순위",
+              "b": "인근 백화점·역사 푸드코트",
+              "desc": "타이베이역·신광미츠코시·타이베이 101·가오슝 드림몰 같은 대형 상업시설 지하 푸드코트는 연휴에도 정상 영업하는 비율이 가장 높아요."
+            },
+            {
+              "mark": "2순위",
+              "b": "대만 체인 식당 · 상설 야시장 포장",
+              "desc": "브랜드 체인점은 지점별 공휴일 연장 영업이나 정상 영업 안내가 분명해요. 야시장에서 여러 가지를 포장해 숙소에서 먹는 것도 붐비는 연휴 저녁에 편한 방법이에요."
+            },
+            {
+              "mark": "3순위",
+              "b": "24시간 편의점 (7-ELEVEN · FamilyMart)",
+              "desc": "1월 1일 이른 아침이나 심야 이동 뒤 문 연 식당이 마땅치 않을 땐 도시락·차예단(茶葉蛋)·따뜻한 음료까지 바로 해결할 수 있는 가장 확실한 대안이에요."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "아이와 함께 연휴 저녁을 보낸다면 포장 식사·야시장 동선은 <a href=\"/blog-taipei-with-kids-activities-night-market\">아이와 타이베이 야시장·포장 식사 가이드</a>도 참고해 보세요. 지역별 실제 영업 중인 가게와 구글맵 위치는 <a href=\"/region-taipei\">타이베이 맛집 지도</a>, <a href=\"/region-kaohsiung\">가오슝 맛집 지도</a>, <a href=\"/region-tainan\">타이난 맛집 지도</a>와 <a href=\"/taipei-street_food\">타이베이 길거리음식</a> · <a href=\"/taipei-taiwanese\">타이베이 대만식 맛집</a> 목록에서 바로 찾아볼 수 있어요."
+        },
+        {
+          "type": "quote",
+          "text": "12월 25일과 1월 1일은 모두 대만 국정 공휴일이지만, 대부분의 쇼핑몰 식당가와 상설 야시장은 열어요. 개인 식당만 SNS의 ‘臨時公休·元旦公休’ 공지 여부를 한 번 확인하면 연말연시에도 헛걸음 없이 다닐 수 있어요."
+        },
+        {
+          "type": "note",
+          "text": "공휴일 연휴의 세부 영업시간·특별 휴무는 해마다, 그리고 같은 야시장 안에서도 노점마다 달라질 수 있으니 방문 당일 구글맵과 매장 공식 SNS 공지를 함께 확인해 주세요."
+        },
+        {
+          "type": "cta",
+          "title": "대만 지역별 맛집 지도에서 바로 찾기",
+          "desc": "타이베이·가오슝·타이난 등 지역별로 영업 중인 식당과 구글맵 위치를 한눈에 확인해 보세요.",
+          "btn": "지도 열기 →",
+          "href": "/map"
+        }
+      ]
+    },
+    "en": {
+      "pageTitle": "Are Taiwan Restaurants and Night Markets Open on Christmas & Jan 1? (2026–2027)",
+      "metaDescription": "Both Dec 25 (Constitution Day) and Jan 1 (New Year's Day) are national holidays in Taiwan. See how malls, night markets, and local eateries operate, NYE Taipei MRT hours, and Chinese keywords to check closures.",
+      "ogTitle": "Are Taiwan Restaurants and Night Markets Open on Christmas and January 1?",
+      "eyebrow": "Taiwan Travel Guide · Holiday Hours & Night Markets",
+      "title": "Are Taiwan Restaurants and Night Markets Open on Christmas and January 1?",
+      "dek": "Both December 25 and January 1 are national public holidays in Taiwan, yet most mall food courts and daily night markets stay open. Knowing the difference by venue type—and six Chinese closure keywords—saves you from a wasted trip.",
+      "metaAuthor": "TaiwanBite Editorial Team",
+      "metaTopic": "Travel Info · Holiday Hours & Night Markets",
+      "intro": "One of the most common questions for year-end travelers in Taiwan is whether restaurants and night markets close on Christmas or New Year's Day. The short answer is reassuring: unlike Lunar New Year, when whole neighborhoods shut down for days, malls, chain restaurants, and permanent night markets generally operate as usual. Only independent local eateries and weekday-rotating night markets need a quick check.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "01 · Are December 25 and January 1 Public Holidays in Taiwan?"
+        },
+        {
+          "type": "p",
+          "html": "Yes—both dates are <strong>national public holidays (國定假日)</strong> in Taiwan. December 25 was restored as a public holiday (<strong>Constitution Day / 行憲紀念日</strong>) under Taiwan's 2025 amendment to the Act on Memorial Days and Holidays, alongside January 1 (<strong>Founding Day / 開國紀念日</strong>)."
+        },
+        {
+          "type": "compareTable",
+          "cities": [
+            "Date",
+            "2026 Year-End",
+            "2027",
+            "What to Expect"
+          ],
+          "rows": [
+            {
+              "label": "Dec 25 (Constitution Day)",
+              "values": [
+                "Friday · Public holiday (Dec 25–27 3-day weekend)",
+                "Saturday · Public holiday (3-day weekend with observed day off)",
+                "Heavier crowds at malls & sights; weekend hours apply"
+              ]
+            },
+            {
+              "label": "Dec 31 (NYE)",
+              "values": [
+                "Thursday · Workday (not a holiday)",
+                "Friday · Workday (observed off for 2028 Jan 1)",
+                "Taipei Xinyi road closures & heavy evening queues"
+              ]
+            },
+            {
+              "label": "Jan 1 (New Year's Day)",
+              "values": [
+                "(2026 Thu · Public holiday)",
+                "Friday · Public holiday (Jan 1–3 3-day weekend)",
+                "Check independent spots for shortened morning hours or closures"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "By contrast, Lunar New Year stretches 7–9 days and follows completely different store schedules—see our <a href=\"/blog-taipei-lunar-new-year-xinyi-department-stores\">Taipei Lunar New Year department store hours guide</a> if your trip overlaps. Traveling between cities over a 3-day weekend? Check <a href=\"/blog-taipei-kaohsiung-train-ticket-booking\">Taiwan holiday train booking timing</a> early."
+        },
+        {
+          "type": "h2",
+          "text": "02 · Typical Holiday Operations by Venue Type"
+        },
+        {
+          "type": "p",
+          "html": "Public holiday status does not legally require restaurants to close. Still, how likely a place is to be open varies sharply between major shopping centers, night markets, and family-run shops."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "Malls",
+              "b": "Department store food courts & malls — usually open",
+              "desc": "Most major malls stay open and extend hours on Fridays, Saturdays, and the evening before a public holiday. For example, Taipei 101 Mall runs Sun–Thu 11:00–21:30 and Fri–Sat & eves of national holidays 11:00–22:00 (including Thursday, Dec 24, 2026)."
+            },
+            {
+              "mark": "Daily",
+              "b": "Permanent night markets — open daily, individual stalls vary",
+              "desc": "Daily night markets such as Raohe, Ningxia, and Shilin in Taipei or Liuhe in Kaohsiung generally open as normal over Christmas and Jan 1, though individual stalls may take a day off."
+            },
+            {
+              "mark": "Weekly",
+              "b": "Rotating night markets — check the day of the week first",
+              "desc": "Kaohsiung's Ruifeng Night Market is normally closed Mondays and Wednesdays (open Tue, Thu–Sun). Tainan's Garden Night Market (花園夜市) runs Thu–Sun 18:00–24:00. Because both Dec 25, 2026 and Jan 1, 2027 fall on Friday, they are regular operating days."
+            },
+            {
+              "mark": "Local",
+              "b": "Independent eateries & breakfast shops — check individually",
+              "desc": "Small beef noodle shops, soup dumpling spots, and indie cafes sometimes post temporary closures (臨時公休) for a 3-day weekend or shorten hours on Dec 31 evening and Jan 1 morning."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "If you are in Taipei on New Year's Eve (Dec 31, 2026), expect Xinyi District's three-stage road closure from 19:00 on Dec 31 through 03:00 on Jan 1, while Taipei MRT runs 42 hours continuously without closing. Dining around <a href=\"/blog-taipei-101-observatory-ticket-nearby-eats\">Taipei 101</a> gets especially busy—check <a href=\"/blog-taipei-101-din-tai-fung-queue-wait\">Taipei 101 Din Tai Fung wait times</a> before lining up."
+        },
+        {
+          "type": "h2",
+          "text": "03 · How to Check Closures in 10 Seconds (Chinese Keywords)"
+        },
+        {
+          "type": "p",
+          "html": "Use a two-step check before heading out: first look at Google Maps for a special holiday-hours notice, then open the shop's official Facebook or Instagram page for recent pinned posts. Small Taiwanese eateries often update social media faster than Google Maps when taking a one-day holiday break."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-christmas-new-year-day-restaurants-night-markets-2.jpg",
+          "caption": "Six Chinese words that instantly tell you whether a Taiwanese restaurant is open or closed over the holidays"
+        },
+        {
+          "type": "p",
+          "html": "Scan announcements for <strong>正常營業</strong> (open as usual), <strong>公休</strong> (regular closed day), <strong>臨時公休</strong> (temporary closure), <strong>元旦公休</strong> (closed Jan 1), <strong>營業時間調整</strong> (adjusted hours), and <strong>跨年</strong> (New Year's Eve special hours or reservations)."
+        },
+        {
+          "type": "h2",
+          "text": "04 · Easy Backup Options When a Shop Is Closed"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "1st",
+              "b": "Department store & station food courts",
+              "desc": "Basement food courts in Taipei Main Station, Xinyi malls, and major Kaohsiung malls have the highest odds of staying open throughout holiday weekends."
+            },
+            {
+              "mark": "2nd",
+              "b": "Chain restaurants & night market takeout",
+              "desc": "Chains clearly announce holiday hours per branch. Picking up takeout from a permanent night market also avoids long holiday waitlists."
+            },
+            {
+              "mark": "3rd",
+              "b": "24-hour convenience stores (7-ELEVEN · FamilyMart)",
+              "desc": "Early on Jan 1 or after a late countdown, convenience stores offer hot meals, tea eggs, and drinks around the clock."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Traveling with kids? Our <a href=\"/blog-taipei-with-kids-activities-night-market\">Taipei with kids night market & takeout guide</a> pairs well with holiday planning. You can also browse verified restaurants and map pins on the <a href=\"/region-taipei\">Taipei map</a>, <a href=\"/region-kaohsiung\">Kaohsiung map</a>, and <a href=\"/region-tainan\">Tainan map</a>, or explore <a href=\"/taipei-street_food\">Taipei street food</a> and <a href=\"/taipei-taiwanese\">Taipei Taiwanese eateries</a>."
+        },
+        {
+          "type": "quote",
+          "text": "Both Christmas (Dec 25) and New Year's Day (Jan 1) are national holidays in Taiwan, yet most malls and daily night markets remain open. A quick check for 臨時公休 or 元旦公休 on social media keeps independent-restaurant plans smooth."
+        },
+        {
+          "type": "note",
+          "text": "Holiday hours and temporary closures can change each year—and vary from stall to stall inside the same night market—so double-check Google Maps and official social posts on the day of your visit."
+        },
+        {
+          "type": "cta",
+          "title": "Explore Taiwan restaurants on the map",
+          "desc": "Browse verified spots and exact Google Maps links across Taipei, Kaohsiung, Tainan, and more.",
+          "btn": "Open Map →",
+          "href": "/map"
+        }
+      ]
+    }
+  },
   "kaohsiung-suzuka-circuit-park-ticket-nearby-eats": {
     "heroImage": "assets/images/attractions/kaohsiung/suzuka-circuit-park.webp",
     "ko": {
