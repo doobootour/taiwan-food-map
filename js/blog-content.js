@@ -21,7 +21,7 @@ const BLOG_LIST = [
   {
     "slug": "taiwan-christmas-new-year-day-restaurants-night-markets",
     "date": "2026-12-24",
-    "image": "assets/images/blog/taiwan-christmas-new-year-day-restaurants-night-markets-1.jpg",
+    "image": "assets/images/blog/taiwan-christmas-new-year-day-restaurants-night-markets-cover.jpg",
     "regions": [
       "taipei",
       "kaohsiung",
@@ -2323,7 +2323,7 @@ const BLOG_POSTS = {
         },
         {
           "type": "note",
-          "text": "공휴일 연휴의 세부 영업시간·특별 휴무는 해마다, 그리고 같은 야시장 안에서도 노점마다 달라질 수 있으니 방문 당일 구글맵과 매장 공식 SNS 공지를 함께 확인해 주세요."
+          "text": "공휴일 연휴의 세부 영업시간·특별 휴무는 해마다, 그리고 같은 야시장 안에서도 노점마다 달라질 수 있으니 방문 당일 구글맵과 매장 공식 SNS 공지를 함께 확인해 주세요. 대표 사진: Ji Soo Song · CC BY 2.0"
         },
         {
           "type": "cta",
@@ -2480,7 +2480,7 @@ const BLOG_POSTS = {
         },
         {
           "type": "note",
-          "text": "Holiday hours and temporary closures can change each year—and vary from stall to stall inside the same night market—so double-check Google Maps and official social posts on the day of your visit."
+          "text": "Holiday hours and temporary closures can change each year—and vary from stall to stall inside the same night market—so double-check Google Maps and official social posts on the day of your visit. Cover photo: Ji Soo Song · CC BY 2.0"
         },
         {
           "type": "cta",
