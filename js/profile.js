@@ -4,31 +4,28 @@ let cachedProfileData = null;
 async function loadProfile() {
   const myId = tfmUid();
 
-  const [{ data: myEats }, { data: myVotes }, { data: allEats }, { data: allVotes }] = await Promise.all([
+  const [{ data: myEats }, { data: myVotes }] = await Promise.all([
     sb.from("eats").select("id").eq("reporter_id", myId),
     sb.from("eats_confirmations").select("id").eq("user_id", myId),
-    sb.from("eats").select("reporter_id, nickname"),
-    sb.from("eats_confirmations").select("user_id"),
   ]);
 
   const submissions = myEats ? myEats.length : 0;
   const votes = myVotes ? myVotes.length : 0;
   const points = submissions * 2 + votes;
 
-  cachedProfileData = { myId, submissions, votes, points, allEats: allEats || [], allVotes: allVotes || [] };
+  cachedProfileData = { myId, submissions, votes, points };
   renderProfile();
 }
 
 function renderProfile() {
   if (!cachedProfileData) return;
-  const { myId, submissions, votes, points, allEats, allVotes } = cachedProfileData;
+  const { myId, submissions, votes, points } = cachedProfileData;
 
   document.getElementById("uidDisplay").textContent = myId;
   document.getElementById("statSubmissions").textContent = submissions;
   document.getElementById("statVotes").textContent = votes;
 
   renderLevel(points);
-  renderLeaderboard(allEats, allVotes, myId, points);
 }
 
 /* ===================== Level system ===================== */
@@ -62,42 +59,6 @@ function renderLevel(points) {
     const remain = Math.max(1, LEVEL_MINS[lvIdx + 1] - points);
     noteEl.textContent = t("level_note_next", { remain, next: t(LEVEL_KEYS[lvIdx + 1]) });
   }
-}
-
-/* ===================== Leaderboard (실데이터 집계) ===================== */
-function renderLeaderboard(allEats, allVotes, myId, myPoints) {
-  const tally = {};
-  const nicknameByReporter = {};
-  allEats.forEach(row => {
-    tally[row.reporter_id] = (tally[row.reporter_id] || 0) + 2;
-    if (row.nickname) nicknameByReporter[row.reporter_id] = row.nickname;
-  });
-  allVotes.forEach(row => { tally[row.user_id] = (tally[row.user_id] || 0) + 1; });
-  if (!(myId in tally) && myPoints > 0) tally[myId] = myPoints;
-
-  const myNickname = localStorage.getItem("tfm_nickname");
-  if (myNickname) nicknameByReporter[myId] = myNickname;
-
-  const rows = Object.entries(tally)
-    .map(([id, pts]) => {
-      let label;
-      if (nicknameByReporter[id]) label = nicknameByReporter[id] + (id === myId ? t("me_suffix") : "");
-      else if (id === "seed") label = t("seed_label");
-      else label = id === myId ? t("me_label", { id }) : id;
-      return { id, pts, me: id === myId, label };
-    })
-    .sort((a, b) => b.pts - a.pts)
-    .slice(0, 6);
-
-  const medals = ["🥇", "🥈", "🥉"];
-  document.getElementById("leaderboardList").innerHTML = rows.map((row, i) => `
-    <div class="lb-row ${row.me ? "me" : ""}">
-      <div class="lb-rank">${medals[i] || (i + 1)}</div>
-      <div class="lb-avatar">${row.me ? "🙂" : "🧑"}</div>
-      <div class="lb-name">${row.label}</div>
-      <div class="lb-pts">${t("lb_pts", { n: row.pts })}</div>
-    </div>
-  `).join("") || `<div class="empty-note" style="text-align:center;color:var(--ink-faint);font-size:13px;padding:20px 0;">${t("leaderboard_empty")}</div>`;
 }
 
 /* ===================== Language grid ===================== */

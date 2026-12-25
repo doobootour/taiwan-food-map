@@ -9,7 +9,7 @@
 
 - `index.html` — 홈: 히어로, "무엇을 먹어볼까요?"(카테고리 필터 + 임베디드 지도, Supabase 실연동), 지역별 탐험
 - `map.html` — Leaflet 지도, 카테고리 필터, 맛집 등록, 추천/비추천 투표 (Supabase 실연동)
-- `profile.html` — 마이페이지: 내 활동 통계, 등급 진행도, 이달의 기여자 리더보드 (Supabase 실연동)
+- `profile.html` — 마이페이지: 내 활동 통계, 등급 진행도 (Supabase 실연동)
 
 ## 디자인 시스템
 
