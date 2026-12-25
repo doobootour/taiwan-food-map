@@ -21265,6 +21265,14 @@ const BLOG_POSTS = {
           ]
         },
         {
+          "type": "p",
+          "html": "출국 전에 대만 eSIM을 받아 두면, 공항 도착과 동시에 지도와 메시지를 바로 쓸 수 있어요."
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;aff_adid=1590822&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F132311-esim-taiwan-with-high-speed-and-stable-internet-connection%2F\" target=\"_blank\" rel=\"sponsored noopener\">클룩에서 대만 eSIM (5G, Taiwan Mobile) 보기 →</a>"
+        },
+        {
           "type": "h2",
           "text": "04 · 여행자 카드는 기간 계산을 꼭 확인하기"
         },
@@ -26725,6 +26733,14 @@ const BLOG_POSTS = {
           ]
         },
         {
+          "type": "p",
+          "html": "MRT와 버스, 편의점 결제까지 쓸 생각이면 공항에서 바로 받을 수 있는 이지카드를 미리 준비해 두는 편이 편해요."
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;aff_adid=1590822&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F5777-public-transport-easycard-taipei%2F\" target=\"_blank\" rel=\"sponsored noopener\">클룩에서 대만 이지카드 보기 →</a>"
+        },
+        {
           "type": "cta",
           "title": "타이베이 맛집도 지도에서 미리 찜해두세요",
           "desc": "이지카드로 이동하면서 들르기 좋은 타이베이 맛집을 지도에서 확인해보세요.",
@@ -28253,6 +28269,14 @@ const BLOG_POSTS = {
               ]
             }
           ]
+        },
+        {
+          "type": "p",
+          "html": "타오위안공항과 타이베이 메인역을 오갈 때는 공항철도 왕복권을 미리 받아 두면 매표 줄을 건너뛸 수 있어요."
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;aff_adid=1590822&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F11346-taoyuan-airport-mrt-ticket-taipei%2F\" target=\"_blank\" rel=\"sponsored noopener\">클룩에서 타오위안 공항철도 MRT 티켓 (왕복 선택 가능) 보기 →</a>"
         },
         {
           "type": "h2",
@@ -35087,6 +35111,14 @@ const BLOG_POSTS = {
           "html": "101 전망대 성인 요금만 NT$600이라(2026년 9월 기준) 101 하나로 패스 가격의 3분의 1 가까이 채워요. 여기에 고궁박물원, 예류, 마오콩을 하루씩 나눠 넣고 MRT를 자주 탄다면 이득이 되는 편이에요. 반대로 쇼핑과 카페 위주 일정이라면 이지카드만으로 충분할 수 있어요."
         },
         {
+          "type": "p",
+          "html": "101 전망대와 고궁, 예류를 며칠에 나눠 돌 일정이라면 타이베이 펀패스 3일권이 교통과 입장을 한 장으로 묶어 줘요."
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;aff_adid=1590822&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F76302-taipei-unlimited-fun-pass-pick-up-taipei%2F\" target=\"_blank\" rel=\"sponsored noopener\">클룩에서 타이베이 펀패스 (101·마오콩·지우펀, 대중교통 무제한) 보기 →</a>"
+        },
+        {
           "type": "quote",
           "text": "\"펀패스는 아침 개시, 하루 두세 곳.\" — 3일권을 써 본 여행자들이 공통으로 하는 조언을 요약했습니다."
         },
@@ -35869,6 +35901,14 @@ const BLOG_POSTS = {
               "desc": "교대식이 취소될 수 있으니 실내 명소를 하나 준비해두세요."
             }
           ]
+        },
+        {
+          "type": "p",
+          "html": "예류·스펀·지우펀을 하루에 다녀오고 싶다면, 한국어 가이드가 있는 일일 투어로 이동과 입장을 한 번에 해결할 수 있어요."
+        },
+        {
+          "type": "p",
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;aff_adid=1590822&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F3521-jiufen-full-day-tour-taipei%2F\" target=\"_blank\" rel=\"sponsored noopener\">클룩에서 지우펀·스펀·예류 일일 투어 (한국어 가이드) 보기 →</a>"
         },
         {
           "type": "figure",
