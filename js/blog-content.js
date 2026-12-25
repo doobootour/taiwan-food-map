@@ -162,8 +162,8 @@ const BLOG_LIST = [
     ],
     "ko": {
       "eyebrow": "화롄 여행 가이드 · 볼거리·먹거리",
-      "title": "원슝 해양공원(Farglory) 입장권, 놀고 나서 화롄 시내에선 뭘 먹을까?",
-      "desc": "화롄 원슝 해양공원(Farglory)은 어떤 곳인지, 쇼와 2026년 운영 시간, 화롄역에서 가는 버스, 놀고 나서 들르기 좋은 화롄 시내 지도 속 맛집을 정리했어요.",
+      "title": "파글로리 해양공원 입장권, 놀고 나서 화롄 시내에선 뭘 먹을까?",
+      "desc": "화롄 파글로리 해양공원은 어떤 곳인지, 쇼와 2026년 운영 시간, 화롄역에서 가는 버스, 놀고 나서 들르기 좋은 화롄 시내 지도 속 맛집을 정리했어요.",
       "meta": "화롄 · 볼거리·먹거리"
     },
     "en": {
@@ -4037,19 +4037,19 @@ const BLOG_POSTS = {
   "hualien-farglory-ocean-park-ticket-eats": {
     "heroImage": "assets/images/attractions/hualien/farglory-ocean-park.webp",
     "ko": {
-      "pageTitle": "원슝 해양공원(Farglory) 입장권·화롄 시내 맛집 — 화롄 · 나만 아는 대만맛집",
-      "metaDescription": "화롄 원슝 해양공원(Farglory)은 어떤 곳인지, 쇼와 2026년 운영 시간, 화롄역에서 가는 버스, 놀고 나서 들르기 좋은 화롄 시내 지도 속 맛집을 정리했어요.",
-      "ogTitle": "원슝 해양공원(Farglory) 입장권, 놀고 나서 화롄 시내에선 뭘 먹을까?",
+      "pageTitle": "파글로리 해양공원 입장권·화롄 시내 맛집 — 화롄 · 나만 아는 대만맛집",
+      "metaDescription": "화롄 파글로리 해양공원은 어떤 곳인지, 쇼와 2026년 운영 시간, 화롄역에서 가는 버스, 놀고 나서 들르기 좋은 화롄 시내 지도 속 맛집을 정리했어요.",
+      "ogTitle": "파글로리 해양공원 입장권, 놀고 나서 화롄 시내에선 뭘 먹을까?",
       "eyebrow": "화롄 여행 가이드 · 볼거리·먹거리",
-      "title": "원슝 해양공원(Farglory) 입장권, 놀고 나서 화롄 시내에선 뭘 먹을까?",
+      "title": "파글로리 해양공원 입장권, 놀고 나서 화롄 시내에선 뭘 먹을까?",
       "dek": "바다 보이는 언덕 위 해양 테마파크에 가기 전에, 운영 시간과 가는 법, 화롄 시내 맛집을 챙겨보세요.",
       "metaAuthor": "나만 아는 대만맛집 편집팀",
       "metaTopic": "화롄 · 볼거리·먹거리",
-      "intro": "원슝 해양공원(遠雄海洋公園)은 화롄 서우펑향(壽豐鄉) 바닷가 언덕에 있는 해양 테마파크예요. 근처에는 지도에 등록된 식당이 없어서, 놀고 나서 화롄 시내로 돌아와 먹는 동선을 정리했어요. 遠雄海洋公園 공식 사이트를 바탕으로 2026년 10월 기준으로 정리했어요.",
+      "intro": "파글로리 해양공원(遠雄海洋公園)은 화롄 서우펑향(壽豐鄉) 바닷가 언덕에 있는 해양 테마파크예요. 근처에는 지도에 등록된 식당이 없어서, 놀고 나서 화롄 시내로 돌아와 먹는 동선을 정리했어요. 遠雄海洋公園 공식 사이트를 바탕으로 2026년 10월 기준으로 정리했어요.",
       "blocks": [
         {
           "type": "h2",
-          "text": "01 · 원슝 해양공원은 어떤 곳일까"
+          "text": "01 · 파글로리 해양공원은 어떤 곳일까"
         },
         {
           "type": "p",
@@ -4058,7 +4058,7 @@ const BLOG_POSTS = {
         {
           "type": "figure",
           "img": "assets/images/attractions/hualien/farglory-ocean-park.webp",
-          "caption": "원슝 해양공원 돌고래 쇼 무대예요(사진: 何等幸福平面攝影工作室 / Wikimedia Commons, CC BY-SA 2.0, 2015년 4월)."
+          "caption": "파글로리 해양공원 돌고래 쇼 무대예요(사진: 何等幸福平面攝影工作室 / Wikimedia Commons, CC BY-SA 2.0, 2015년 4월)."
         },
         {
           "type": "h2",
@@ -4146,7 +4146,7 @@ const BLOG_POSTS = {
         },
         {
           "type": "p",
-          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;aff_adid=1590822&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F422-farglory-ocean-park-hualien%2F\" target=\"_blank\" rel=\"sponsored noopener\">클룩에서 원슝 해양공원 입장권 보기 →</a>"
+          "html": "<a class=\"blog-cta-btn\" href=\"https://affiliate.klook.com/redirect?aid=42148&amp;aff_adid=1590822&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F422-farglory-ocean-park-hualien%2F\" target=\"_blank\" rel=\"sponsored noopener\">클룩에서 파글로리 해양공원 입장권 보기 →</a>"
         },
         {
           "type": "h2",
