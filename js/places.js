@@ -133,13 +133,26 @@
     return ordered;
   }
 
+  function categoryRank(item) {
+    const idx = CATEGORIES.indexOf(String((item && item.category) || "").trim());
+    return idx === -1 ? CATEGORIES.length : idx;
+  }
+
+  // 상단 분류 칩 순서대로 정렬 (같은 분류 안에서는 기존 순서 유지)
+  function sortByCategoryOrder(list) {
+    return list
+      .map((item, i) => [item, i])
+      .sort((a, b) => (categoryRank(a[0]) - categoryRank(b[0])) || (a[1] - b[1]))
+      .map(pair => pair[0]);
+  }
+
   function filteredItems() {
-    return items.filter(x => {
+    return sortByCategoryOrder(items.filter(x => {
       if (state.region !== "전체" && x.region !== state.region) return false;
       if (state.category !== "전체" && x.category !== state.category) return false;
       if (IS_SHOPPING && state.checklistOnly && !checklist.has(itemChecklistKey(x))) return false;
       return true;
-    });
+    }));
   }
 
   function renderFilters() {
