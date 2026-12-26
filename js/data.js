@@ -31,7 +31,7 @@ const CATEGORIES = [
   { id: "bakery",       ko: "베이커리",    en: "Bakery",       icon: "bakery" },
   { id: "bar",          ko: "바/펍",       en: "Bar",          icon: "bar" },
   { id: "gift_shop",    ko: "소품가게",    en: "Gift Shop",    icon: "gift-shop" },
-  { id: "attraction",   ko: "체험/관광지", en: "Experience",   icon: "attraction" },
+  { id: "attraction",   ko: "관광지", en: "Attractions",   icon: "attraction" },
   { id: "shopping",     ko: "쇼핑",        en: "Shopping",     icon: "shopping" },
   { id: "liquor_shop",  ko: "주류샵",      en: "Liquor Shop",  icon: "liquor" },
 ];
