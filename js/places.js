@@ -128,6 +128,9 @@
     const nameLocal = String(item.name_local || "").trim();
     const showLocal = nameLocal && nameLocal !== item.name_ko;
     const tip = IS_SHOPPING ? String(item.item_tip || "").trim() : "";
+    const hint = String(item.location_hint || "").trim();
+    const imgRaw = String(item.image_url || "").trim();
+    const imgSrc = (imgRaw.startsWith("/") || /^https?:\/\//i.test(imgRaw)) ? imgRaw : "";
 
     let actions = "";
     if (mapsUrl) {
@@ -142,18 +145,22 @@
 
     return `
 <article class="place-card${checked ? " is-checked" : ""}" data-region="${esc(item.region)}" data-category="${esc(item.category)}">
-  <div class="place-card-top">
-    <div class="place-badges">
-      <span class="place-badge region">${esc(item.region)}</span>
-      <span class="place-badge category">${esc(item.category)}</span>
+  ${imgSrc ? `<div class="place-card-media"><img src="${esc(imgSrc)}" alt="${esc(item.name_ko)}" loading="lazy" decoding="async" width="640" height="400" /></div>` : ""}
+  <div class="place-card-body">
+    <div class="place-card-top">
+      <div class="place-badges">
+        <span class="place-badge region">${esc(item.region)}</span>
+        <span class="place-badge category">${esc(item.category)}</span>
+      </div>
+      <h3 class="place-name-ko">${esc(item.name_ko)}</h3>
+      ${showLocal ? `<p class="place-name-local">${esc(nameLocal)}</p>` : ""}
+      ${hint ? `<p class="place-location-hint">📍 ${esc(hint)}</p>` : ""}
+      ${tip ? `<div class="place-item-tip"><span class="tip-label">추천</span><span>${esc(tip)}</span></div>` : ""}
+      ${item.review ? `<p class="place-review">${esc(item.review)}</p>` : ""}
+      ${author ? `<p class="place-author">제보 · ${esc(author)}</p>` : ""}
     </div>
-    <h3 class="place-name-ko">${esc(item.name_ko)}</h3>
-    ${showLocal ? `<p class="place-name-local">${esc(nameLocal)}</p>` : ""}
-    ${tip ? `<div class="place-item-tip"><span class="tip-label">추천</span><span>${esc(tip)}</span></div>` : ""}
-    ${item.review ? `<p class="place-review">${esc(item.review)}</p>` : ""}
-    ${author ? `<p class="place-author">제보 · ${esc(author)}</p>` : ""}
+    <div class="place-card-actions">${actions}</div>
   </div>
-  <div class="place-card-actions">${actions}</div>
 </article>`;
   }
 
@@ -420,8 +427,8 @@
     if (typeof sb === "undefined") return;
     try {
       const cols = IS_SHOPPING
-        ? "name_ko,name_local,region,category,sub_category,item_tip,review,author,google_maps_url,source_date"
-        : "name_ko,name_local,region,category,sub_category,review,author,google_maps_url,klook_url,source_date";
+        ? "name_ko,name_local,region,category,sub_category,item_tip,review,author,location_hint,image_url,google_maps_url,source_date"
+        : "name_ko,name_local,region,category,sub_category,review,author,location_hint,image_url,google_maps_url,klook_url,source_date";
       const { data, error } = await sb
         .from(TABLE_NAME)
         .select(cols)
