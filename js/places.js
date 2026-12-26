@@ -41,15 +41,13 @@
   function maskAuthor(raw) {
     const s = String(raw == null ? "" : raw).trim();
     if (!s) return "";
-    if (/\*{2,}$/.test(s)) return s;
     const chars = Array.from(s);
-    if (/^[\x00-\x7F]+$/.test(s)) {
-      if (chars.length >= 4) return chars.slice(0, 3).join("") + "***";
-      if (chars.length >= 2) return chars.slice(0, 1).join("") + "***";
-      return "*";
+    if (/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(s)) {
+      return chars.length <= 1 ? s : chars[0] + "*".repeat(chars.length - 1);
     }
-    if (chars.length >= 4) return chars.slice(0, 2).join("") + "***";
-    if (chars.length >= 2) return chars.slice(0, 1).join("") + "**";
+    if (/\*{2,}$/.test(s)) return s;
+    if (chars.length >= 4) return chars.slice(0, 3).join("") + "***";
+    if (chars.length >= 2) return chars.slice(0, 1).join("") + "***";
     return "*";
   }
 
