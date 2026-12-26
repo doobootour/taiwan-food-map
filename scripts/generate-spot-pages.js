@@ -164,7 +164,7 @@ ${robots ? `<meta name="robots" content="${robots}" />\n` : ""}<meta property="o
 
     <nav id="site-nav">
       <a href="/" data-i18n="nav_home">홈</a>
-      <a href="/map" data-i18n="nav_map">지도</a>
+      <a href="/map" data-i18n="nav_map">맛집지도</a>
       <a href="/activity" data-i18n="nav_activity">체험/액티비티</a>
       <a href="/shopping" data-i18n="nav_shopping">쇼핑</a>
       <a href="/blog" data-i18n="nav_blog">블로그</a>

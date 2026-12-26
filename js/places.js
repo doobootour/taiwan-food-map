@@ -146,13 +146,33 @@
       .map(pair => pair[0]);
   }
 
+  function isPinnedNationwideMart(item) {
+    if (!IS_SHOPPING || !item) return false;
+    const name = String(item.name_ko || "").trim();
+    return item.region === "대만 전역" && item.category === "마트" && (name === "까르푸" || name === "PX마트");
+  }
+
+  function pinnedMartRank(item) {
+    return String(item.name_ko || "").trim() === "까르푸" ? 0 : 1;
+  }
+
   function filteredItems() {
-    return sortByCategoryOrder(items.filter(x => {
-      if (state.region !== "전체" && x.region !== state.region) return false;
-      if (state.category !== "전체" && x.category !== state.category) return false;
-      if (IS_SHOPPING && state.checklistOnly && !checklist.has(itemChecklistKey(x))) return false;
-      return true;
-    }));
+    const pinned = [];
+    const rest = [];
+    items.forEach(x => {
+      if (isPinnedNationwideMart(x)) {
+        if (state.category !== "전체" && state.category !== "마트") return;
+        if (IS_SHOPPING && state.checklistOnly && !checklist.has(itemChecklistKey(x))) return;
+        pinned.push(x);
+        return;
+      }
+      if (state.region !== "전체" && x.region !== state.region) return;
+      if (state.category !== "전체" && x.category !== state.category) return;
+      if (IS_SHOPPING && state.checklistOnly && !checklist.has(itemChecklistKey(x))) return;
+      rest.push(x);
+    });
+    pinned.sort((a, b) => pinnedMartRank(a) - pinnedMartRank(b));
+    return pinned.concat(sortByCategoryOrder(rest));
   }
 
   function renderFilters() {
