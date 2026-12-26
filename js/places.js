@@ -138,11 +138,32 @@
     return idx === -1 ? CATEGORIES.length : idx;
   }
 
-  // 상단 분류 칩 순서대로 정렬 (같은 분류 안에서는 기존 순서 유지)
+  // 쇼핑 분류 안의 우선 노출 규칙 (Chris, 2026-12-27)
+  // - 누가크래커: 라뜰리에 루터스를 맨 앞
+  // - 차/주류: 차(茶) 가게 먼저, 그다음 주류 가게. 주류 중에서는 가품양주(카핀양주) 융캉제를 맨 앞
+  function isLiquorShop(item) {
+    const sub = String((item && item.sub_category) || "");
+    if (sub) return /주류|위스키|양주/.test(sub);
+    return /양주|위스키|주류/.test(String((item && item.name_ko) || ""));
+  }
+
+  function withinCategoryRank(item) {
+    if (!IS_SHOPPING || !item) return 0;
+    const cat = String(item.category || "").trim();
+    const name = String(item.name_ko || "").trim();
+    if (cat === "누가크래커") return name.startsWith("라뜰리에") ? 0 : 1;
+    if (cat === "차/주류") {
+      if (!isLiquorShop(item)) return 0;
+      return name.startsWith("가품양주") || name.startsWith("카핀양주") ? 1 : 2;
+    }
+    return 0;
+  }
+
+  // 상단 분류 칩 순서대로 정렬 (같은 분류 안에서는 우선 노출 규칙, 그다음 기존 순서 유지)
   function sortByCategoryOrder(list) {
     return list
       .map((item, i) => [item, i])
-      .sort((a, b) => (categoryRank(a[0]) - categoryRank(b[0])) || (a[1] - b[1]))
+      .sort((a, b) => (categoryRank(a[0]) - categoryRank(b[0])) || (withinCategoryRank(a[0]) - withinCategoryRank(b[0])) || (a[1] - b[1]))
       .map(pair => pair[0]);
   }
 
