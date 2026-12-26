@@ -101,6 +101,7 @@ function popupHtml(spot) {
         <button class="vote-btn down" data-id="${spot.id}" data-vote="not_suited" ${voted ? "disabled" : ""}>${t("popup_vote_down")}</button>
       </div>
       <div class="vote-counts"><span>${t("popup_recommend_count", { n: spot.recommend_count })}</span><span>${t("popup_not_suited_count", { n: spot.not_suited_count })}</span></div>
+      ${window.TBReactions ? window.TBReactions.barHtml("spot", spot.id) : ""}
       ${spot.nickname ? `<p class="popup-contributor">${t("popup_registered_by", { name: spot.nickname })}</p>` : ''}
       ${isAdmin() ? `
       <div class="admin-spot-actions">

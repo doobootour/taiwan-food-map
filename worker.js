@@ -45,12 +45,20 @@ export default {
       const indexUrl = new URL(request.url);
       indexUrl.pathname = "/en/";
       const indexResponse = await env.ASSETS.fetch(new Request(indexUrl, request));
-      return new Response(indexResponse.body, indexResponse);
+      const indexType = indexResponse.headers.get("content-type") || "";
+      if (!indexType.includes("text/html")) return new Response(indexResponse.body, indexResponse);
+      // /en 홈도 다른 HTML과 같은 주입(관광지 별 마커 + 반응 버튼)을 거치게 한다.
+      return withInjectedAssets(indexResponse);
     }
 
     const response = await env.ASSETS.fetch(request);
     const type = response.headers.get("content-type") || "";
     if (!type.includes("text/html")) return response;
+    return withInjectedAssets(response, url);
+  },
+};
+
+function withInjectedAssets(response, url = new URL("https://taiwanbite.com/en")) {
     // 관광지 별 마커: leaflet.js를 쓰는 모든 페이지에 attractions.js + attraction-stars.js를 붙인다.
     // HTML 파일을 직접 고치지 않으므로 03:00 재생성 뒤에도 유지된다.
     // 예약게시판(/reservation-board) 메뉴는 블로그 앞에, 식당 예약대행(/reservation) 푸터 링크는 블로그 뒤에 붙인다. 정적 HTML 재생성과 무관하게 유지.
@@ -64,12 +72,23 @@ export default {
           },
         });
     }
+    // 방문객 원클릭 반응 버튼(가봤어요/가고싶어요/강추): 맛집 지도 팝업(home-map/map)과
+    // /activity·/shopping 카드(places)를 그리는 스크립트 바로 앞에 reactions.js/css를 붙인다.
+    // HTML 파일을 직접 고치지 않으므로 정적 페이지 재생성 뒤에도 유지된다.
+    const reactionsAssets = '<link rel="stylesheet" href="/css/reactions.css?v=20261227r1" /><script src="/js/reactions.js?v=20261227r1"></script>';
+    const injectReactions = {
+      element(el) {
+        el.before(reactionsAssets, { html: true });
+      },
+    };
     return rewriter
+      .on('script[src*="home-map.js"]', injectReactions)
+      .on('script[src*="js/map.js"]', injectReactions)
+      .on('script[src*="places.js"]', injectReactions)
       .on('script[src*="leaflet@1.9.4/dist/leaflet.js"]', {
         element(el) {
           el.after('<script src="/js/attractions.js"></script><script src="/js/activities.js"></script><script src="/js/attraction-stars.js?v=1793691000"></script>', { html: true });
         },
       })
       .transform(response);
-  },
-};
+}

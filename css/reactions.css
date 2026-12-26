@@ -1,0 +1,82 @@
+/* taiwanbite.com 방문객 원클릭 반응 버튼 (가봤어요 / 가고싶어요 / 강추) */
+.tb-reactions {
+  display: flex;
+  gap: 6px;
+  width: 100%;
+}
+.tb-reactions-activity,
+.tb-reactions-shopping {
+  margin-top: 8px;
+}
+.tb-reactions-spot {
+  margin-top: 8px;
+}
+.tb-react-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 36px;
+  padding: 6px 6px;
+  border-radius: 999px;
+  border: 1px solid var(--border, #eadfce);
+  background: var(--surface-alt, #fbf1e6);
+  color: var(--ink-soft, #6b5b4d);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+.tb-react-btn:hover {
+  border-color: var(--terracotta, #c2703f);
+  color: var(--terracotta-dark, #9c5228);
+  background: var(--terracotta-tint, #f3ded0);
+}
+.tb-react-btn:active { transform: scale(0.96); }
+.tb-react-btn:focus-visible { outline: 2px solid var(--terracotta, #c2703f); outline-offset: 2px; }
+.tb-react-btn.is-on {
+  background: var(--terracotta, #c2703f);
+  border-color: var(--terracotta, #c2703f);
+  color: #fff;
+}
+.tb-react-btn.is-on:hover {
+  background: var(--terracotta-dark, #9c5228);
+  border-color: var(--terracotta-dark, #9c5228);
+  color: #fff;
+}
+.tb-react-ico { font-size: 12px; line-height: 1; }
+.tb-react-btn[data-tb-reaction="wishlist"] .tb-react-ico { font-size: 14px; }
+.tb-react-label { overflow: hidden; text-overflow: ellipsis; }
+.tb-react-count {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(194, 112, 63, 0.14);
+  color: var(--terracotta-dark, #9c5228);
+}
+.tb-react-btn.is-on .tb-react-count {
+  background: rgba(255, 255, 255, 0.24);
+  color: #fff;
+}
+.tb-react-btn.tb-pop { animation: tb-react-pop 0.28s ease; }
+@keyframes tb-react-pop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+/* 지도 팝업은 폭이 248px로 좁아서 아이콘을 빼고 글자가 잘리지 않게 한다 */
+.popup-card .tb-reactions { gap: 4px; }
+.popup-card .tb-react-ico { display: none; }
+.popup-card .tb-react-btn { font-size: 11px; min-height: 32px; padding: 5px 2px; gap: 3px; letter-spacing: -0.02em; }
+.popup-card .tb-react-count { padding: 0 4px; font-size: 10px; }
+.popup-card .tb-react-label { overflow: visible; }
+@media (max-width: 380px) {
+  .tb-react-btn { font-size: 11px; padding: 6px 3px; gap: 3px; }
+}

@@ -261,6 +261,7 @@
       ${author ? `<p class="place-author">작성자 · ${esc(author)}</p>` : ""}
     </div>
     <div class="place-card-actions">${actions}</div>
+    ${window.TBReactions ? window.TBReactions.barHtml(IS_SHOPPING ? "shopping" : "activity", itemId(item)) : ""}
   </div>
 </article>`;
   }
@@ -522,7 +523,7 @@
     try {
       const cols = IS_SHOPPING
         ? "id,name_ko,name_local,region,category,sub_category,item_tip,review,author,location_hint,image_url,google_maps_url,source_date"
-        : "name_ko,name_local,region,category,sub_category,review,author,location_hint,image_url,google_maps_url,klook_url,source_date";
+        : "id,name_ko,name_local,region,category,sub_category,review,author,location_hint,image_url,google_maps_url,klook_url,source_date";
       const { data, error } = await sb
         .from(TABLE_NAME)
         .select(cols)
