@@ -108,6 +108,8 @@ async function main() {
     { loc: "https://taiwanbite.com/", changefreq: "weekly", priority: "1.0" },
     ...(englishFileExists(homeEn) ? [{ loc: homeEn, changefreq: "weekly", priority: "1.0" }] : []),
     { loc: "https://taiwanbite.com/map", changefreq: "daily", priority: "0.9" },
+    { loc: "https://taiwanbite.com/activity", changefreq: "weekly", priority: "0.8" },
+    { loc: "https://taiwanbite.com/shopping", changefreq: "weekly", priority: "0.8" },
     ...REGIONS.flatMap(r => {
       const ko = { loc: `https://taiwanbite.com/region-${r.id}`, changefreq: "weekly", priority: "0.8" };
       const en = { loc: `https://taiwanbite.com/en/region-${r.id}`, changefreq: "weekly", priority: "0.8" };

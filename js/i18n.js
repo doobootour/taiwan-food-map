@@ -8,7 +8,9 @@ const I18N = {
     nav_home: "홈",
     nav_categories: "맛집 찾기",
     nav_regions: "지역별 탐험",
-    nav_map: "지도 보기",
+    nav_map: "지도",
+    nav_activity: "액티비티",
+    nav_shopping: "쇼핑",
     nav_blog: "블로그",
     nav_reservation: "예약게시판",
     footer_reservation: "식당 예약대행",
@@ -196,7 +198,9 @@ const I18N = {
     nav_home: "Home",
     nav_categories: "Find Spots",
     nav_regions: "Explore by Region",
-    nav_map: "View Map",
+    nav_map: "Map",
+    nav_activity: "Activities",
+    nav_shopping: "Shopping",
     nav_blog: "Blog",
     nav_reservation: "Booking Board",
     footer_reservation: "Restaurant Booking Help",
@@ -396,7 +400,7 @@ function getLang() {
   if (path === "/" || /^\/(?:region|category)-[a-z0-9_]+$/.test(path)) return "ko";
   // Stage 3: Korean blog and attraction URLs always render Korean. English readers
   // get the separate /en/blog and /en/blog-<slug> pages instead of a JS language swap.
-  if (path === "/blog" || /^\/blog-[a-z0-9-]+$/.test(path) || /^\/[a-z]+-attractions$/.test(path)) return "ko";
+  if (path === "/blog" || path === "/activity" || path === "/shopping" || /^\/blog-[a-z0-9-]+$/.test(path) || /^\/[a-z]+-attractions$/.test(path)) return "ko";
   return localStorage.getItem("tfm_lang") || detectDefaultLang();
 }
 

@@ -1,0 +1,444 @@
+/* =========================================================================
+   taiwanbite.com /activity & /shopping shared interactive controller
+   - Hydrates pre-rendered cards from #initialPlacesData JSON
+   - Syncs live published rows from Supabase (activities / shopping_spots)
+   - 2-row horizontal-scroll filters (지역 / 분류)
+   - Shopping checklist (localStorage: taiwanbite_shopping_checklist)
+   - Submission modal (anon INSERT -> public.place_submissions, status='pending')
+   ========================================================================= */
+(function () {
+  const KIND = document.body.dataset.placeKind || "activity";
+  const IS_SHOPPING = KIND === "shopping";
+  const TABLE_NAME = IS_SHOPPING ? "shopping_spots" : "activities";
+  const CHECKLIST_KEY = "taiwanbite_shopping_checklist";
+
+  const REGION_ORDER = ["타이베이", "신베이", "가오슝", "이란", "타이난", "핑둥", "신주", "타이중", "화롄", "타오위안", "기타"];
+  const CATEGORIES = IS_SHOPPING
+    ? ["누가크래커", "펑리수", "차/주류", "마트", "기념품/소품", "양우산/생활"]
+    : ["온천/스파", "마사지", "만들기/체험", "투어/자연", "전시/테마"];
+
+  const CAT_OPTIONS_BY_KIND = {
+    activity: ["온천/스파", "마사지", "만들기/체험", "투어/자연", "전시/테마"],
+    shopping: ["누가크래커", "펑리수", "차/주류", "마트", "기념품/소품", "양우산/생활"],
+  };
+
+  let items = [];
+  let state = {
+    region: "전체",
+    category: "전체",
+    checklistOnly: false,
+  };
+
+  function esc(str) {
+    return String(str == null ? "" : str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function safeUrl(url) {
+    const s = String(url || "").trim();
+    if (/^https?:\/\//i.test(s)) return s;
+    return "";
+  }
+
+  function itemChecklistKey(item) {
+    return item.name_ko + "::" + item.region;
+  }
+
+  function loadChecklist() {
+    try {
+      const raw = localStorage.getItem(CHECKLIST_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return new Set(Array.isArray(parsed) ? parsed : []);
+    } catch {
+      return new Set();
+    }
+  }
+
+  function saveChecklist(set) {
+    try {
+      localStorage.setItem(CHECKLIST_KEY, JSON.stringify([...set]));
+    } catch {}
+  }
+
+  let checklist = IS_SHOPPING ? loadChecklist() : new Set();
+
+  function parseInitialData() {
+    const el = document.getElementById("initialPlacesData");
+    if (!el) return [];
+    try {
+      const parsed = JSON.parse(el.textContent || "[]");
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function getRegions() {
+    const present = new Set(items.map(x => x.region).filter(Boolean));
+    const ordered = REGION_ORDER.filter(r => present.has(r));
+    present.forEach(r => {
+      if (!ordered.includes(r)) ordered.push(r);
+    });
+    return ordered;
+  }
+
+  function filteredItems() {
+    return items.filter(x => {
+      if (state.region !== "전체" && x.region !== state.region) return false;
+      if (state.category !== "전체" && x.category !== state.category) return false;
+      if (IS_SHOPPING && state.checklistOnly && !checklist.has(itemChecklistKey(x))) return false;
+      return true;
+    });
+  }
+
+  function renderFilters() {
+    const regionWrap = document.getElementById("regionFilterRow");
+    const catWrap = document.getElementById("categoryFilterRow");
+    if (regionWrap) {
+      const regions = ["전체", ...getRegions()];
+      regionWrap.innerHTML = regions.map(r => {
+        const cnt = r === "전체"
+          ? items.length
+          : items.filter(x => x.region === r).length;
+        const active = state.region === r ? " active" : "";
+        return `<button type="button" class="place-chip${active}" data-filter-region="${esc(r)}">${esc(r)} <span class="chip-cnt">${cnt}</span></button>`;
+      }).join("");
+    }
+    if (catWrap) {
+      const cats = ["전체", ...CATEGORIES];
+      catWrap.innerHTML = cats.map(c => {
+        const pool = state.region === "전체" ? items : items.filter(x => x.region === state.region);
+        const cnt = c === "전체" ? pool.length : pool.filter(x => x.category === c).length;
+        const active = state.category === c ? " active" : "";
+        return `<button type="button" class="place-chip${active}" data-filter-category="${esc(c)}">${esc(c)} <span class="chip-cnt">${cnt}</span></button>`;
+      }).join("");
+    }
+  }
+
+  function renderCard(item) {
+    const key = itemChecklistKey(item);
+    const checked = IS_SHOPPING && checklist.has(key);
+    const mapsUrl = safeUrl(item.google_maps_url);
+    const klookUrl = !IS_SHOPPING ? safeUrl(item.klook_url) : "";
+    const author = String(item.author || "").trim();
+    const nameLocal = String(item.name_local || "").trim();
+    const showLocal = nameLocal && nameLocal !== item.name_ko;
+    const tip = IS_SHOPPING ? String(item.item_tip || "").trim() : "";
+
+    let actions = "";
+    if (mapsUrl) {
+      actions += `<a class="place-action-btn maps" href="${esc(mapsUrl)}" target="_blank" rel="noopener noreferrer">구글맵 바로 열기 ↗</a>`;
+    }
+    if (klookUrl) {
+      actions += `<a class="place-action-btn klook" href="${esc(klookUrl)}" target="_blank" rel="noopener noreferrer sponsored">클룩 예약 →</a>`;
+    }
+    if (IS_SHOPPING) {
+      actions += `<button type="button" class="place-action-btn check${checked ? " checked" : ""}" data-check-key="${esc(key)}">${checked ? "✓ 체크 완료" : "+ 체크리스트 담기"}</button>`;
+    }
+
+    return `
+<article class="place-card${checked ? " is-checked" : ""}" data-region="${esc(item.region)}" data-category="${esc(item.category)}">
+  <div class="place-card-top">
+    <div class="place-badges">
+      <span class="place-badge region">${esc(item.region)}</span>
+      <span class="place-badge category">${esc(item.category)}</span>
+    </div>
+    <h3 class="place-name-ko">${esc(item.name_ko)}</h3>
+    ${showLocal ? `<p class="place-name-local">${esc(nameLocal)}</p>` : ""}
+    ${tip ? `<div class="place-item-tip"><span class="tip-label">추천</span><span>${esc(tip)}</span></div>` : ""}
+    ${item.review ? `<p class="place-review">${esc(item.review)}</p>` : ""}
+    ${author ? `<p class="place-author">제보 · ${esc(author)}</p>` : ""}
+  </div>
+  <div class="place-card-actions">${actions}</div>
+</article>`;
+  }
+
+  function renderToolbar(list) {
+    const heroCnt = document.getElementById("placesTotalCount");
+    if (heroCnt) heroCnt.textContent = String(items.length);
+
+    const resultInfo = document.getElementById("placesResultInfo");
+    if (resultInfo) {
+      const parts = [];
+      if (state.region !== "전체") parts.push(state.region);
+      if (state.category !== "전체") parts.push(state.category);
+      if (IS_SHOPPING && state.checklistOnly) parts.push("내 체크리스트");
+      const prefix = parts.length ? `${esc(parts.join(" · "))} · ` : "";
+      resultInfo.innerHTML = `${prefix}총 <b>${list.length}</b>곳`;
+    }
+
+    if (IS_SHOPPING) {
+      const validChecked = items.filter(x => checklist.has(itemChecklistKey(x))).length;
+      const toggleBtn = document.getElementById("checklistOnlyBtn");
+      if (toggleBtn) {
+        toggleBtn.classList.toggle("active", state.checklistOnly);
+        toggleBtn.textContent = `내 체크리스트만 보기 (${validChecked})`;
+      }
+      const clearBtn = document.getElementById("checklistClearBtn");
+      if (clearBtn) {
+        clearBtn.style.display = validChecked > 0 ? "inline-flex" : "none";
+      }
+    }
+  }
+
+  function renderGrid() {
+    const grid = document.getElementById("placesGrid");
+    if (!grid) return;
+    const list = filteredItems();
+    renderToolbar(list);
+
+    if (list.length === 0) {
+      const msg = IS_SHOPPING && state.checklistOnly
+        ? "아직 체크리스트에 담은 곳이 없어요."
+        : "선택한 조건에 맞는 장소가 없어요.";
+      const sub = IS_SHOPPING && state.checklistOnly
+        ? "마음에 드는 쇼핑 카드에서 ‘+ 체크리스트 담기’ 버튼을 눌러 여행 리스트를 만들어 보세요."
+        : "지역이나 분류 필터를 ‘전체’로 바꿔 다시 확인해 보세요.";
+      grid.innerHTML = `
+<div class="places-empty">
+  <h3>${msg}</h3>
+  <p>${sub}</p>
+  <button type="button" class="place-chip active" id="resetFiltersBtn">전체 목록 보기</button>
+</div>`;
+      const resetBtn = document.getElementById("resetFiltersBtn");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          state = { region: "전체", category: "전체", checklistOnly: false };
+          renderAll();
+        });
+      }
+      return;
+    }
+
+    grid.innerHTML = list.map(renderCard).join("");
+  }
+
+  function renderAll() {
+    renderFilters();
+    renderGrid();
+  }
+
+  function toast(msg) {
+    const el = document.getElementById("toast");
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => el.classList.remove("show"), 2600);
+  }
+
+  // Event delegation for filter chips and checklist toggles
+  document.addEventListener("click", (e) => {
+    const rBtn = e.target.closest("[data-filter-region]");
+    if (rBtn) {
+      state.region = rBtn.getAttribute("data-filter-region") || "전체";
+      renderAll();
+      return;
+    }
+    const cBtn = e.target.closest("[data-filter-category]");
+    if (cBtn) {
+      state.category = cBtn.getAttribute("data-filter-category") || "전체";
+      renderAll();
+      return;
+    }
+    if (IS_SHOPPING) {
+      const checkBtn = e.target.closest("[data-check-key]");
+      if (checkBtn) {
+        const key = checkBtn.getAttribute("data-check-key");
+        if (!key) return;
+        if (checklist.has(key)) {
+          checklist.delete(key);
+          toast("체크리스트에서 뺐어요.");
+        } else {
+          checklist.add(key);
+          toast("체크리스트에 담았어요.");
+        }
+        saveChecklist(checklist);
+        renderGrid();
+        return;
+      }
+    }
+  });
+
+  const checklistOnlyBtn = document.getElementById("checklistOnlyBtn");
+  if (checklistOnlyBtn) {
+    checklistOnlyBtn.addEventListener("click", () => {
+      state.checklistOnly = !state.checklistOnly;
+      renderGrid();
+    });
+  }
+  const checklistClearBtn = document.getElementById("checklistClearBtn");
+  if (checklistClearBtn) {
+    checklistClearBtn.addEventListener("click", () => {
+      if (!confirm("저장된 쇼핑 체크리스트를 모두 비울까요?")) return;
+      checklist.clear();
+      saveChecklist(checklist);
+      state.checklistOnly = false;
+      renderGrid();
+      toast("체크리스트를 비웠어요.");
+    });
+  }
+
+  // Submission Modal
+  const backdrop = document.getElementById("placeModalBackdrop");
+  const openBtn = document.getElementById("openSubmitModalBtn");
+  const closeBtn = document.getElementById("closeSubmitModalBtn");
+  const form = document.getElementById("placeSubmitForm");
+  const kindSelect = document.getElementById("subKind");
+  const catSelect = document.getElementById("subCategory");
+  const msgEl = document.getElementById("subFormMsg");
+  const submitBtn = document.getElementById("subSubmitBtn");
+
+  function syncCategoryOptions(kindVal) {
+    if (!catSelect) return;
+    const opts = CAT_OPTIONS_BY_KIND[kindVal] || CAT_OPTIONS_BY_KIND.activity;
+    catSelect.innerHTML = `<option value="">분류 선택 (선택)</option>` +
+      opts.map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
+  }
+
+  function showFormMsg(text, type) {
+    if (!msgEl) return;
+    msgEl.textContent = text;
+    msgEl.className = "place-form-msg " + type;
+  }
+
+  function clearFormMsg() {
+    if (!msgEl) return;
+    msgEl.textContent = "";
+    msgEl.className = "place-form-msg";
+  }
+
+  function openModal() {
+    if (!backdrop) return;
+    clearFormMsg();
+    if (kindSelect) {
+      kindSelect.value = KIND;
+      syncCategoryOptions(KIND);
+    }
+    backdrop.classList.add("open");
+    document.body.style.overflow = "hidden";
+    const firstInput = document.getElementById("subName");
+    if (firstInput) setTimeout(() => firstInput.focus(), 60);
+  }
+
+  function closeModal() {
+    if (!backdrop) return;
+    backdrop.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  if (openBtn) openBtn.addEventListener("click", openModal);
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
+  if (backdrop) {
+    backdrop.addEventListener("click", (e) => {
+      if (e.target === backdrop) closeModal();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && backdrop && backdrop.classList.contains("open")) {
+      closeModal();
+    }
+  });
+  if (kindSelect) {
+    kindSelect.addEventListener("change", () => syncCategoryOptions(kindSelect.value));
+    syncCategoryOptions(KIND);
+  }
+
+  let isSubmitting = false;
+  if (form) {
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (isSubmitting) return;
+      clearFormMsg();
+
+      const kindVal = (kindSelect && kindSelect.value) || KIND;
+      const nameVal = (document.getElementById("subName")?.value || "").trim();
+      const regionVal = (document.getElementById("subRegion")?.value || "").trim();
+      const categoryVal = (catSelect?.value || "").trim();
+      const mapsVal = (document.getElementById("subMapsUrl")?.value || "").trim();
+      const reviewVal = (document.getElementById("subReview")?.value || "").trim();
+      const nickVal = (document.getElementById("subNickname")?.value || "").trim();
+
+      if (!nameVal || !regionVal || !mapsVal || !reviewVal || !nickVal) {
+        showFormMsg("필수 항목을 모두 입력해 주세요.", "error");
+        return;
+      }
+      if (!/^https?:\/\//i.test(mapsVal)) {
+        showFormMsg("구글맵 링크는 http:// 또는 https://로 시작해야 해요.", "error");
+        return;
+      }
+      if (typeof sb === "undefined") {
+        showFormMsg("서버 연결을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.", "error");
+        return;
+      }
+
+      isSubmitting = true;
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = "접수 중...";
+      }
+
+      try {
+        const { error } = await sb.from("place_submissions").insert({
+          kind: kindVal,
+          name: nameVal,
+          region: regionVal,
+          category: categoryVal || null,
+          google_maps_url: mapsVal,
+          review: reviewVal,
+          nickname: nickVal,
+          status: "pending",
+        });
+        if (error) throw error;
+
+        form.reset();
+        if (kindSelect) {
+          kindSelect.value = KIND;
+          syncCategoryOptions(KIND);
+        }
+        showFormMsg("제보가 접수되었습니다! 검토 후 사이트에 반영해 드릴게요.", "success");
+        toast("제보가 접수되었어요!");
+      } catch (err) {
+        console.error("place_submissions insert error:", err);
+        showFormMsg("제보 접수 중 문제가 생겼어요. 잠시 후 다시 시도해 주세요.", "error");
+      } finally {
+        isSubmitting = false;
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "제보 접수하기";
+        }
+      }
+    });
+  }
+
+  // Live Supabase sync (keeps pre-rendered initial items as instant fallback)
+  async function syncFromSupabase() {
+    if (typeof sb === "undefined") return;
+    try {
+      const cols = IS_SHOPPING
+        ? "name_ko,name_local,region,category,sub_category,item_tip,review,author,google_maps_url,source_date"
+        : "name_ko,name_local,region,category,sub_category,review,author,google_maps_url,klook_url,source_date";
+      const { data, error } = await sb
+        .from(TABLE_NAME)
+        .select(cols)
+        .eq("status", "published")
+        .order("id", { ascending: true });
+      if (error) throw error;
+      if (Array.isArray(data) && data.length > 0) {
+        items = data;
+        renderAll();
+      }
+    } catch (err) {
+      console.warn("Supabase live sync skipped, keeping pre-rendered data:", err);
+    }
+  }
+
+  // Boot
+  items = parseInitialData();
+  renderAll();
+  syncFromSupabase();
+})();

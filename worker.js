@@ -55,18 +55,12 @@ export default {
     // HTML 파일을 직접 고치지 않으므로 03:00 재생성 뒤에도 유지된다.
     // 예약게시판(/reservation-board) 메뉴는 블로그 앞에, 식당 예약대행(/reservation) 푸터 링크는 블로그 뒤에 붙인다. 정적 HTML 재생성과 무관하게 유지.
     const isEn = url.pathname === "/en" || url.pathname.startsWith("/en/");
-    const isRsv = /^\/reservation(-board)?(\.html)?$/.test(url.pathname);
     let rewriter = new HTMLRewriter();
     if (!isEn) {
       rewriter = rewriter
-        .on('#site-nav a[data-i18n="nav_blog"]', {
-          element(el) {
-            el.before(`<a href="/reservation-board"${isRsv ? ' class="active"' : ""} data-i18n="nav_reservation">예약게시판</a>`, { html: true });
-          },
-        })
         .on('footer a[data-i18n="footer_blog"]', {
           element(el) {
-            el.after('</li><li><a href="/reservation" data-i18n="footer_reservation">식당 예약대행</a>', { html: true });
+            el.after('</li><li><a href="/reservation" data-i18n="footer_reservation">식당 예약대행</a></li><li><a href="/reservation-board" data-i18n="nav_reservation">예약게시판</a>', { html: true });
           },
         });
     }
