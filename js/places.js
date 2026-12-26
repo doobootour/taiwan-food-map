@@ -187,7 +187,7 @@
       actions += `<a class="place-action-btn klook" href="${esc(klookUrl)}" target="_blank" rel="noopener noreferrer sponsored">클룩 예약 →</a>`;
     }
     if (IS_SHOPPING) {
-      actions += `<button type="button" class="place-action-btn check${checked ? " checked" : ""}" data-check-key="${esc(key)}">${checked ? "✓ 체크 완료" : "+ 체크리스트 담기"}</button>`;
+      actions += `<button type="button" class="place-action-btn check${checked ? " checked" : ""}" data-check-key="${esc(key)}">${checked ? "체크리스트 담기취소" : "+ 체크리스트 담기"}</button>`;
     }
 
     return `
@@ -231,10 +231,6 @@
       if (toggleBtn) {
         toggleBtn.classList.toggle("active", state.checklistOnly);
         toggleBtn.textContent = `내 체크리스트만 보기 (${validChecked})`;
-      }
-      const clearBtn = document.getElementById("checklistClearBtn");
-      if (clearBtn) {
-        clearBtn.style.display = validChecked > 0 ? "inline-flex" : "none";
       }
       const fab = document.getElementById("checklistFabBtn");
       const fabCount = document.getElementById("checklistFabCount");
@@ -334,18 +330,6 @@
       renderGrid();
     });
   }
-  const checklistClearBtn = document.getElementById("checklistClearBtn");
-  if (checklistClearBtn) {
-    checklistClearBtn.addEventListener("click", () => {
-      if (!confirm("저장된 쇼핑 체크리스트를 모두 비울까요?")) return;
-      checklist.clear();
-      saveChecklist(checklist);
-      state.checklistOnly = false;
-      renderGrid();
-      toast("체크리스트를 비웠어요.");
-    });
-  }
-
   // Submission Modal
   const backdrop = document.getElementById("placeModalBackdrop");
   const openBtn = document.getElementById("openSubmitModalBtn");

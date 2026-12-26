@@ -174,22 +174,6 @@
   border-color: var(--sage);
   color: #fff;
 }
-.checklist-clear-btn {
-  padding: 7px 12px;
-  border-radius: var(--radius-full);
-  border: 1px solid var(--border);
-  background: transparent;
-  color: var(--ink-faint);
-  font-family: inherit;
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-}
-.checklist-clear-btn:hover {
-  color: var(--ink);
-  border-color: var(--ink-faint);
-}
-
 /* Responsive Card Grid */
 .places-grid {
   display: grid;
@@ -389,6 +373,8 @@
   background: var(--surface);
   color: var(--ink-soft);
   border: 1px solid var(--border);
+  padding: 8px 8px;
+  font-size: 12.2px;
 }
 .place-action-btn.check:hover {
   border-color: var(--sage);
