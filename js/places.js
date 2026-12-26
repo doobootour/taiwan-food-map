@@ -38,6 +38,21 @@
       .replace(/'/g, "&#39;");
   }
 
+  function maskAuthor(raw) {
+    const s = String(raw == null ? "" : raw).trim();
+    if (!s) return "";
+    if (/\*{2,}$/.test(s)) return s;
+    const chars = Array.from(s);
+    if (/^[\x00-\x7F]+$/.test(s)) {
+      if (chars.length >= 4) return chars.slice(0, 3).join("") + "***";
+      if (chars.length >= 2) return chars.slice(0, 1).join("") + "***";
+      return "*";
+    }
+    if (chars.length >= 4) return chars.slice(0, 2).join("") + "***";
+    if (chars.length >= 2) return chars.slice(0, 1).join("") + "**";
+    return "*";
+  }
+
   function safeUrl(url) {
     const s = String(url || "").trim();
     if (/^https?:\/\//i.test(s)) return s;
@@ -124,7 +139,7 @@
     const checked = IS_SHOPPING && checklist.has(key);
     const mapsUrl = safeUrl(item.google_maps_url);
     const klookUrl = !IS_SHOPPING ? safeUrl(item.klook_url) : "";
-    const author = String(item.author || "").trim();
+    const author = maskAuthor(item.author);
     const nameLocal = String(item.name_local || "").trim();
     const showLocal = nameLocal && nameLocal !== item.name_ko;
     const tip = IS_SHOPPING ? String(item.item_tip || "").trim() : "";
@@ -157,7 +172,7 @@
       ${hint ? `<p class="place-location-hint">📍 ${esc(hint)}</p>` : ""}
       ${tip ? `<div class="place-item-tip"><span class="tip-label">추천</span><span>${esc(tip)}</span></div>` : ""}
       ${item.review ? `<p class="place-review">${esc(item.review)}</p>` : ""}
-      ${author ? `<p class="place-author">제보 · ${esc(author)}</p>` : ""}
+      ${author ? `<p class="place-author">작성자 · ${esc(author)}</p>` : ""}
     </div>
     <div class="place-card-actions">${actions}</div>
   </div>
