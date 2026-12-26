@@ -65,7 +65,7 @@ function tfmHoverPopup(marker) {
       ACTIVITIES.forEach(function (it) {
         var mk = L.marker([it.lat, it.lng], { icon: icon, zIndexOffset: 2000, title: it.ko, keyboard: true })
           .bindPopup(
-            '<div class="attr-pop"><span class="attr-pop-badge">★ 액티비티</span>' +
+            '<div class="attr-pop"><span class="attr-pop-badge">★ 체험/액티비티</span>' +
             '<span class="attr-pop-name">' + esc(it.ko) + '</span>' +
             '<span class="attr-pop-zh">' + esc(it.line) + '</span>' +
             '<a class="attr-pop-btn" href="' + esc(it.url) + '" target="_blank" rel="sponsored noopener">클룩에서 보기</a>' +
