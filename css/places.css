@@ -621,3 +621,77 @@
   opacity: 0.65;
   cursor: not-allowed;
 }
+
+/* Shopping checklist: share buttons, note buttons, floating button */
+.checklist-share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid #FEE500;
+  background: #FEE500;
+  color: #3C1E1E;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+.checklist-share-btn:hover {
+  box-shadow: 0 6px 18px rgba(254, 229, 0, 0.45);
+}
+.checklist-note-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: var(--radius-full);
+  background: var(--sage);
+  border: 1px solid var(--sage);
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.checklist-fab-dock {
+  position: fixed;
+  right: 16px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 1500;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+.checklist-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 16px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+}
+.checklist-fab.has-items {
+  background: var(--sage);
+  border-color: var(--sage);
+  color: #fff;
+}
+.checklist-fab.active {
+  outline: 3px solid rgba(0, 0, 0, 0.12);
+}
+.checklist-share-btn.fab-share {
+  display: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+}
+@media (max-width: 600px) {
+  .checklist-fab-dock { right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+  .checklist-fab, .checklist-share-btn.fab-share { padding: 9px 13px; font-size: 12px; }
+}

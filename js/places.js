@@ -79,6 +79,40 @@
 
   let checklist = IS_SHOPPING ? loadChecklist() : new Set();
 
+  function itemId(item) {
+    if (item && item.id != null && item.id !== "") return String(item.id);
+    const m = String((item && item.image_url) || "").match(/\/shopping\/(\d+)\.webp/);
+    return m ? m[1] : "";
+  }
+
+  function checkedItems() {
+    return items.filter(x => checklist.has(itemChecklistKey(x)));
+  }
+
+  // ?list=1,5,12 공유 링크로 들어오면 해당 id들을 체크리스트로 불러온다.
+  let sharedListApplied = false;
+  function applySharedList() {
+    if (!IS_SHOPPING || sharedListApplied) return false;
+    let raw = "";
+    try {
+      raw = new URLSearchParams(location.search).get("list") || "";
+    } catch {
+      return false;
+    }
+    if (!raw) return false;
+    const ids = new Set(raw.split(",").map(v => v.trim()).filter(v => /^\d+$/.test(v)));
+    if (!ids.size) return false;
+    const matched = items.filter(x => ids.has(itemId(x)));
+    if (!matched.length) return false;
+    checklist = new Set(matched.map(itemChecklistKey));
+    saveChecklist(checklist);
+    state.checklistOnly = true;
+    state.region = "전체";
+    state.category = "전체";
+    sharedListApplied = true;
+    return true;
+  }
+
   function parseInitialData() {
     const el = document.getElementById("initialPlacesData");
     if (!el) return [];
@@ -202,6 +236,15 @@
       if (clearBtn) {
         clearBtn.style.display = validChecked > 0 ? "inline-flex" : "none";
       }
+      const fab = document.getElementById("checklistFabBtn");
+      const fabCount = document.getElementById("checklistFabCount");
+      if (fabCount) fabCount.textContent = String(validChecked);
+      if (fab) {
+        fab.classList.toggle("has-items", validChecked > 0);
+        fab.classList.toggle("active", state.checklistOnly);
+      }
+      const fabShare = document.getElementById("fabShareBtn");
+      if (fabShare) fabShare.style.display = validChecked > 0 ? "inline-flex" : "none";
     }
   }
 
@@ -440,7 +483,7 @@
     if (typeof sb === "undefined") return;
     try {
       const cols = IS_SHOPPING
-        ? "name_ko,name_local,region,category,sub_category,item_tip,review,author,location_hint,image_url,google_maps_url,source_date"
+        ? "id,name_ko,name_local,region,category,sub_category,item_tip,review,author,location_hint,image_url,google_maps_url,source_date"
         : "name_ko,name_local,region,category,sub_category,review,author,location_hint,image_url,google_maps_url,klook_url,source_date";
       const { data, error } = await sb
         .from(TABLE_NAME)
@@ -457,8 +500,110 @@
     }
   }
 
+  // Checklist view + Kakao share (shopping only)
+  function showChecklistOnly() {
+    if (!IS_SHOPPING) return;
+    state.checklistOnly = true;
+    state.region = "전체";
+    state.category = "전체";
+    renderAll();
+    const target = document.querySelector(".places-toolbar") || document.getElementById("placesGrid");
+    if (target) {
+      const top = target.getBoundingClientRect().top + window.scrollY - 80;
+      window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+    }
+  }
+
+  function buildChecklistShareText() {
+    const list = checkedItems();
+    const lines = [`[대만맛집 내 쇼핑 체크리스트 (${list.length}곳)]`];
+    list.forEach(x => {
+      const tip = String(x.item_tip || "").trim();
+      const hint = String(x.location_hint || "").trim();
+      const detail = [tip, hint].filter(Boolean).join(" / ");
+      lines.push(`• ${x.name_ko} (${x.region})${detail ? " - " + detail : ""}`);
+    });
+    const ids = list.map(itemId).filter(Boolean);
+    lines.push("");
+    lines.push(`https://taiwanbite.com/shopping${ids.length ? "?list=" + ids.join(",") : ""}`);
+    return { text: lines.join("\n"), count: list.length };
+  }
+
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch {}
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch {
+      return false;
+    }
+  }
+
+  async function shareChecklist() {
+    const { text, count } = buildChecklistShareText();
+    if (!count) {
+      toast("먼저 마음에 드는 쇼핑 카드를 체크리스트에 담아 주세요.");
+      return;
+    }
+    const isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "") ||
+      (navigator.maxTouchPoints > 1 && window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
+    if (isMobile && typeof navigator.share === "function") {
+      try {
+        await navigator.share({ title: `대만맛집 내 쇼핑 체크리스트 (${count}곳)`, text });
+        return;
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+    }
+    const ok = await copyText(text);
+    if (ok) {
+      toast("체크리스트를 복사했어요! 카카오톡(나에게 보내기 또는 채팅방)에 붙여넣기 하세요.");
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => {
+        const el = document.getElementById("toast");
+        if (el) el.classList.remove("show");
+      }, 4500);
+    } else {
+      window.prompt("아래 내용을 복사해 카카오톡에 붙여넣기 하세요.", text);
+    }
+  }
+
+  if (IS_SHOPPING) {
+    ["checklistFabBtn", "noteChecklistBtn"].forEach(id => {
+      const btn = document.getElementById(id);
+      if (btn) btn.addEventListener("click", showChecklistOnly);
+    });
+    ["checklistShareBtn", "noteShareBtn", "fabShareBtn"].forEach(id => {
+      const btn = document.getElementById(id);
+      if (btn) btn.addEventListener("click", shareChecklist);
+    });
+  }
+
   // Boot
   items = parseInitialData();
+  const sharedApplied = applySharedList();
   renderAll();
-  syncFromSupabase();
+  if (sharedApplied) {
+    toast(`공유받은 체크리스트 ${checkedItems().length}곳을 불러왔어요.`);
+    setTimeout(showChecklistOnly, 300);
+  }
+  syncFromSupabase().then(() => {
+    if (!sharedListApplied && applySharedList()) {
+      renderAll();
+      toast(`공유받은 체크리스트 ${checkedItems().length}곳을 불러왔어요.`);
+    }
+  });
 })();

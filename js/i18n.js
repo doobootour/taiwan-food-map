@@ -9,7 +9,7 @@ const I18N = {
     nav_categories: "맛집 찾기",
     nav_regions: "지역별 탐험",
     nav_map: "지도",
-    nav_activity: "액티비티",
+    nav_activity: "체험/액티비티",
     nav_shopping: "쇼핑",
     nav_blog: "블로그",
     nav_reservation: "예약게시판",
