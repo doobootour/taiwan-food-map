@@ -22,6 +22,19 @@ function tfmHoverPopup(marker) {
   });
 }
   window.tfmHoverPopup = tfmHoverPopup;
+  // 관광지 안내 페이지(<region>-attractions)의 카드마다 가봤어요/가고싶어요/강추 버튼을 붙인다.
+  // 정적 HTML은 생성 스크립트가 다시 굽기 때문에 HTML을 고치지 않고 여기서 넣는다.
+  (function addCardReactions() {
+    if (!window.TBReactions) return;
+    var cards = document.querySelectorAll("article.att-card[id]");
+    Array.prototype.forEach.call(cards, function (card) {
+      if (card.querySelector(".tb-reactions-attraction")) return;
+      var html = window.TBReactions.barHtml("attraction", card.id);
+      if (!html) return;
+      var h2 = card.querySelector("h2");
+      if (h2) h2.insertAdjacentHTML("afterend", html); else card.insertAdjacentHTML("beforeend", html);
+    });
+  })();
   if (!window.L || !L.Map || typeof ATTRACTIONS === "undefined") return;
   var css = document.createElement("style");
   css.textContent =
@@ -36,7 +49,11 @@ function tfmHoverPopup(marker) {
     "@media (max-width:767px){body.attr-pop-open .map-fab-col{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .15s}}" +
     ".attr-pop-btn:hover,.attr-pop-btn:active{background:var(--terracotta-dark,#9c5228)}" +
     ".attr-pop-btn2{margin-top:6px;background:#fff;color:var(--terracotta-dark,#a8562c)!important;border:1px solid var(--terracotta,#c2703f);box-shadow:none}" +
-    ".attr-popup a.leaflet-popup-close-button{top:8px;right:8px}";
+    ".attr-popup a.leaflet-popup-close-button{top:8px;right:8px}" +
+    ".attr-pop .tb-reactions{margin-top:10px;gap:4px}.attr-pop .tb-react-ico{display:none}" +
+    ".attr-pop .tb-react-btn{font-size:11px;min-height:32px;padding:5px 2px;gap:3px;letter-spacing:-.02em}" +
+    ".attr-pop .tb-react-count{padding:0 4px;font-size:10px}.attr-pop .tb-react-label{overflow:visible}" +
+    ".att-card .tb-reactions-attraction{margin:12px 0 4px;max-width:420px}";
   document.head.appendChild(css);
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var MIN_ZOOM = 11;
@@ -55,7 +72,8 @@ function tfmHoverPopup(marker) {
             '<div class="attr-pop"><span class="attr-pop-badge">★ 관광지</span>' +
             '<span class="attr-pop-name">' + esc(it.ko) + '</span>' +
             '<span class="attr-pop-zh">' + esc(it.zh) + '</span>' +
-            '<a class="attr-pop-btn" href="' + href + '">관광지 안내 보기 →</a></div>',
+            '<a class="attr-pop-btn" href="' + href + '">관광지 안내 보기 →</a>' +
+            (window.TBReactions ? window.TBReactions.barHtml("attraction", it.id) : '') + '</div>',
             { className: "attr-popup", maxWidth: 280, minWidth: 0, offset: [0, -4], autoPan: true, autoPanPaddingTopLeft: L.point(8, 70), autoPanPaddingBottomRight: L.point(window.innerWidth < 768 ? 16 : 24, window.innerWidth < 768 ? 60 : 24) })
           .addTo(group);
         tfmHoverPopup(mk);

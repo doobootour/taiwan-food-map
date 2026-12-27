@@ -4,13 +4,19 @@
    - 반응 수는 Supabase public.place_reactions 를 페이지당 GET 1번으로 한꺼번에 읽고,
      변경은 toggle_place_reaction RPC 로만 반영 (실패하면 화면·저장 상태를 되돌림)
    - 맛집 지도 팝업(spot), /activity 카드(activity), /shopping 카드(shopping)
+   - 관광지 노란 별 팝업·관광지 안내 카드(attraction): id는 js/attractions.js의 슬러그(예: taipei-101)
    ========================================================================= */
 (function () {
   if (window.TBReactions) return;
 
   const STORE_KEY = "tb_reactions_v1";
   const TYPES = ["visited", "wishlist", "recommended"];
-  const TARGETS = ["spot", "activity", "shopping"];
+  const TARGETS = ["spot", "activity", "shopping", "attraction"];
+  // 맛집·액티비티·쇼핑은 숫자 id, 관광지는 영문 슬러그 id
+  function validId(type, id) {
+    id = String(id == null ? "" : id);
+    return type === "attraction" ? /^[a-z0-9][a-z0-9-]{0,79}$/.test(id) : /^[0-9]{1,18}$/.test(id);
+  }
   const ICONS = { visited: "✓", wishlist: "♡", recommended: "👍" };
   const LABELS = {
     ko: { visited: "가봤어요", wishlist: "가고싶어요", recommended: "강추" },
@@ -80,7 +86,7 @@
   function barHtml(type, id) {
     type = String(type || "");
     id = String(id == null ? "" : id).trim();
-    if (!TARGETS.includes(type) || !/^[0-9]{1,18}$/.test(id)) return "";
+    if (!TARGETS.includes(type) || !validId(type, id)) return "";
     const l = lang();
     return '<div class="tb-reactions tb-reactions-' + type + '" data-tb-type="' + type + '" data-tb-id="' + esc(id) + '" role="group">' +
       TYPES.map(r => {
@@ -141,7 +147,7 @@
     const type = bar.getAttribute("data-tb-type");
     const id = bar.getAttribute("data-tb-id");
     const reaction = btn.getAttribute("data-tb-reaction");
-    if (!TARGETS.includes(type) || !TYPES.includes(reaction) || !/^[0-9]{1,18}$/.test(id || "")) return;
+    if (!TARGETS.includes(type) || !TYPES.includes(reaction) || !validId(type, id)) return;
     const pk = keyOf(type, id) + ":" + reaction;
     if (pending.has(pk)) return;
 

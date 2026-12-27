@@ -75,7 +75,7 @@ function withInjectedAssets(response, url = new URL("https://taiwanbite.com/en")
     // 방문객 원클릭 반응 버튼(가봤어요/가고싶어요/강추): 맛집 지도 팝업(home-map/map)과
     // /activity·/shopping 카드(places)를 그리는 스크립트 바로 앞에 reactions.js/css를 붙인다.
     // HTML 파일을 직접 고치지 않으므로 정적 페이지 재생성 뒤에도 유지된다.
-    const reactionsAssets = '<link rel="stylesheet" href="/css/reactions.css?v=20261227r1" /><script src="/js/reactions.js?v=20261227r1"></script>';
+    const reactionsAssets = '<link rel="stylesheet" href="/css/reactions.css?v=20261227r2" /><script src="/js/reactions.js?v=20261227r2"></script>';
     const injectReactions = {
       element(el) {
         el.before(reactionsAssets, { html: true });
@@ -87,7 +87,9 @@ function withInjectedAssets(response, url = new URL("https://taiwanbite.com/en")
       .on('script[src*="places.js"]', injectReactions)
       .on('script[src*="leaflet@1.9.4/dist/leaflet.js"]', {
         element(el) {
-          el.after('<script src="/js/attractions.js"></script><script src="/js/activities.js"></script><script src="/js/attraction-stars.js?v=1793691000"></script>', { html: true });
+          // 관광지 안내 페이지처럼 지도 스크립트(home-map/map)가 없는 페이지에도 반응 버튼을 쓰도록
+          // reactions.js를 별 마커 스크립트보다 먼저 붙인다(이미 실린 페이지에서는 두 번째 로드가 무시된다).
+          el.after(reactionsAssets + '<script src="/js/attractions.js"></script><script src="/js/activities.js"></script><script src="/js/attraction-stars.js?v=20261227r2"></script>', { html: true });
         },
       })
       .transform(response);
