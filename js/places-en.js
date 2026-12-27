@@ -183,6 +183,86 @@
    "name": "Leofoo Village Theme Park",
    "hint": "About 1 hour by bus or car from Taipei (Guanxi, Hsinchu)",
    "review": "No lines even on a Sunday, and the kids had a blast on the Running Man roller coaster and at the safari."
+  },
+  "49": {
+   "name": "Yoshan Tea Bubble Tea DIY",
+   "hint": "About 5 min walk from Dongmen Station Exit 5 (No. 5, Ln. 7, Lishui St, near Yongkang Street)",
+   "review": "Taste Taiwanese teas and blend your own bubble tea to suit your taste — a fun way to enjoy tea culture and drink-making together."
+  },
+  "50": {
+   "name": "Lykke Handcrafts Studio Candle Making",
+   "hint": "About 10 min walk from Beimen Station (4F, Yongle Market on Dihua Street)",
+   "review": "A studio where you make candles shaped like bubble tea or xiaolongbao — turn Taiwanese snacks into keepsake souvenirs."
+  },
+  "51": {
+   "name": "Wooderful Life Huashan Music Box DIY",
+   "hint": "About 5–8 min walk from Zhongxiao Xinsheng Station (Huashan 1914 Creative Park)",
+   "review": "Choose wooden decorations and a melody to assemble your own music box — a nice souvenir to make with kids."
+  },
+  "52": {
+   "name": "Xinwang Jici Pottery Workshop",
+   "hint": "About 10–15 min walk from Yingge Station (TRA) (No. 81, Jianshanpu Rd, Yingge Ceramics Old Street)",
+   "review": "Choose between hand-building clay or throwing a mug on the wheel, and there are ceramic painting sessions too."
+  },
+  "53": {
+   "name": "Maokong Hongmuwu Tea Sealing",
+   "hint": "About 6–8 min walk from Maokong Station on the Maokong Gondola (No. 31, Ln. 38, Sec. 3, Zhinan Rd)",
+   "review": "Pack Maokong tieguanyin tea leaves together with a letter you write yourself — easy to combine with the gondola ride and a teahouse visit."
+  },
+  "54": {
+   "name": "Tako Handmade Leather Craft",
+   "hint": "About 7 min walk from Beimen Station (2F, No. 22, Ln. 14, Sec. 1, Dihua St)",
+   "review": "Make leather goods such as key rings or card holders yourself, and take your finished piece home the same day."
+  },
+  "55": {
+   "name": "Ermao Silver Ring Workshop",
+   "hint": "About 4 min walk from Xinpu Station Exit 3 (No. 10, Aly. 8, Ln. 226, Sec. 2, Minsheng Rd)",
+   "review": "Stamp patterns into silver clay and pick gemstones to make your own ring; classes run even for a single person."
+  },
+  "56": {
+   "name": "LFP Fragrance & Perfume Lab",
+   "hint": "About 6 min walk from Taipei City Hall Station (No. 12, Ln. 553, Sec. 4, Zhongxiao E Rd, near Songshan Cultural Park)",
+   "review": "Smell a range of scents and blend a perfume to match your taste — naming your finished fragrance is part of the fun."
+  },
+  "57": {
+   "name": "LIKEDO Wool Felt Handmade Soap",
+   "hint": "About 14 min walk from Guting Station Exit 9 (No. 370, Sec. 1, Tingzhou Rd, Zhongzheng District)",
+   "review": "A workshop where you wrap handmade soap in wool felt — a practical souvenir you make yourself."
+  },
+  "58": {
+   "name": "Cong Baobao Experience Farm",
+   "hint": "Bus 1794C from Luodong Transfer Station to Shanggui stop, then about 10 min walk (No. 79, Sec. 3, Dade Rd, Sanxing)",
+   "review": "Pull and wash Sanxing scallions and make scallion pancakes on the farm; you can also join just the pancake-making part."
+  },
+  "59": {
+   "name": "Chun Shui Tang Dadun Bubble Tea DIY",
+   "hint": "At the start of Jingming 1st Street (about 15 min walk from Taichung MRT City Hall Station, No. 9, Dadun 19th St)",
+   "review": "Make your own bubble tea at Chun Shui Tang, the inventor of pearl milk tea; the workshop must be booked separately from a regular meal visit."
+  },
+  "60": {
+   "name": "Taiwan Tea Company Yongkang Street Tea Tasting",
+   "hint": "About 2 min walk from Dongmen Station Exit 5 (2F, No. 186, Sec. 2, Xinyi Rd)",
+   "review": "Taste Taiwanese teas and learn to brew them yourself — easy to pair with a Yongkang Street food walk."
+  },
+  "61": {
+   "name": "Water House Hot Spring",
+   "hint": "About 8–10 min walk from Xinbeitou Station (No. 248, Guangming Rd)",
+   "review": "Choose between public baths and private tubs — a good option when you want a hot spring visit without staying overnight."
+  },
+  "62": {
+   "name": "Beitou Radium Kagaya Hot Spring",
+   "hint": "About 5–10 min walk from Xinbeitou Station (No. 236, Guangming Rd)",
+   "review": "Private hot spring rooms with a Japanese-style relaxation area; packages that include a meal are available for a leisurely break."
+  },
+  "63": {
+   "name": "Sun Moon Lake SUP Experience",
+   "hint": "Meet at the lakeside on Sun Moon Lake (about 1 hr 30 min by bus or car from Taichung Station or HSR Taichung Station)",
+   "review": "Paddleboard on Sun Moon Lake with a professional coach — easy to enjoy even for beginners."
+  },
+  "64": {
+   "name": "Today Chi Pao Experience",
+   "hint": "About 3 min walk from Bopiliao Historic Block (about 5 min walk from Longshan Temple Station Exit 3, No. 265, Kunming St)",
+   "review": "Pick a qipao, dress up and take photos — enjoy it together with the old-street atmosphere of nearby Bopiliao."
   }
  },
  "shopping": {
@@ -728,7 +808,7 @@
     items: DATA,
     regions: {
       "전체": "All", "타이베이": "Taipei", "신베이": "New Taipei", "가오슝": "Kaohsiung", "이란": "Yilan",
-      "타이난": "Tainan", "핑둥": "Pingtung", "신주": "Hsinchu", "타이중": "Taichung", "화롄": "Hualien",
+      "타이난": "Tainan", "핑둥": "Pingtung", "신주": "Hsinchu", "타이중": "Taichung", "난터우": "Nantou", "화롄": "Hualien",
       "타오위안": "Taoyuan", "기타": "Other", "대만 전역": "Taiwan-wide"
     },
     categories: {

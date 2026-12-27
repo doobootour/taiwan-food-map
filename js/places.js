@@ -16,7 +16,7 @@
   const EN = (typeof window !== "undefined" && window.TB_PLACES_EN) || null;
   const EN_ON = IS_EN && !!EN;
 
-  const REGION_ORDER = ["타이베이", "신베이", "가오슝", "이란", "타이난", "핑둥", "신주", "타이중", "화롄", "타오위안", "기타"];
+  const REGION_ORDER = ["타이베이", "신베이", "가오슝", "이란", "타이난", "핑둥", "신주", "타이중", "난터우", "화롄", "타오위안", "기타"];
   const CATEGORIES = IS_SHOPPING
     ? ["누가크래커", "펑리수", "차/주류", "마트", "기념품/소품", "양우산/생활"]
     : ["만들기/체험", "온천/스파", "마사지", "투어/자연", "전시/테마"];
