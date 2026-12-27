@@ -47,6 +47,9 @@ function tfmHoverPopup(marker) {
     ".attr-pop-badge{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:700;color:var(--terracotta-dark,#a8562c);background:var(--terracotta-tint,#f6e6da);padding:3px 9px;border-radius:999px;line-height:1.3}" +
     ".attr-pop-name{display:block;margin:10px 0 0;font-family:var(--font-display,inherit);font-weight:700;font-size:15px;line-height:1.35;color:var(--ink,#2b2420);word-break:keep-all;overflow-wrap:anywhere}" +
     ".attr-pop-zh{display:block;margin:2px 0 0;font-size:12px;line-height:1.4;color:var(--ink-faint,#9a8f86)}" +
+    ".attr-pop{width:min(264px,76vw)}" +
+    ".attr-pop-desc{margin:8px 0 0;font-size:12.5px;line-height:1.55;color:var(--ink-soft,#5c534c);word-break:keep-all;overflow-wrap:anywhere}" +
+    ".popup-card .attr-pop-desc-spot{margin:8px 0 2px;font-size:12.5px;line-height:1.55;color:var(--ink-soft,#5c534c);word-break:keep-all}" +
     ".attr-pop-btn{display:block;margin:12px 0 0;padding:9px 12px;border-radius:12px;background:var(--terracotta,#c2703f);color:#fff!important;box-shadow:0 2px 6px rgba(156,82,40,.28);font-size:12.5px;font-weight:700;text-align:center;text-decoration:none}" +
     "@media (max-width:767px){body.attr-pop-open .map-fab-col{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .15s}}" +
     ".attr-pop-btn:hover,.attr-pop-btn:active{background:var(--terracotta-dark,#9c5228)}" +
@@ -67,7 +70,7 @@ function tfmHoverPopup(marker) {
     var group = L.layerGroup();
     var pinHtml = '<div class="spot-pin attr-pin"><span class="pin-ico"><span class="cat-ico" style="--cat-ico:url(/assets/icons/categories/attraction.svg)" aria-hidden="true"></span></span></div>';
     var icon = L.divIcon({ html: pinHtml, className: "", iconSize: [36, 36], iconAnchor: [18, 34], popupAnchor: [0, -30] });
-    var popupOpts = { className: "attr-popup", maxWidth: 280, minWidth: 0, offset: [0, -4], autoPan: true, autoPanPaddingTopLeft: L.point(8, 70), autoPanPaddingBottomRight: L.point(window.innerWidth < 768 ? 16 : 24, window.innerWidth < 768 ? 60 : 24) };
+    var popupOpts = { className: "attr-popup", maxWidth: 280, minWidth: 0, offset: [0, -4], autoPan: true, autoPanPaddingTopLeft: L.point(8, window.innerWidth < 768 ? 150 : 70), autoPanPaddingBottomRight: L.point(window.innerWidth < 768 ? 16 : 24, window.innerWidth < 768 ? 60 : 24) };
     function distM(aLat, aLng, bLat, bLng) {
       var R = 6371000, t = Math.PI / 180;
       var dLat = (bLat - aLat) * t, dLng = (bLng - aLng) * t;
@@ -89,6 +92,7 @@ function tfmHoverPopup(marker) {
       var it = entry.item;
       return '<div class="attr-pop' + (merged ? ' attr-pop-merged' : '') + '"><span class="attr-pop-badge">관광지</span>' +
         (merged ? '<span class="attr-pop-name">' + esc(it.ko) + '</span><span class="attr-pop-zh">' + esc(it.zh) + '</span>' : '<span class="attr-pop-name">' + esc(it.ko) + '</span><span class="attr-pop-zh">' + esc(it.zh) + '</span>') +
+        (it.summary ? '<p class="attr-pop-desc">' + esc(it.summary) + '</p>' : '') +
         '<a class="attr-pop-btn" href="' + entry.href + '">관광지 안내 보기 →</a>' +
         activityLinks(entry.activities) +
         (window.TBReactions ? window.TBReactions.barHtml("attraction", it.id) : '') + '</div>';
@@ -195,6 +199,32 @@ function tfmHoverPopup(marker) {
       if (!el || el.querySelector(".attr-pop-merged")) return;
       var card = el.querySelector(".popup-card") || el.querySelector(".leaflet-popup-content");
       if (card) card.insertAdjacentHTML("beforeend", attractionBody(best, true));
+    });
+    // 맛집 지도에 관광지 카테고리로 등록된 곳(Supabase eats) 가운데 관광지 목록과 겹치지 않는 핀은
+    // 맛집 팝업 모양 그대로라 설명이 없다. 이름 아래에 짧은 소개를 넣는다.
+    var SPOT_ATTRACTION_DESC = {
+      93: "송산 츠유궁(慈祐宮) 앞에서 시작하는 타이베이 대표 야시장이에요. 후추빵과 약초 돼지갈비탕 같은 먹거리로 유명해요.",
+      101: "이란 다퉁(大同) 산골짜기의 지열 온천 지대예요. 온천 족욕과 온천수로 익힌 달걀·옥수수로 유명해요.",
+      104: "스린 과학문화지구에 있는 어린이 놀이공원이에요. 여러 테마의 놀이시설이 있어 아이와 함께 가기 좋아요.",
+      294: "가오슝 구산(鼓山) 네이웨이 지역의 야시장이에요. 저녁이면 다양한 대만 길거리 음식을 맛볼 수 있어요.",
+      295: "네이웨이피 문화공원 안에 있는 가오슝의 시립 미술관이에요. 넓은 공원과 호수를 함께 산책하기 좋아요.",
+      296: "옛 건물을 고쳐 만든 가오슝 네이웨이의 예술 공간이에요. 전시와 공연이 열리고 주변 공원과 이어져 있어요."
+    };
+    map.on("popupopen", function (e) {
+      var src = e.popup && e.popup._source;
+      var spot = src && src.spotData;
+      if (!spot || spot.category !== "attraction") return;
+      var desc = SPOT_ATTRACTION_DESC[spot.id];
+      if (!desc) return;
+      var el = e.popup.getElement();
+      if (!el || el.querySelector(".attr-pop-desc-spot") || el.querySelector(".attr-pop-merged")) return;
+      var card = el.querySelector(".popup-card");
+      if (!card) return;
+      var p = document.createElement("p");
+      p.className = "attr-pop-desc-spot";
+      p.textContent = desc;
+      var head = card.querySelector(".popup-head");
+      if (head) head.insertAdjacentElement("afterend", p); else card.insertBefore(p, card.firstChild);
     });
     function sync() {
       syncDupes();

@@ -47,7 +47,8 @@ const ATTRACTIONS = {
             "url": "https://www.taroko.gov.tw/ch/sglarticle/taroko-tribe"
           }
         ],
-        "doobootour": true
+        "doobootour": true,
+        "summary": "수억 년 된 대리석 지층을 강물이 깎아 만든 대만 대표 협곡 국가공원이에요. 좁은 협곡 사이를 걷는 옌쯔커우·주취둥 산책로가 유명해요."
       },
       {
         "image": {
@@ -84,7 +85,8 @@ const ATTRACTIONS = {
             "url": "https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?Sn=306&id=kVsq7hIIvoI%3D"
           }
         ],
-        "doobootour": true
+        "doobootour": true,
+        "summary": "1,000m가 넘는 대리석 절벽이 거의 수직으로 태평양에 떨어지는 해안 절벽이에요. 쑤화공로를 달리며 보는 절벽과 바다 풍경으로 유명해요."
       },
       {
         "image": {
@@ -117,7 +119,8 @@ const ATTRACTIONS = {
             "url": "https://hualien.travel/zh-tw/attraction/68/"
           }
         ],
-        "doobootour": true
+        "doobootour": true,
+        "summary": "이름은 못이지만 초승달 모양의 검은 자갈 해변이에요. 돌탑 쌓기와 자전거 산책, 바다 너머 청수단애 전망으로 사랑받는 곳이에요."
       },
       {
         "image": {
@@ -146,7 +149,8 @@ const ATTRACTIONS = {
             "url": "https://www.tad.gov.tw/m1.aspx?id=3&sNo=0001124"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "화롄에서 가장 큰 내륙 호수로, 약 4km 호숫가 산책로를 한 바퀴 돌기 좋아요. 보트 타기와 鯉魚山 위 패러글라이딩도 즐길 수 있어요."
       },
       {
         "image": {
@@ -179,13 +183,14 @@ const ATTRACTIONS = {
             "url": "https://culture-tourism.hualien.gov.tw/attraction_dt.php?id=17"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "네 구역에 400개가 넘는 노점이 모인 화롄 최대 야시장이에요. 원주민 거리의 돌판구이와 각 지방 먹거리를 한자리에서 맛볼 수 있어요."
       }
     ]
   },
   "taipei": {
-    "title": "타이베이 꼭 가볼 곳 5곳",
-    "description": "타이베이 101, 고궁박물원, 중정기념당, 스린 야시장, 샹산. 타이베이 대표 관광지 5곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
+    "title": "타이베이 꼭 가볼 곳 19곳",
+    "description": "타이베이 101, 고궁박물원, 중정기념당, 스린 야시장, 샹산, 디화제, 다다오청, 화산1914, 송산 문화창의공원, 타이베이 시네마파크, 타이베이 시립동물원·마오콩 곤돌라, 용산사, 국립대만과학교육관, 시먼 홍러우, 보피랴오 역사거리, 스린관저, 베이터우 지열곡, 베이터우 온천박물관, 양명산 샤오유컹. 타이베이 대표 관광지 19곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
     "intro": "타이베이는 MRT만으로 랜드마크, 박물관, 야시장, 야경 명소를 대부분 돌아볼 수 있는 도시예요. 관광지마다 근처에 등록된 맛집을 거리순으로 붙여 두었으니, 구경하고 바로 먹을 곳까지 정해 보세요.",
     "items": [
       {
@@ -219,7 +224,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000217"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "신이 지구에 선 타이베이의 상징 마천루로, 저층부는 쇼핑몰이에요. 89층 전망대에서 타이베이 시내 전경과 야경을 볼 수 있어요."
       },
       {
         "image": {
@@ -252,7 +258,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000019"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "송·원·명·청 황실 소장품을 이어받은 약 70만 점의 유물을 간직한 대만 대표 박물관이에요."
       },
       {
         "image": {
@@ -281,7 +288,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000023"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "장제스를 기리려고 지은 파란 지붕·흰 벽의 기념당과 넓은 광장이에요. 광장 양옆의 국가극장과 음악당도 함께 둘러보기 좋아요."
       },
       {
         "image": {
@@ -314,7 +322,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_001536"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "타이베이에서 가장 큰 야시장으로, 골목마다 먹거리와 옷·잡화 가게가 촘촘하게 이어져요."
       },
       {
         "image": {
@@ -347,7 +356,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000185"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "산 모양이 코끼리 머리를 닮아 이름 붙은 산이에요. 전망대에서 타이베이 101과 시내 야경을 보는 명소로 유명해요."
       },
       {
         "image": {
@@ -376,7 +386,8 @@ const ATTRACTIONS = {
             "url": "https://www.travel.taipei/zh-tw/attraction/details/1587"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "건어물·한약재·차 무역으로 번성한 다다오청의 옛 상가 거리예요. 1920년대 양식 건물과 전통 상점, 감각적인 카페가 나란히 있어요."
       },
       {
         "image": {
@@ -405,7 +416,8 @@ const ATTRACTIONS = {
             "url": "https://www.travel.taipei/zh-tw/attraction/details/44"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "과거 찻잎과 물자가 오가던 단수이강변 옛 항구 자리예요. 지금은 수변 공원으로, 일몰과 야경을 보기 좋은 곳이에요."
       },
       {
         "image": {
@@ -434,7 +446,8 @@ const ATTRACTIONS = {
             "url": "https://www.huashan1914.com/"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "1914년에 세워진 옛 양조장을 고쳐 만든 문화창의 단지예요. 붉은 벽돌 창고에 전시관·소품숍·카페가 모여 있어요."
       },
       {
         "image": {
@@ -463,7 +476,8 @@ const ATTRACTIONS = {
             "url": "https://www.songshanculturalpark.org/"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "1937년에 지어진 옛 송산 담배공장을 문화·디자인 단지로 살린 곳이에요. 연못과 산책로, 옛 공장 전시관이 어우러진 여유로운 공원이에요."
       },
       {
         "image": {
@@ -492,7 +506,8 @@ const ATTRACTIONS = {
             "url": "https://www.travel.taipei/zh-tw/attraction/details/1581"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "시먼딩 서쪽 끝, 옛 가스회사 부지를 영화·거리 문화 공간으로 만든 야외 공원이에요. 영화 벽화와 그래피티가 볼거리예요."
       },
       {
         "image": {
@@ -521,7 +536,8 @@ const ATTRACTIONS = {
             "url": "https://www.zoo.gov.taipei/"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "판다관까지 있는 아시아 최대급 도심 동물원이에요. 마오콩 곤돌라와 이어져 가족 여행 코스로 인기예요."
       },
       {
         "image": {
@@ -550,7 +566,8 @@ const ATTRACTIONS = {
             "url": "https://www.lungshan.org.tw/"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "1738년에 세워진 타이베이에서 가장 유서 깊은 사원이에요. 화려한 목조 조각과 향불 속에서 현지인의 신앙 문화를 가까이 볼 수 있어요."
       },
       {
         "image": {
@@ -579,13 +596,194 @@ const ATTRACTIONS = {
             "url": "https://www.ntsec.gov.tw/"
           }
         ],
+        "doobootour": false,
+        "summary": "체험형 전시가 많은 대만 대표 국립 과학관이에요. 비 오는 날이나 더운 날 아이와 함께 가기 좋은 실내 코스예요."
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taipei/ximen-red-house.webp",
+          "alt": "밤에 조명을 받은 붉은 벽돌의 시먼 홍러우",
+          "width": 1200,
+          "height": 802,
+          "credit": "Art PH Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%A8%93%E5%A4%9C%E8%89%B2.jpg"
+        },
+        "id": "ximen-red-house",
+        "ko": "시먼 홍러우",
+        "zh": "西門紅樓",
+        "lat": 25.0421376,
+        "lng": 121.5062818,
+        "summary": "1908년에 지어진 붉은 벽돌의 팔각형 건물로, 시먼딩의 상징이에요. 지금은 작은 공방과 창작 브랜드 가게, 공연이 열리는 문화 공간이에요.",
+        "origin": "붉은 벽돌로 지은 팔각형 건물이라 '紅樓(붉은 누각)'라고 불러요. 1908년 타이베이 최초의 공설 시장으로 문을 열었어요.",
+        "intro": "팔각형 본관과 십자형 건물이 이어진 구조예요. 시장과 극장을 거쳐 지금은 문화창의 공간으로 쓰이고 있어요.",
+        "highlights": "본관 안에는 대만 디자이너의 작은 가게가 모여 있고, 앞 광장에서는 창작 시장과 공연이 열리기도 해요. 시먼딩 거리 구경과 함께 들르기 좋아요.",
+        "season": "실내 공간이 있어 날씨와 상관없이 둘러볼 수 있고, 밤에 조명을 받은 붉은 건물도 사진으로 많이 담아요.",
+        "access": "MRT 板南線·松山新店線 西門역 1번 출구에서 걸어서 약 2분이에요.",
+        "sources": [
+          {
+            "label": "위키백과 西門紅樓",
+            "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%96%80%E7%B4%85%E6%A8%93"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taipei/bopiliao.webp",
+          "alt": "붉은 벽돌 옛 건물이 늘어선 보피랴오 역사거리",
+          "width": 1200,
+          "height": 738,
+          "credit": "Yu tptw",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%89%9D%E7%9A%AE%E5%AF%AE%E6%AD%B7%E5%8F%B2%E8%A1%97%E5%8D%8020220617.jpg"
+        },
+        "id": "bopiliao",
+        "ko": "보피랴오 역사거리",
+        "zh": "剝皮寮歷史街區",
+        "lat": 25.0368459,
+        "lng": 121.5022679,
+        "summary": "청나라 때부터 이어진 거리 양쪽으로 붉은 벽돌 옛 상가가 남아 있는 역사 거리예요. 용산사 바로 옆이라 함께 둘러보기 좋아요.",
+        "origin": "'剝皮寮'는 청나라 때 이 일대에서 녹나무 껍질을 벗겨 장뇌를 만들던 데서 유래했다는 설이 전해져요.",
+        "intro": "廣州街와 康定路 사이에 있는 거리예요. 청나라 거리 모습과 일제강점기 바로크풍 외벽이 함께 남아 있어요.",
+        "highlights": "옛 상가 건물 안에 역사 전시와 작은 전시 공간이 들어섰고, 오래된 간판과 아케이드가 사진 명소예요.",
+        "season": "야외 거리라 햇볕이 약한 오전이나 늦은 오후가 걷기 편해요.",
+        "access": "MRT 板南線 龍山寺역에서 걸어서 약 3분, 용산사 바로 옆이에요.",
+        "sources": [
+          {
+            "label": "위키백과 剝皮寮",
+            "url": "https://zh.wikipedia.org/wiki/%E5%89%9D%E7%9A%AE%E5%AF%AE"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taipei/shilin-residence.webp",
+          "alt": "스린관저의 정원과 건물",
+          "width": 1200,
+          "height": 677,
+          "credit": "阿道",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shilin_Official_Residence_02_20250723.jpg"
+        },
+        "id": "shilin-residence",
+        "ko": "스린관저",
+        "zh": "士林官邸",
+        "lat": 25.0928035,
+        "lng": 121.5304795,
+        "summary": "장제스 부부가 오래 살던 관저와 넓은 정원이에요. 장미 정원과 연못, 온실이 있어 꽃 구경과 산책하기 좋아요.",
+        "origin": "蔣介石과 宋美齡이 오래 살던 관저라 '士林官邸'라고 불러요.",
+        "intro": "관저 주변으로 넓은 정원이 펼쳐져 있고, 1996년부터 일반에 공개됐어요. 서양식 정원과 중국식 정원이 함께 있어요.",
+        "highlights": "장미 정원과 온실, 연못이 대표 볼거리이고, 장미꽃 축제 기간에는 꽃이 특히 풍성해요.",
+        "season": "장미가 피는 봄과 가을에 정원이 가장 아름다워요.",
+        "access": "MRT 淡水信義線 士林역에서 걸어서 약 15분이에요.",
+        "sources": [
+          {
+            "label": "위키백과 士林官邸",
+            "url": "https://zh.wikipedia.org/wiki/%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taipei/beitou-thermal-valley.webp",
+          "alt": "김이 피어오르는 베이터우 지열곡",
+          "width": 1200,
+          "height": 900,
+          "credit": "Yu tptw",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beitou_Hell_Valley_20220722_01.jpg"
+        },
+        "id": "beitou-thermal-valley",
+        "ko": "베이터우 지열곡",
+        "zh": "地熱谷",
+        "lat": 25.1380498,
+        "lng": 121.5118058,
+        "summary": "뜨거운 온천수가 솟아 늘 하얀 김이 피어오르는 베이터우의 온천 원천이에요. 청록색 온천 호수와 유황 냄새가 독특한 풍경을 만들어요.",
+        "origin": "골짜기에서 뜨거운 물이 솟아올라 '地熱谷(지열 골짜기)'라고 불러요. 예전에는 '地獄谷'이라고도 불렀어요.",
+        "intro": "베이터우 온천의 원천 중 하나로, 물 온도가 매우 높은 산성 유황 온천이에요. 호수 둘레로 산책로가 나 있어요.",
+        "highlights": "물 위로 피어오르는 김과 청록색 호수를 산책로를 따라 둘러볼 수 있어요. 근처 온천박물관과 함께 묶어 보기 좋아요.",
+        "season": "기온이 낮은 가을·겨울에 김이 더 짙게 피어올라 분위기가 좋아요.",
+        "access": "MRT 淡水信義線 新北投역에서 걸어서 약 7분이에요.",
+        "sources": [
+          {
+            "label": "위키백과 地熱谷",
+            "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%86%B1%E8%B0%B7"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taipei/beitou-hot-spring-museum.webp",
+          "alt": "베이터우 온천박물관 건물",
+          "width": 1200,
+          "height": 603,
+          "credit": "Joeychiu1",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%8A%95%E6%BA%AB%E6%B3%89%E5%8D%9A%E7%89%A9%E9%A4%A8-1_(cropped).jpg"
+        },
+        "id": "beitou-hot-spring-museum",
+        "ko": "베이터우 온천박물관",
+        "zh": "北投溫泉博物館",
+        "lat": 25.1365786,
+        "lng": 121.5071899,
+        "summary": "1913년에 지어진 옛 공중목욕탕을 고친 박물관이에요. 영국 튜더풍 건물과 넓은 욕탕 자리를 보며 베이터우 온천의 역사를 알 수 있어요.",
+        "origin": "일제강점기인 1913년에 문을 연 北投溫泉公共浴場을 박물관으로 고쳐 이 이름이 붙었어요.",
+        "intro": "당시 동아시아에서 손꼽히던 규모의 공중목욕탕 건물을 보존한 곳이에요. 1층은 옛 욕탕, 2층은 다다미 휴게실 모습을 남겨 두었어요.",
+        "highlights": "대형 욕탕 자리와 스테인드글라스, 온천 역사 전시를 볼 수 있어요. 바로 옆 北投圖書館과 지열곡도 가까워요.",
+        "season": "실내 전시라 날씨와 상관없이 보기 좋아요. 월요일은 휴관이에요.",
+        "access": "MRT 淡水信義線 新北投역에서 걸어서 약 5분이에요.",
+        "sources": [
+          {
+            "label": "위키백과 北投溫泉博物館",
+            "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%8A%95%E6%BA%AB%E6%B3%89%E5%8D%9A%E7%89%A9%E9%A4%A8"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taipei/xiaoyoukeng.webp",
+          "alt": "유황 연기가 피어오르는 양명산 샤오유컹",
+          "width": 1200,
+          "height": 1800,
+          "credit": "王洸柏",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiaoyoukeng,_GUANG-BO_WANG.jpg"
+        },
+        "id": "xiaoyoukeng",
+        "ko": "양명산 샤오유컹",
+        "zh": "小油坑",
+        "lat": 25.17536944,
+        "lng": 121.54745556,
+        "summary": "양명산 七星山 북서쪽 기슭의 화산 지형이에요. 유황 연기와 김이 뿜어져 나오는 분기공과 황백색 바위 풍경을 가까이서 볼 수 있어요.",
+        "origin": "'油坑'은 예전에 이곳에서 유황을 캐던 구덩이를 뜻해요.",
+        "intro": "양명산 국가공원의 대표 화산 지형 중 하나로, 지금도 분기 활동이 이어지고 있어요. 七星山 등산로의 시작점이기도 해요.",
+        "highlights": "전망대에서 연기가 피어오르는 분기공과 유황이 내려앉은 비탈을 볼 수 있어요.",
+        "season": "날씨가 맑은 날 연기와 산 풍경이 잘 보이고, 비가 온 뒤에는 길이 미끄러울 수 있어요.",
+        "access": "MRT 劍潭역이나 北投역에서 양명산 방면 버스로 小油坑 정류장에 내려요.",
+        "sources": [
+          {
+            "label": "위키백과 小油坑",
+            "url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E6%B2%B9%E5%9D%91"
+          }
+        ],
         "doobootour": false
       }
     ]
   },
   "jiufen": {
-    "title": "신베이 꼭 가볼 곳 5곳",
-    "description": "지우펀, 스펀, 예류, 단수이, 진과스. 타이베이 근교 신베이 대표 관광지 5곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
+    "title": "신베이 꼭 가볼 곳 9곳",
+    "description": "지우펀, 스펀, 예류, 단수이, 진과스, 스펀 폭포, 허우통 고양이마을, 우라이 폭포, 단수이 어런마터우. 신베이 대표 관광지 9곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
     "intro": "타이베이를 둘러싼 신베이에는 옛 광산 마을, 기찻길 옆 마을, 바닷가 기암, 강변 노을 명소가 모여 있어요. 관광지마다 근처에 등록된 맛집을 거리순으로 붙여 두었으니, 구경하고 바로 먹을 곳까지 정해 보세요.",
     "items": [
       {
@@ -615,7 +813,8 @@ const ATTRACTIONS = {
             "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=290"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "금광으로 번성했던 산비탈 마을로, 붉은 등이 걸린 좁은 골목과 찻집이 이어져요. 바다를 내려다보는 야경으로 유명해요."
       },
       {
         "image": {
@@ -652,7 +851,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_382000000a_111423"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "기찻길 양옆으로 가게가 붙어 기차가 마을 한가운데를 지나가는 곳이에요. 철길 위에서 소원을 적은 풍등을 날리는 체험으로 유명해요."
       },
       {
         "image": {
@@ -681,7 +881,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_382000000a_109735"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "바닷물과 바람이 오랜 세월 바위를 깎아 만든 기암이 모인 해안 곶이에요. 여왕 옆얼굴을 닮은 버섯바위 '여왕머리'가 가장 유명해요."
       },
       {
         "image": {
@@ -714,7 +915,8 @@ const ATTRACTIONS = {
             "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=2129"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "단수이강 하구의 옛 항구 마을이에요. 옛거리와 강변 산책로, 국가 고적인 홍마오청, 강 위로 지는 노을이 대표 볼거리예요."
       },
       {
         "image": {
@@ -747,13 +949,134 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_382000000a_111421"
           }
         ],
+        "doobootour": false,
+        "summary": "지우펀 옆 산자락의 옛 금광 마을이에요. 황금박물관과 산과 바다가 보이는 산책로를 함께 둘러보기 좋아요."
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/jiufen/shifen-waterfall.webp",
+          "alt": "넓게 쏟아지는 스펀 폭포",
+          "width": 1200,
+          "height": 800,
+          "credit": "Weihao.chiu",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ShiFengWaterFall_002.jpg"
+        },
+        "id": "shifen-waterfall",
+        "ko": "스펀 폭포",
+        "zh": "十分瀑布",
+        "lat": 25.0489519,
+        "lng": 121.7873146,
+        "summary": "폭 약 40m로 넓게 쏟아지는 커튼형 폭포예요. 규모가 커서 '대만의 나이아가라'라고도 불려요.",
+        "origin": "平溪 지역 十分 마을 가까이에 있어 '十分瀑布'라고 불러요.",
+        "intro": "基隆河 상류에 있는 폭포로, 넓은 암반 위로 물이 한꺼번에 떨어져요. 폭포 주변으로 산책로와 전망대가 이어져요.",
+        "highlights": "吊橋와 여러 전망대에서 폭포를 여러 각도로 볼 수 있어요. 스펀 옛거리와 함께 묶어 다녀오기 좋아요.",
+        "season": "비가 온 뒤나 장마철에 물줄기가 더 웅장해요.",
+        "access": "平溪線 十分역에서 걸어서 가거나, 폭포 방면 셔틀·택시를 이용해요.",
+        "sources": [
+          {
+            "label": "위키백과 十分瀑布",
+            "url": "https://zh.wikipedia.org/wiki/%E5%8D%81%E5%88%86%E7%80%91%E5%B8%83"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/jiufen/houtong-cat-village.webp",
+          "alt": "허우통 고양이마을의 풍경",
+          "width": 1200,
+          "height": 900,
+          "credit": "P1340",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Houtong,_Taiwan_01.jpg"
+        },
+        "id": "houtong-cat-village",
+        "ko": "허우통 고양이마을",
+        "zh": "猴硐貓村",
+        "lat": 25.0871383,
+        "lng": 121.8265722,
+        "summary": "옛 탄광 마을에 고양이가 많이 모여 살게 되면서 알려진 마을이에요. 고양이 다리와 고양이 그림, 작은 가게가 있어요.",
+        "origin": "원숭이가 많던 골짜기라 '猴硐'이라는 이름이 붙었고, 고양이로 유명해지면서 '貓村'이라고도 불러요.",
+        "intro": "일제강점기부터 석탄을 캐던 광산 마을이에요. 광산이 문을 닫은 뒤 주민들이 고양이를 돌보면서 고양이마을로 알려졌어요.",
+        "highlights": "猴硐역에서 다리를 건너면 고양이 조형물과 벽화가 있는 골목이 이어져요. 옛 탄광 시설을 보존한 유적도 볼 수 있어요.",
+        "season": "고양이는 한낮보다 아침이나 해 질 무렵에 더 많이 돌아다녀요.",
+        "access": "타이베이역에서 구간차로 猴硐역까지 가요.",
+        "sources": [
+          {
+            "label": "위키백과 猴硐貓村",
+            "url": "https://zh.wikipedia.org/wiki/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/jiufen/wulai-waterfall.webp",
+          "alt": "숲 사이로 떨어지는 우라이 폭포",
+          "width": 1200,
+          "height": 1800,
+          "credit": "Matt Chang",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wulai_Waterfall_01.jpg"
+        },
+        "id": "wulai-waterfall",
+        "ko": "우라이 폭포",
+        "zh": "烏來瀑布",
+        "lat": 24.8475159,
+        "lng": 121.552362,
+        "summary": "높이 약 80m에서 떨어지는 신베이의 대표 폭포예요. 우라이 온천 거리와 함께 타이베이 근교 당일 코스로 인기예요.",
+        "origin": "원주민 타이야족 말로 뜨겁다는 뜻의 '우라이'에서 지명이 왔고, 그 마을의 폭포라 '烏來瀑布'라고 불러요.",
+        "intro": "南勢溪 지류가 절벽에서 떨어지는 폭포예요. 맞은편 전망대에서 폭포를 볼 수 있어요.",
+        "highlights": "폭포 전망과 함께 烏來老街의 온천과 먹거리, 烏來台車를 함께 즐길 수 있어요.",
+        "season": "비가 많은 계절에 물줄기가 더 풍성해요.",
+        "access": "MRT 新店역에서 849번 버스로 烏來에 간 뒤, 老街에서 폭포 쪽으로 가요.",
+        "sources": [
+          {
+            "label": "위키백과 烏來瀑布",
+            "url": "https://zh.wikipedia.org/wiki/%E7%83%8F%E4%BE%86%E7%80%91%E5%B8%83"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/jiufen/tamsui-fishermans-wharf.webp",
+          "alt": "단수이 어런마터우의 연인의 다리",
+          "width": 1200,
+          "height": 800,
+          "credit": "MiNe",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamsui_Fisherman%27s_Wharf_2012.jpg"
+        },
+        "id": "tamsui-fishermans-wharf",
+        "ko": "단수이 어런마터우",
+        "zh": "淡水漁人碼頭",
+        "lat": 25.18302778,
+        "lng": 121.41055556,
+        "summary": "단수이강 하구의 옛 어항을 산책 명소로 꾸민 곳이에요. 하얀 사장교 '연인의 다리'와 강 위로 지는 노을로 유명해요.",
+        "origin": "원래 어선이 드나들던 碼頭(부두)라 '漁人碼頭'라고 불러요.",
+        "intro": "淡水 옛거리에서 강 하구 쪽으로 더 내려간 곳에 있어요. 부두를 따라 산책로와 식당, 상점이 이어져요.",
+        "highlights": "흰색 사장교 情人橋를 건너며 강과 바다를 볼 수 있고, 해 질 무렵 풍경이 특히 아름다워요.",
+        "season": "해 질 무렵 노을 시간에 가장 많이 찾아요.",
+        "access": "MRT 淡水역에서 버스를 타거나, 강변을 따라 걸어서 갈 수 있어요.",
+        "sources": [
+          {
+            "label": "위키백과 淡水漁人碼頭",
+            "url": "https://zh.wikipedia.org/wiki/%E6%B7%A1%E6%B0%B4%E6%BC%81%E4%BA%BA%E7%A2%BC%E9%A0%AD"
+          }
+        ],
         "doobootour": false
       }
     ]
   },
   "taichung": {
-    "title": "타이중 꼭 가볼 곳 5곳",
-    "description": "고미습지, 무지개마을, 펑지아 야시장, 궁원안과, 일월담. 타이중과 근교 대표 관광지 5곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
+    "title": "타이중 꼭 가볼 곳 8곳",
+    "description": "고미습지, 무지개마을, 펑지아 야시장, 궁원안과, 일월담, 심계신촌, 칭징농장, 루강 옛거리. 타이중 대표 관광지 8곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
     "intro": "타이중은 바닷가 습지, 벽화 마을, 대학가 야시장, 옛 건물을 살린 디저트 가게가 모여 있고, 차로 일월담까지 다녀오기 좋은 도시예요. 관광지마다 근처에 등록된 맛집을 거리순으로 붙여 두었으니, 구경하고 바로 먹을 곳까지 정해 보세요.",
     "items": [
       {
@@ -783,7 +1106,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_387000000a_000054"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "타이중 바닷가에 펼쳐진 넓은 습지로, 120종이 넘는 새가 찾아오는 생태 보호구역이에요. 나무 데크 너머로 보는 노을이 특히 유명해요."
       },
       {
         "image": {
@@ -816,7 +1140,8 @@ const ATTRACTIONS = {
             "url": "https://travel.taichung.gov.tw/zh-tw/attractions/intro/574"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "황융푸 할아버지가 그린 알록달록한 그림으로 벽과 바닥이 가득한 작은 마을이에요."
       },
       {
         "image": {
@@ -845,7 +1170,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_387000000a_000039"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "펑자대학 앞에 생긴 대학가 야시장이에요. 젊은 손님이 많아 새로운 길거리 음식이 자주 생기고 옷·잡화 가게도 많아요."
       },
       {
         "image": {
@@ -878,7 +1204,8 @@ const ATTRACTIONS = {
             "url": "https://travel.taichung.gov.tw/ja/attractions/intro/1211"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "1927년에 지은 옛 안과 병원을 고쳐 만든 디저트 가게예요. 도서관처럼 꾸민 실내와 펑리수로 유명해요."
       },
       {
         "image": {
@@ -911,13 +1238,104 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376480000a_000382"
           }
         ],
+        "doobootour": false,
+        "summary": "호수 모양이 해와 초승달을 닮아 이름 붙은 난터우의 호수로, 대만 8경 중 하나예요. 유람선과 호숫가 자전거길이 인기예요."
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taichung/shenji-new-village.webp",
+          "alt": "작은 가게들이 모인 심계신촌 골목",
+          "width": 1200,
+          "height": 800,
+          "credit": "Wpcpey",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenji_New_Village_view2_201905.jpg"
+        },
+        "id": "shenji-new-village",
+        "ko": "심계신촌",
+        "zh": "審計新村",
+        "lat": 24.1446317,
+        "lng": 120.6626653,
+        "summary": "옛 공무원 숙소 단지를 청년 창작자들의 가게로 살린 문화 마을이에요. 작은 공방, 카페, 소품숍이 골목마다 모여 있어요.",
+        "origin": "예전 臺灣省政府 審計處 직원들이 살던 숙소 단지라 '審計新村'이라고 불러요.",
+        "intro": "오래된 숙소 건물을 고쳐 젊은 창작자와 가게가 들어오면서 타이중의 대표 산책 명소가 됐어요.",
+        "highlights": "아기자기한 가게와 벽화, 주말 창작 시장을 둘러보기 좋아요.",
+        "season": "가게마다 영업일이 달라 주말에 가장 많은 가게가 문을 열어요.",
+        "access": "타이중역이나 시내에서 버스로 審計新村 근처에 내려요.",
+        "sources": [
+          {
+            "label": "위키백과 審計新村",
+            "url": "https://zh.wikipedia.org/wiki/%E5%AF%A9%E8%A8%88%E6%96%B0%E6%9D%91"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taichung/cingjing-farm.webp",
+          "alt": "칭징농장의 푸른 초원과 산",
+          "width": 1200,
+          "height": 798,
+          "credit": "Extremes Tim from Taiwan",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evergreen_grassland.jpg"
+        },
+        "id": "cingjing-farm",
+        "ko": "칭징농장",
+        "zh": "清境農場",
+        "lat": 24.0516547,
+        "lng": 121.1603681,
+        "summary": "해발 약 1,750m 산 위에 펼쳐진 고원 목장이에요. 푸른 초원과 양 떼, 산맥 풍경으로 유명하고 일월담과 함께 묶어 많이 가요.",
+        "origin": "'清境'은 맑고 조용한 경치라는 뜻이에요.",
+        "intro": "난터우 仁愛鄉에 있는 고원 지대로, 목장과 숙소, 전망 산책로가 산비탈을 따라 이어져요.",
+        "highlights": "觀山牧區에서 양 떼를 볼 수 있고, 青青草原과 高空觀景步道에서 산맥을 내려다볼 수 있어요.",
+        "season": "고지대라 평지보다 서늘하고, 아침저녁으로 안개가 끼는 날이 많아요.",
+        "access": "타이중에서 버스로 약 2시간이에요.",
+        "sources": [
+          {
+            "label": "위키백과 清境農場",
+            "url": "https://zh.wikipedia.org/wiki/%E6%B8%85%E5%A2%83%E8%BE%B2%E5%A0%B4"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taichung/lukang-old-street.webp",
+          "alt": "옛 상점 건물이 이어진 루강 옛거리",
+          "width": 1200,
+          "height": 802,
+          "credit": "Aa940325",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF%E8%80%81%E8%A1%97.jpg"
+        },
+        "id": "lukang-old-street",
+        "ko": "루강 옛거리",
+        "zh": "鹿港老街",
+        "lat": 24.057044,
+        "lng": 120.4319752,
+        "summary": "청나라 때 항구로 번성했던 彰化 鹿港의 옛 거리예요. 붉은 벽돌 옛 상점과 좁은 골목, 전통 먹거리가 남아 있어요.",
+        "origin": "사슴(鹿) 떼가 살던 항구라는 데서 '鹿港'이라는 이름이 왔다고 전해져요.",
+        "intro": "埔頭街와 瑤林街를 중심으로 청나라 시대 상가 건물이 이어져요. 타이중에서 차로 다녀오는 경우가 많아 타이중 권역에 함께 넣었어요.",
+        "highlights": "옛거리 먹거리와 공예품 가게를 둘러보고, 근처 鹿港天后宮도 함께 볼 수 있어요.",
+        "season": "야외 거리라 오전이나 늦은 오후가 걷기 편해요.",
+        "access": "타이중 시내에서 버스로 약 1시간이에요.",
+        "sources": [
+          {
+            "label": "위키백과 鹿港老街",
+            "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E6%B8%AF%E8%80%81%E8%A1%97"
+          }
+        ],
         "doobootour": false
       }
     ]
   },
   "tainan": {
-    "title": "타이난 꼭 가볼 곳 5곳",
-    "description": "안평고보, 적감루, 선농제, 치메이 박물관, 화원 야시장. 타이난 대표 관광지 5곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
+    "title": "타이난 꼭 가볼 곳 7곳",
+    "description": "안평고보, 적감루, 선농제, 치메이 박물관, 화원 야시장, 안평수옥, 타이난 공자묘. 타이난 대표 관광지 7곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
     "intro": "타이난은 네덜란드 시대 성채와 청나라 때 항구 거리가 그대로 남아 있는, 대만에서 가장 오래된 도시예요. 관광지마다 근처에 등록된 맛집을 거리순으로 붙여 두었으니, 구경하고 바로 먹을 곳까지 정해 보세요.",
     "items": [
       {
@@ -947,7 +1365,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_395000000a_000671"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "1624년 네덜란드가 쌓기 시작한 질란디아 요새에서 시작된 타이난의 대표 고적이에요."
       },
       {
         "image": {
@@ -976,7 +1395,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_395000000a_000674"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "네덜란드 시대 요새 터 위에 중국식 누각이 서 있는 타이난 시내 한가운데의 유적이에요."
       },
       {
         "image": {
@@ -1005,7 +1425,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_395000000a_001351"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "청나라 때 항구로 들어오던 옛 거리로, 오래된 목조 가옥에 작은 카페와 공방이 들어서 있어요."
       },
       {
         "image": {
@@ -1034,7 +1455,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_395000000a_000572"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "유럽 궁전풍 건물과 넓은 정원이 어우러진 박물관이에요. 서양 미술과 악기 컬렉션으로 유명해요."
       },
       {
         "image": {
@@ -1063,13 +1485,74 @@ const ATTRACTIONS = {
             "url": "https://www.twtainan.net/zh-tw/attractions/detail/5572"
           }
         ],
+        "doobootour": false,
+        "summary": "타이난에서 가장 큰 야시장이에요. 넓은 공터에 먹거리와 놀거리, 잡화 구역이 나뉘어 있어요."
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/tainan/anping-tree-house.webp",
+          "alt": "나무뿌리가 벽을 감싼 안평수옥",
+          "width": 1200,
+          "height": 900,
+          "credit": "Pbdragonwang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%B9%B3%E6%A8%B9%E5%B1%8B.JPG"
+        },
+        "id": "anping-tree-house",
+        "ko": "안평수옥",
+        "zh": "安平樹屋",
+        "lat": 23.0040325,
+        "lng": 120.1597397,
+        "summary": "옛 창고를 벵골보리수 뿌리가 뒤덮어 나무와 건물이 하나가 된 곳이에요. 안평고보 근처라 함께 둘러보기 좋아요.",
+        "origin": "나무(樹)가 집(屋)을 감싸고 있어 '安平樹屋'라고 불러요.",
+        "intro": "무역회사 창고로 쓰이던 건물이 버려진 뒤, 벵골보리수 뿌리가 벽과 지붕을 덮었어요.",
+        "highlights": "나무뿌리 사이로 놓인 산책로를 걸으며 건물 안팎을 볼 수 있어요.",
+        "season": "나무가 우거진 곳이라 한낮에도 비교적 그늘이 있어요.",
+        "access": "타이난 시내에서 버스로 安平에 가서, 安平古堡 근처에서 걸어서 이동해요.",
+        "sources": [
+          {
+            "label": "위키백과 安平樹屋",
+            "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%B9%B3%E6%A8%B9%E5%B1%8B"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/tainan/tainan-confucius-temple.webp",
+          "alt": "타이난 공자묘의 대성방",
+          "width": 1200,
+          "height": 803,
+          "credit": "王彥翔",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8D%97%E5%AD%94%E5%AD%90%E5%BB%9F_%E5%A4%A7%E6%88%90%E5%9D%8A.JPG"
+        },
+        "id": "tainan-confucius-temple",
+        "ko": "타이난 공자묘",
+        "zh": "臺南孔子廟",
+        "lat": 22.9904656,
+        "lng": 120.2039363,
+        "summary": "1665년에 세워진 대만 최초의 공자 사당이에요. '全臺首學'이라 불리며, 붉은 담장과 오래된 비석이 남아 있어요.",
+        "origin": "공자를 모신 사당이라 '孔子廟'라고 하고, 대만에서 처음 세운 학교라 '全臺首學'이라고도 불러요.",
+        "intro": "鄭經 시기에 세워졌어요. 사당과 옛 학교 건물이 함께 남아 있어요.",
+        "highlights": "大成殿과 붉은 담장, 오래된 비석을 둘러볼 수 있고 주변 옛 거리도 함께 걷기 좋아요.",
+        "season": "야외와 전각을 함께 보는 곳이라 오전이나 늦은 오후가 편해요.",
+        "access": "타이난역에서 시내버스로 가거나, 赤崁樓에서 걸어서 갈 수 있어요.",
+        "sources": [
+          {
+            "label": "위키백과 臺南孔子廟",
+            "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E5%AD%94%E5%AD%90%E5%BB%9F"
+          }
+        ],
         "doobootour": false
       }
     ]
   },
   "kaohsiung": {
-    "title": "가오슝 꼭 가볼 곳 5곳",
-    "description": "보얼 예술특구, 연지담 용호탑, 치진, 류허 야시장, 불광산. 가오슝 대표 관광지 5곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
+    "title": "가오슝 꼭 가볼 곳 10곳",
+    "description": "보얼, 연지담 용호탑, 치진, 류허 야시장, 불광산, 소우산(서우산), 미려도역 빛의 돔, 아이허, 다거우 영국영사관, 불광산 불타기념관. 가오슝 대표 관광지 10곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
     "intro": "가오슝은 항구 창고를 살린 예술 거리, 호수 위 탑, 페리로 건너는 섬, 야시장과 큰 사찰이 모인 남부의 항구 도시예요. 관광지마다 근처에 등록된 맛집을 거리순으로 붙여 두었으니, 구경하고 바로 먹을 곳까지 정해 보세요.",
     "items": [
       {
@@ -1099,7 +1582,8 @@ const ATTRACTIONS = {
             "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=A12-00229"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "가오슝항 옆 옛 항구 창고 지대를 예술 공간으로 바꾼 곳이에요. 창고 사이 대형 조형물과 벽화가 사진 명소예요."
       },
       {
         "image": {
@@ -1128,7 +1612,8 @@ const ATTRACTIONS = {
             "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=2149"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "호숫가를 따라 사원과 탑이 늘어선 쭤잉의 호수예요. 용과 호랑이 입구로 들어가는 용호탑이 가장 유명해요."
       },
       {
         "image": {
@@ -1157,7 +1642,8 @@ const ATTRACTIONS = {
             "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=A12-00075"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "가오슝 시내에서 페리나 해저터널로 건너가는 길고 좁은 섬이에요. 해산물 거리와 해변, 오래된 天后宮이 있어요."
       },
       {
         "image": {
@@ -1186,7 +1672,8 @@ const ATTRACTIONS = {
             "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=2245"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "낮에는 차가 다니던 길이 밤이면 노점 야시장으로 바뀌는 가오슝 대표 야시장이에요."
       },
       {
         "image": {
@@ -1219,7 +1706,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_397000000a_000579"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "1967년 싱윈 법사가 세운 대규모 불교 사찰이에요. 큰 불상과 탑이 늘어서 있고, 바로 옆에 불타기념관이 있어요."
       },
       {
         "image": {
@@ -1248,13 +1736,134 @@ const ATTRACTIONS = {
             "url": "https://www.snnp.gov.tw/"
           }
         ],
+        "doobootour": false,
+        "summary": "가오슝 항구 서쪽에 솟은 석회암 산으로, 차이산이라고도 불러요. 야생 원숭이와 항구·시내 전망을 볼 수 있는 산책 명소예요."
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/kaohsiung/formosa-boulevard.webp",
+          "alt": "미려도역 천장에 펼쳐진 빛의 돔",
+          "width": 1200,
+          "height": 800,
+          "credit": "Jonashtand",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:202407_Dome_of_Light_at_Formosa_Boulevard_Station_1.jpg"
+        },
+        "id": "formosa-boulevard",
+        "ko": "미려도역 빛의 돔",
+        "zh": "美麗島站 光之穹頂",
+        "lat": 22.6313941,
+        "lng": 120.3018602,
+        "summary": "가오슝 지하철 미려도역 대합실 천장을 덮은 대형 유리 예술 작품이에요. 세계 최대급 유리 공공 예술로 알려져 있어요.",
+        "origin": "역 이름 '美麗島'는 대만을 아름답게 부르던 말에서 왔고, 천장 작품은 '光之穹頂(빛의 돔)'이라고 불러요.",
+        "intro": "지름 약 30m의 스테인드글라스 천장이에요. 물의 탄생부터 빛과 창조까지 이야기를 나눠 표현했어요.",
+        "highlights": "돔 아래에서 올려다보는 색색의 유리 그림이 대표 볼거리예요.",
+        "season": "실내라 날씨와 상관없이 볼 수 있어요.",
+        "access": "가오슝 捷運 紅線·橘線이 만나는 美麗島站에서 바로 볼 수 있어요.",
+        "sources": [
+          {
+            "label": "위키백과 美麗島站",
+            "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/kaohsiung/love-river.webp",
+          "alt": "가오슝 아이허 강변 풍경",
+          "width": 1200,
+          "height": 801,
+          "credit": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Love_River_20180101.jpg"
+        },
+        "id": "love-river",
+        "ko": "아이허",
+        "zh": "愛河",
+        "lat": 22.62361111,
+        "lng": 120.28972222,
+        "summary": "가오슝 시내를 가로질러 항구로 흐르는 강이에요. 강변 산책로와 저녁 유람선, 강물에 비치는 야경으로 유명해요.",
+        "origin": "1960년대에 '愛河'라는 이름이 널리 알려졌다고 전해져요.",
+        "intro": "예전에는 오염이 심했지만 정비 뒤 강변 공원과 산책로가 생겼어요. 보얼예술특구와 가까워요.",
+        "highlights": "저녁에 러브보트를 타고 강변 야경을 보거나, 강변 산책로를 걷기 좋아요.",
+        "season": "해가 진 뒤 조명이 켜지는 저녁이 가장 분위기 있어요.",
+        "access": "捷運 橘線 鹽埕埔站에서 걸어서 약 5분이에요.",
+        "sources": [
+          {
+            "label": "위키백과 愛河 (高雄市)",
+            "url": "https://zh.wikipedia.org/wiki/%E6%84%9B%E6%B2%B3%20%28%E9%AB%98%E9%9B%84%E5%B8%82%29"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/kaohsiung/british-consulate-takao.webp",
+          "alt": "언덕 위의 다거우 영국영사관",
+          "width": 1200,
+          "height": 801,
+          "credit": "clsung (@flickr)",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Former_British_Consulate_at_Takao.jpg"
+        },
+        "id": "british-consulate-takao",
+        "ko": "다거우 영국영사관",
+        "zh": "打狗英國領事館",
+        "lat": 22.6188486,
+        "lng": 120.2669477,
+        "summary": "1860년대에 지어진 대만의 오래된 서양식 관청 건물이에요. 서자만 언덕 위에서 가오슝항과 치진섬을 내려다볼 수 있어요.",
+        "origin": "가오슝의 옛 이름 '打狗'와 영국 영사관이라는 데서 이름이 붙었어요.",
+        "intro": "언덕 위 영사관 관저로, 붉은 벽돌과 아치형 회랑이 특징이에요.",
+        "highlights": "옛 영사관 건물과 전망대에서 항구 풍경을 볼 수 있고, 西子灣 해변과 함께 둘러보기 좋아요.",
+        "season": "해 질 무렵 항구와 바다 전망이 아름다워요.",
+        "access": "捷運 橘線 西子灣站에서 걸어서 언덕길을 올라가요.",
+        "sources": [
+          {
+            "label": "위키백과 打狗英國領事館及官邸",
+            "url": "https://zh.wikipedia.org/wiki/%E6%89%93%E7%8B%97%E8%8B%B1%E5%9C%8B%E9%A0%98%E4%BA%8B%E9%A4%A8%E5%8F%8A%E5%AE%98%E9%82%B8"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/kaohsiung/buddha-museum.webp",
+          "alt": "불광산 불타기념관과 대불",
+          "width": 1200,
+          "height": 800,
+          "credit": "Huicheng1967",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fo_Guang_Shan_Buddha_Museum_%E4%BD%9B%E5%85%89%E5%B1%B1%E4%BD%9B%E9%99%80%E7%B4%80%E5%BF%B5%E9%A4%A8_.jpg"
+        },
+        "id": "buddha-museum",
+        "ko": "불광산 불타기념관",
+        "zh": "佛光山佛陀紀念館",
+        "lat": 22.75708,
+        "lng": 120.44135,
+        "summary": "2011년에 문을 연 대규모 불교 기념관이에요. 높이 약 108m의 대불과 여덟 개의 탑, 넓은 광장이 웅장해요.",
+        "origin": "불광산 바로 옆에 부처를 기리려고 세운 기념관이라 '佛陀紀念館'이라고 불러요.",
+        "intro": "星雲法師가 세운 불광산 사찰 단지와 이어져 있어요. 본관 앞 광장 양옆으로 탑이 늘어서 있어요.",
+        "highlights": "대불과 본관 내부 전시, 기념품 거리를 둘러볼 수 있어요. 불광산 사찰과 함께 보기 좋아요.",
+        "season": "광장이 넓어 햇볕이 강하니 오전이나 늦은 오후가 걷기 편해요.",
+        "access": "가오슝 시내에서 버스로 佛陀紀念館에 가요.",
+        "sources": [
+          {
+            "label": "위키백과 佛光山佛陀紀念館",
+            "url": "https://zh.wikipedia.org/wiki/%E4%BD%9B%E5%85%89%E5%B1%B1%E4%BD%9B%E9%99%80%E7%B4%80%E5%BF%B5%E9%A4%A8"
+          }
+        ],
         "doobootour": false
       }
     ]
   },
   "yilan": {
-    "title": "이란 꼭 가볼 곳 5곳",
-    "description": "뤄둥 야시장, 전통예술센터, 자오시 온천, 구이산섬, 타이핑산. 이란 대표 관광지 5곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
+    "title": "이란 꼭 가볼 곳 7곳",
+    "description": "뤄둥 야시장, 전통예술센터, 자오시 온천, 구이산섬, 타이핑산, 지미광장, 메이화후. 이란 대표 관광지 7곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
     "intro": "이란은 타이베이에서 가까우면서도 야시장, 온천, 바다 위 화산섬, 산속 숲이 모두 있는 곳이에요. 관광지마다 근처에 등록된 맛집을 거리순으로 붙여 두었으니, 구경하고 바로 먹을 곳까지 정해 보세요.",
     "items": [
       {
@@ -1284,7 +1893,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376420000a_000246"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "뤄둥 중산공원 둘레에 먹거리 가게와 노점이 모이는 이란의 대표 야시장이에요."
       },
       {
         "image": {
@@ -1313,7 +1923,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a15011300h_010087"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "대만 전통 예술을 보존하고 알리려고 만든 국립 문화 공간이에요. 옛 거리를 재현한 단지에서 공예 체험과 공연을 볼 수 있어요."
       },
       {
         "image": {
@@ -1346,7 +1957,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376420000a_000090"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "평지에서 솟는 보기 드문 탄산수소나트륨 온천이에요. 물이 맑고 냄새가 거의 없어 온천욕과 족욕을 즐기기 좋아요."
       },
       {
         "image": {
@@ -1379,7 +1991,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a15011300h_010073"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "바다에 떠 있는 모습이 거북을 닮은 이란 앞바다의 활화산 섬이에요. 배를 타고 섬 둘레와 돌고래를 보러 가요."
       },
       {
         "image": {
@@ -1408,6 +2021,67 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_345040000g_000001"
           }
         ],
+        "doobootour": false,
+        "summary": "옛 벌목지를 살린 산림 휴양지로, 삼림철도 옛길과 숲길, 운해로 유명해요."
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/yilan/jimmy-plaza.webp",
+          "alt": "이란 지미광장의 지미 작품 조형물",
+          "width": 1200,
+          "height": 900,
+          "credit": "Padai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jimmy_Plaza_1.jpg"
+        },
+        "id": "jimmy-plaza",
+        "ko": "지미광장",
+        "zh": "幾米廣場",
+        "lat": 24.7525945,
+        "lng": 121.7570103,
+        "summary": "이란 출신 그림책 작가 지미(幾米)의 작품 속 장면을 조형물로 만든 광장이에요. 이란역 바로 앞이라 기차를 타고 들르기 좋아요.",
+        "origin": "그림책 작가 幾米의 작품을 전시해 '幾米廣場'이라고 불러요.",
+        "intro": "2013년에 이란역 남쪽 광장에 문을 열었어요. 작품 속 기차와 인물 조형물이 놓여 있어요.",
+        "highlights": "작품 조형물과 사진을 찍기 좋고, 근처 幾米公園도 이어져 있어요.",
+        "season": "야외 광장이라 날씨가 맑은 낮이나 조명이 켜지는 저녁 모두 보기 좋아요.",
+        "access": "기차 宜蘭역에서 나와 바로 앞이에요.",
+        "sources": [
+          {
+            "label": "위키백과 幾米廣場",
+            "url": "https://zh.wikipedia.org/wiki/%E5%B9%BE%E7%B1%B3%E5%BB%A3%E5%A0%B4"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/yilan/meihua-lake.webp",
+          "alt": "위에서 내려다본 이란 메이화후",
+          "width": 1200,
+          "height": 900,
+          "credit": "Hao-wei Paul Hsu",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Looking_down_on_Meihua_Lake.jpg"
+        },
+        "id": "meihua-lake",
+        "ko": "메이화후",
+        "zh": "梅花湖",
+        "lat": 24.6430602,
+        "lng": 121.733058,
+        "summary": "매화 꽃잎 모양의 작은 호수예요. 호수를 한 바퀴 도는 산책로와 자전거길, 오리배가 있어 가족 여행 코스로 인기예요.",
+        "origin": "호수 모양이 매화(梅花) 꽃잎을 닮아 '梅花湖'라고 불러요.",
+        "intro": "이란 冬山鄉에 있는 호수로, 둘레를 따라 산책로가 있어요.",
+        "highlights": "자전거를 빌려 호수를 돌거나 오리배를 탈 수 있고, 호숫가 카페와 먹거리 가게도 있어요.",
+        "season": "날씨가 맑은 날 호수 둘레를 걷기 좋아요.",
+        "access": "羅東역이나 冬山역에서 버스로 가요.",
+        "sources": [
+          {
+            "label": "위키백과 梅花湖",
+            "url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E8%8A%B1%E6%B9%96"
+          }
+        ],
         "doobootour": false
       }
     ]
@@ -1417,8 +2091,8 @@ const ATTRACTIONS = {
       "id": "kenting",
       "ko": "컨딩"
     },
-    "title": "컨딩 꼭 가볼 곳 5곳",
-    "description": "컨딩, 어롼비 등대, 룽판 공원, 백사만, 해양생물박물관. 대만 최남단 컨딩 대표 관광지 5곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
+    "title": "컨딩 꼭 가볼 곳 6곳",
+    "description": "컨딩, 어롼비 등대, 룽판 공원, 백사만, 해양생물박물관, 마오비토우. 컨딩 대표 관광지 6곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
     "intro": "컨딩은 대만 본섬 가장 남쪽 끝, 산호초가 솟아 생긴 해안과 바다가 어우러진 곳이에요. 관광지마다 근처에 등록된 맛집이 있으면 거리순으로 붙여 두었어요.",
     "items": [
       {
@@ -1452,7 +2126,8 @@ const ATTRACTIONS = {
             "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_345040000g_000014"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "대만 최남단 헝춘반도의 해변 휴양지이자 국가공원이에요. 산호초 해안과 밤이면 붐비는 컨딩 거리가 있어요."
       },
       {
         "image": {
@@ -1481,7 +2156,8 @@ const ATTRACTIONS = {
             "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=A12-00181"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "1881년에 세운 대만 본섬 최남단의 흰 등대로, 대만 8경 중 하나예요. 주변 공원에서 탁 트인 바다를 볼 수 있어요."
       },
       {
         "image": {
@@ -1514,7 +2190,8 @@ const ATTRACTIONS = {
             "url": "https://www.ktnp.gov.tw/"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "솟아오른 석회암 대지 끝 풀밭에서 태평양을 내려다보는 해안 공원이에요. 해돋이와 별을 보러 오는 사람도 많아요."
       },
       {
         "image": {
@@ -1543,7 +2220,8 @@ const ATTRACTIONS = {
             "url": "https://www.pthg.gov.tw/townhengchuen/cp.aspx?n=E3BCC84A0709DF36&s=8CC0C8D26CB15B29"
           }
         ],
-        "doobootour": false
+        "doobootour": false,
+        "summary": "조개껍데기가 부서져 생긴 흰 모래 해변으로, 영화 《해각칠호》 촬영지로도 알려져 있어요. 파도가 비교적 잔잔해 물놀이하기 좋아요."
       },
       {
         "image": {
@@ -1570,6 +2248,201 @@ const ATTRACTIONS = {
           {
             "label": "交通部觀光署 國立海洋生物博物館",
             "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=2242"
+          }
+        ],
+        "doobootour": false,
+        "summary": "컨딩 가는 길에 있는 대만 최대급 국립 수족관이에요. 흰고래와 펭귄 전시가 인기예요."
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/kenting/maobitou.webp",
+          "alt": "고양이 모양 바위가 있는 마오비토우 해안",
+          "width": 1200,
+          "height": 818,
+          "credit": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maobitou_Cape_02.jpg"
+        },
+        "id": "maobitou",
+        "ko": "마오비토우",
+        "zh": "貓鼻頭",
+        "lat": 21.9206026,
+        "lng": 120.7387692,
+        "summary": "헝춘반도 남서쪽 끝의 곶으로, 고양이 모양을 닮은 바위가 있어요. 산호초가 깎여 생긴 기암과 바다 절벽이 볼거리예요.",
+        "origin": "바닷가 바위 모양이 고양이(貓) 머리를 닮아 '貓鼻頭'라고 불러요.",
+        "intro": "헝춘반도 남서쪽 끝의 곶이에요. 맞은편 鵝鑾鼻와 함께 반도 양쪽 끝을 이뤄요.",
+        "highlights": "공원 산책로를 따라 고양이 바위와 기암, 탁 트인 바다를 볼 수 있어요.",
+        "season": "겨울에는 바람이 강하니 겉옷을 챙기면 좋아요.",
+        "access": "컨딩 시내에서 차로 약 20분이에요. 대중교통보다 차나 투어가 편해요.",
+        "sources": [
+          {
+            "label": "위키백과 貓鼻頭",
+            "url": "https://zh.wikipedia.org/wiki/%E8%B2%93%E9%BC%BB%E9%A0%AD"
+          }
+        ],
+        "doobootour": false
+      }
+    ]
+  },
+  "alishan": {
+    "title": "아리산 꼭 가볼 곳 2곳",
+    "description": "아리산, 펀치후. 아리산 대표 관광지 2곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
+    "intro": "아리산은 자이현 산속의 산림 휴양지로, 운해와 일출, 산림철도로 유명해요. 관광지마다 근처에 등록된 맛집을 거리순으로 붙여 두었어요.",
+    "items": [
+      {
+        "image": {
+          "src": "/assets/images/attractions/alishan/alishan.webp",
+          "alt": "아리산 국가삼림유락구 입구",
+          "width": 1200,
+          "height": 900,
+          "credit": "徐芳蘭",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alishan_National_Forest_Recreation_Area_main_entrance_20170317.jpg"
+        },
+        "id": "alishan",
+        "ko": "아리산",
+        "zh": "阿里山國家森林遊樂區",
+        "lat": 23.50998322,
+        "lng": 120.80421948,
+        "summary": "해발 2,000m가 넘는 산림 휴양지로, 운해와 일출, 거대한 나무 숲, 산림철도로 유명해요.",
+        "origin": "鄒族 추장 阿巴里의 이름에서 왔다는 이야기가 전해져요.",
+        "intro": "자이현 산속에 있는 국가 삼림 휴양지예요. 아리산 산림철도가 산을 오르며, 자매담과 거목 산책로가 있어요.",
+        "highlights": "祝山 전망대의 일출과 운해, 姊妹潭 산책, 산림철도 탑승이 대표 볼거리예요.",
+        "season": "고지대라 서늘하고 새벽 일출 시간에는 꽤 추워요.",
+        "access": "자이나 타이중에서 버스나 아리산 산림철도로 올라가요.",
+        "sources": [
+          {
+            "label": "위키백과 阿里山國家森林遊樂區",
+            "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%E5%B1%B1%E5%9C%8B%E5%AE%B6%E6%A3%AE%E6%9E%97%E9%81%8A%E6%A8%82%E5%8D%80"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/alishan/fenqihu.webp",
+          "alt": "산자락에 자리한 펀치후 마을",
+          "width": 1200,
+          "height": 900,
+          "credit": "阿道",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_village_of_Fenqihu_02_20251211.jpg"
+        },
+        "id": "fenqihu",
+        "ko": "펀치후",
+        "zh": "奮起湖",
+        "lat": 23.50508333,
+        "lng": 120.69483333,
+        "summary": "아리산 산림철도의 중간역 마을이에요. 철도 도시락과 옛거리, 산속 안개 풍경으로 알려져 있어요.",
+        "origin": "마을 앞 골짜기 모양이 畚箕(쓰레받기)를 닮아 '畚箕湖'라 부르던 것이 '奮起湖'로 바뀌었다고 전해져요.",
+        "intro": "해발 약 1,400m에 있는 산간 마을로, 산림철도가 쉬어 가던 역을 중심으로 가게가 모였어요.",
+        "highlights": "奮起湖便當(철도 도시락)과 옛거리 먹거리가 볼거리예요.",
+        "season": "산속이라 서늘하고 안개가 자주 끼어요.",
+        "access": "아리산으로 가는 길에 들르거나, 자이에서 버스로 가요.",
+        "sources": [
+          {
+            "label": "위키백과 奮起湖",
+            "url": "https://zh.wikipedia.org/wiki/%E5%A5%AE%E8%B5%B7%E6%B9%96"
+          }
+        ],
+        "doobootour": false
+      }
+    ]
+  },
+  "taitung": {
+    "title": "타이둥 꼭 가볼 곳 3곳",
+    "description": "보랑다도, 싼셴타이, 샤오예류. 타이둥 대표 관광지 3곳의 이름 유래와 볼거리, 가기 좋은 때와 가는 방법, 근처 맛집을 한 번에 정리했어요.",
+    "intro": "타이둥은 논밭 사이 시골길과 태평양 해안 풍경이 이어지는 곳이에요. 관광지마다 근처에 등록된 맛집을 거리순으로 붙여 두었어요.",
+    "items": [
+      {
+        "image": {
+          "src": "/assets/images/attractions/taitung/brown-avenue.webp",
+          "alt": "논밭 사이로 이어지는 타이둥 보랑다도",
+          "width": 1200,
+          "height": 846,
+          "credit": "Jiashiang",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mr._Brown_Avenue.jpg"
+        },
+        "id": "brown-avenue",
+        "ko": "보랑다도",
+        "zh": "伯朗大道",
+        "lat": 23.0989311,
+        "lng": 121.2132553,
+        "summary": "츠상 논밭 사이를 곧게 가로지르는 시골길이에요. 계절마다 색이 바뀌는 논과 산맥 풍경 덕분에 자전거 여행 명소로 유명해요.",
+        "origin": "근처에서 찍은 커피 광고에 나온 길이라 커피 브랜드 '伯朗(Mr. Brown)'의 이름을 따서 불러요.",
+        "intro": "臺東 池上鄉의 들판에 있는 길로, 탁 트인 논밭 풍경이 펼쳐져요.",
+        "highlights": "자전거를 빌려 논밭 사이를 달리거나, 길가에서 풍경을 보기 좋아요.",
+        "season": "벼가 푸른 계절과 수확철 모두 풍경이 달라 계절마다 다른 모습을 볼 수 있어요.",
+        "access": "기차 池上역에서 자전거를 빌려 가요.",
+        "sources": [
+          {
+            "label": "위키백과 伯朗大道",
+            "url": "https://zh.wikipedia.org/wiki/%E4%BC%AF%E6%9C%97%E5%A4%A7%E9%81%93"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taitung/sanxiantai.webp",
+          "alt": "싼셴타이로 이어지는 아치 다리",
+          "width": 1200,
+          "height": 668,
+          "credit": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sansiantai_Bridge_02.jpg"
+        },
+        "id": "sanxiantai",
+        "ko": "싼셴타이",
+        "zh": "三仙台",
+        "lat": 23.1252812,
+        "lng": 121.4177581,
+        "summary": "타이둥 동쪽 바다에 떠 있는 작은 섬이에요. 여러 개의 아치가 이어진 다리로 섬까지 걸어가서 기암과 바다를 볼 수 있어요.",
+        "origin": "전설 속 세 신선(三仙)이 머물렀다고 전해져 '三仙台'라고 불러요.",
+        "intro": "성공진 바닷가에서 다리로 이어진 섬이에요. 섬 위로 산책로와 전망대가 있어요.",
+        "highlights": "물결 모양의 아치 다리와 섬 위의 기암, 해안 산책로가 대표 볼거리예요.",
+        "season": "동쪽 바다를 향해 있어 해 뜰 무렵 풍경이 좋아요.",
+        "access": "타이둥 시내에서 차로 약 1시간이에요.",
+        "sources": [
+          {
+            "label": "위키백과 三仙台",
+            "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E4%BB%99%E5%8F%B0"
+          }
+        ],
+        "doobootour": false
+      },
+      {
+        "image": {
+          "src": "/assets/images/attractions/taitung/xiaoyeliu.webp",
+          "alt": "타이둥 샤오예류의 기암 해안",
+          "width": 1200,
+          "height": 900,
+          "credit": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiaoyeliu_01.jpg"
+        },
+        "id": "xiaoyeliu",
+        "ko": "샤오예류",
+        "zh": "小野柳",
+        "lat": 22.7941416,
+        "lng": 121.1976762,
+        "summary": "타이둥 시내 북쪽 바닷가의 기암 해안이에요. 파도와 바람이 사암을 깎아 만든 기암이 예류와 닮았어요.",
+        "origin": "신베이 野柳의 기암과 닮았다고 해서 '小野柳'라고 불러요.",
+        "intro": "富岡 지질공원으로도 불리며, 해안을 따라 산책로가 나 있어요.",
+        "highlights": "여러 모양의 기암과 태평양 풍경을 산책로를 따라 볼 수 있어요.",
+        "season": "바닷가라 햇볕이 강하니 오전이나 늦은 오후가 걷기 편해요.",
+        "access": "타이둥역에서 차로 약 15분이에요.",
+        "sources": [
+          {
+            "label": "위키백과 小野柳",
+            "url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E6%9F%B3"
           }
         ],
         "doobootour": false

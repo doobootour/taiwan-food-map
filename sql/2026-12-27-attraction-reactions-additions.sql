@@ -1,0 +1,31 @@
+-- taiwanbite.com 관광지 추가분(2026-12-27)의 가봤어요/가고싶어요/강추 반응을 허용한다.
+-- 관광지를 추가하면 public.attraction_reaction_targets 에도 id를 넣어야 반응 수가 저장된다.
+INSERT INTO public.attraction_reaction_targets (id) VALUES
+  ('ximen-red-house'),
+  ('bopiliao'),
+  ('shilin-residence'),
+  ('beitou-thermal-valley'),
+  ('beitou-hot-spring-museum'),
+  ('xiaoyoukeng'),
+  ('shifen-waterfall'),
+  ('houtong-cat-village'),
+  ('wulai-waterfall'),
+  ('tamsui-fishermans-wharf'),
+  ('shenji-new-village'),
+  ('cingjing-farm'),
+  ('lukang-old-street'),
+  ('alishan'),
+  ('fenqihu'),
+  ('anping-tree-house'),
+  ('tainan-confucius-temple'),
+  ('formosa-boulevard'),
+  ('love-river'),
+  ('british-consulate-takao'),
+  ('buddha-museum'),
+  ('jimmy-plaza'),
+  ('meihua-lake'),
+  ('maobitou'),
+  ('brown-avenue'),
+  ('sanxiantai'),
+  ('xiaoyeliu')
+ON CONFLICT (id) DO NOTHING;
