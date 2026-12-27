@@ -53,16 +53,19 @@ function applyLangSwitcher(html, koHref, enHref, activeLang) {
 function englishSiteNav(html, active) {
   const items = [
     ["home", "/en", "nav_home", "Home"],
-    ["map", "/map", "nav_map", "View Map"],
-    ["categories", "/en#categories", "nav_categories", "Find Spots"],
-    ["regions", "/en#regions", "nav_regions", "Explore by Region"],
+    ["map", "/en/map", "nav_map", "Food Map"],
+    ["activity", "/en/activity", "nav_activity", "Activities"],
+    ["shopping", "/en/shopping", "nav_shopping", "Shopping"],
     ["blog", "/en/blog", "nav_blog", "Blog"],
   ];
   const links = items.map(([id, href, key, label]) => {
     const cls = id === active ? ' class="active"' : "";
     return `      <a href="${href}"${cls} data-i18n="${key}">${label}</a>`;
   }).join("\n");
-  return html.replace(/<nav id="site-nav">[\s\S]*?<\/nav>/, `<nav id="site-nav">\n${links}\n    </nav>`);
+  let out = html.replace(/<nav id="site-nav">[\s\S]*?<\/nav>/, `<nav id="site-nav">\n${links}\n    </nav>`);
+  // Footer "Map" link on English pages goes to the English map.
+  out = out.replace(/<a href="\/map" data-i18n="footer_map">[^<]*<\/a>/g, '<a href="/en/map" data-i18n="footer_map">Food Map</a>');
+  return out;
 }
 
 // Hub anchors on English pages must stay on /en, and the blog index goes to /en/blog.

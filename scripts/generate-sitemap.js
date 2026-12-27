@@ -70,6 +70,10 @@ function pairFor(loc) {
   if (pathname === "/" || pathname === "/en") {
     return ["https://taiwanbite.com/", "https://taiwanbite.com/en"];
   }
+  if (["/map", "/activity", "/shopping", "/en/map", "/en/activity", "/en/shopping"].includes(pathname)) {
+    const k = pathname.replace(/^\/en\//, "/").slice(1);
+    return [`https://taiwanbite.com/${k}`, `https://taiwanbite.com/en/${k}`];
+  }
   if (pathname === "/blog" || pathname === "/en/blog") {
     return ["https://taiwanbite.com/blog", "https://taiwanbite.com/en/blog"];
   }
@@ -110,6 +114,7 @@ async function main() {
     { loc: "https://taiwanbite.com/map", changefreq: "daily", priority: "0.9" },
     { loc: "https://taiwanbite.com/activity", changefreq: "weekly", priority: "0.8" },
     { loc: "https://taiwanbite.com/shopping", changefreq: "weekly", priority: "0.8" },
+    ...["map", "activity", "shopping"].flatMap(k => englishFileExists(`https://taiwanbite.com/en/${k}`) ? [{ loc: `https://taiwanbite.com/en/${k}`, changefreq: k === "map" ? "daily" : "weekly", priority: k === "map" ? "0.9" : "0.8" }] : []),
     ...REGIONS.flatMap(r => {
       const ko = { loc: `https://taiwanbite.com/region-${r.id}`, changefreq: "weekly", priority: "0.8" };
       const en = { loc: `https://taiwanbite.com/en/region-${r.id}`, changefreq: "weekly", priority: "0.8" };

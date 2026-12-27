@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R4BQHKRWZE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-R4BQHKRWZE');
+</script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#c2703f" />
+<link rel="icon" type="image/png" href="/assets/favicon.png" />
+<title>Taiwan Food Map · Find Restaurants by Area and Dish | My Secret Taiwan Eats</title>
+<meta name="description" content="Find Taiwan restaurants by area and dish on the food map, check locations with Google Maps links, and pin the places you&#39;ve visited yourself." />
+<link rel="canonical" href="https://taiwanbite.com/en/map" />
+<link rel="alternate" hreflang="ko" href="https://taiwanbite.com/map" />
+<link rel="alternate" hreflang="en" href="https://taiwanbite.com/en/map" />
+<link rel="alternate" hreflang="x-default" href="https://taiwanbite.com/map" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://taiwanbite.com/en/map" />
+<meta property="og:site_name" content="My Secret Taiwan Eats" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content="Taiwan Food Map · Find Restaurants by Area and Dish | My Secret Taiwan Eats" />
+<meta property="og:description" content="Find Taiwan restaurants by area and dish on the food map, check locations with Google Maps links, and pin the places you&#39;ve visited yourself." />
+<meta property="og:image" content="https://taiwanbite.com/assets/images/hero/flatlay_2-og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+
+<link rel="stylesheet" href="/css/styles.css?v=1797731083" />
+</head>
+<body class="map-page">
+
+<header id="site-header" class="scrolled">
+  <div class="wrap">
+    <a href="/en" class="brand">
+      <img class="mark" src="/assets/images/logo.webp" data-i18n-alt="brand_name" alt="My Secret Taiwan Eats" />
+      <div class="name"><span data-i18n="brand_name">My Secret Taiwan Eats</span><small data-i18n="brand_tagline">Taiwan food map, curated by travelers</small></div>
+    </a>
+
+    <nav id="site-nav">
+      <a href="/en" data-i18n="nav_home">Home</a>
+      <a href="/en/map" class="active" data-i18n="nav_map">Food Map</a>
+      <a href="/en/activity" data-i18n="nav_activity">Activities</a>
+      <a href="/en/shopping" data-i18n="nav_shopping">Shopping</a>
+      <a href="/en/blog" data-i18n="nav_blog">Blog</a>
+    </nav>
+
+    <div class="header-right">
+      <div class="lang-switch">
+        <button class="lang-btn" id="langBtn">EN ▾</button>
+        <div class="lang-menu" id="langMenu">
+          <a href="/map" data-lang="ko">한국어</a>
+          <a href="/en/map" data-lang="en" class="active">English</a>
+        </div>
+      </div>
+      <button class="btn primary" id="registerBtn" style="padding:10px 20px;font-size:13px;" data-i18n="btn_register">Add a Spot</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="map-shell">
+  <div id="map"></div>
+
+  <div class="map-filter-panel" id="mapFilterPanel">
+    <div class="map-search-wrap">
+      <div class="map-search-row">
+        <span class="map-search-ico">🔍</span>
+        <input type="text" id="mapSearchInput" class="map-search-input" data-i18n-placeholder="map_search_placeholder" placeholder="Search by restaurant name" autocomplete="off" />
+        <button type="button" class="map-search-clear" id="mapSearchClear" hidden aria-label="Clear">✕</button>
+      </div>
+      <div class="map-search-results" id="mapSearchResults" hidden></div>
+    </div>
+    <div class="map-filter-card">
+    <button type="button" class="filter-toggle" id="filterToggleBtn">
+      <span class="filter-toggle-label"><span class="ico">🍽️</span><span data-i18n="filter_toggle_label">Browse Spots by Menu</span></span>
+      <span class="filter-toggle-chevron">▾</span>
+    </button>
+    <div class="filter-panel-body">
+      <div class="filter-panel-head">
+        <button class="filter-action-btn" id="selectAllBtn" data-i18n="filter_select_all">Select All</button>
+        <button class="filter-action-btn" id="clearAllBtn" data-i18n="filter_clear_all">Clear All</button>
+      </div>
+      <div class="map-filter-bar" id="mapFilterBar"></div>
+    </div>
+    </div>
+  </div>
+
+  <a class="map-tour-promo" id="mapTourPromo" hidden data-i18n-href="/tour_promo_href" href="https://smartstore.naver.com/oktaiwan88/products/7908361968" target="_blank" rel="noopener sponsored">
+    <img src="/assets/images/tour/taroko-halfday.webp" alt="Taroko Gorge" />
+    <div class="map-tour-promo-body">
+      <span class="map-tour-promo-title" data-i18n="tour_promo_title">Taroko Gorge Half-Day Tour</span>
+      <span class="map-tour-promo-price" data-i18n="map_tour_promo_price_line">NT$1,000 / person · View Tour →</span>
+    </div>
+    <button type="button" class="map-tour-promo-close" id="mapTourPromoClose" data-i18n-aria-label="tour_promo_close" aria-label="Close">✕</button>
+  </a>
+
+  <div class="map-loading" id="mapLoading"><span class="spinner"></span><span data-i18n="map_loading">Loading spots...</span></div>
+
+  <div class="empty-note-float" id="emptyNote" data-nosnippet>
+    <span class="ico">🗺️</span>
+    <span data-i18n-html="empty_note_html">No spots in this category yet.<br/>Be the first to discover one!</span>
+  </div>
+
+  <div class="map-hint" id="mapHint" data-i18n="map_hint">Paste a Google Maps link to add a spot</div>
+
+  <div class="map-fab-col">
+    <div class="fab-item">
+      <button class="round-fab" id="locateBtn" data-i18n-title="locate_title" title="Find spots near me">📍</button>
+      <span class="fab-label" data-i18n="locate_title">Find spots near me</span>
+    </div>
+    <div class="fab-item">
+      <button class="add-fab" id="addFab" data-i18n-title="add_title" title="Add your own spot">+</button>
+      <span class="fab-label" data-i18n="add_title">Add your own spot</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= Add-spot sheet ================= -->
+<div class="sheet-overlay" id="sheetOverlay">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-intro" id="sheetIntro">
+      <h3 data-i18n="sheet_title">Share your own hidden gem! 🤫</h3>
+      <p data-i18n="sheet_desc">Your discovery helps other travelers experience the real Taiwan. Thanks for being part of it! 💛</p>
+      <ol class="sheet-steps">
+        <li><span class="step-num">1</span><span data-i18n="sheet_step1">Open the place in Google Maps, tap Share → Copy link and paste it here. Location and name fill in from the link; just pick the category.</span></li>
+        <li><span class="step-num">2</span><span data-i18n="sheet_step2">Nickname and a short review are optional. Tap Submit and it's live on the map!</span></li>
+      </ol>
+    </div>
+
+    <div class="field-label"><span class="dot"></span><span data-i18n="field_location">Google Maps link (required)</span></div>
+
+    <div class="link-row">
+      <input type="text" id="gmapLinkInput" data-i18n-placeholder="gmap_link_placeholder" placeholder="Paste a Google Maps link here" />
+      <button class="autofill-btn" id="autofillBtn" data-i18n="autofill_btn">Check link</button>
+    </div>
+
+    <div class="field-label"><span class="dot" style="background:var(--sage)"></span><span data-i18n="field_name">Shop Name</span></div>
+    <input type="text" id="nameInput" class="text-input" data-i18n-placeholder="name_placeholder" placeholder="Enter the shop name" />
+
+    <div class="field-label"><span class="dot"></span><span data-i18n="field_category">What kind of spot is it?</span></div>
+    <div class="select-wrap">
+      <select id="sheetCatSelect" class="text-input select-input"></select>
+    </div>
+
+    <div class="field-label"><span class="dot" style="background:var(--sage)"></span><span data-i18n="field_nickname">Nickname</span> <small data-i18n="optional">(optional)</small></div>
+    <input type="text" id="nicknameInput" class="text-input" data-i18n-placeholder="nickname_placeholder" placeholder="Enter a nickname" />
+    <p class="field-hint nickname-hint" data-i18n="nickname_hint">💡 Your nickname shows up on the map as the person who added the spot. Thanks for helping build the map!</p>
+
+    <div class="field-label"><span class="dot" style="background:var(--sage)"></span><span data-i18n="field_review">One-line Review</span> <small data-i18n="optional">(optional)</small></div>
+    <textarea id="reviewInput" data-i18n-placeholder="review_placeholder" placeholder="Leave a short review (e.g. &quot;Tucked inside the night market — the beef noodles are amazing&quot;)"></textarea>
+    <p class="field-hint" data-i18n="review_hint">💡 Your review shows up right on this spot's page — it really helps other travelers.</p>
+
+    <input type="hidden" id="linkInput" />
+
+    <div class="dup-warning" id="dupWarning" hidden>
+      <span class="dup-warning-icon">⚠️</span>
+      <span id="dupWarningText"></span>
+      <button type="button" class="dup-warning-view" id="dupWarningViewBtn" data-i18n="dup_warning_view">View that pin</button>
+    </div>
+
+    <div class="sheet-actions">
+      <button class="btn ghost-light" id="cancelBtn" data-i18n="btn_cancel">Cancel</button>
+      <button class="btn primary" id="submitBtn" disabled>Add spot</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/js/data.js?v=1790588220"></script>
+<script src="/js/i18n.js?v=20261226map"></script>
+<script src="/js/supabase-config.js?v=1790588220"></script>
+<script src="/js/admin.js?v=1790588220"></script>
+<script src="/js/app.js?v=1794105305"></script>
+<script src="/js/map.js?v=1797731083"></script>
+<!-- Naver Analytics -->
+<script type="text/javascript" src="//wcs.pstatic.net/wcslog.js"></script>
+<script type="text/javascript">
+if(!wcs_add) var wcs_add = {};
+wcs_add["wa"] = "1c1c692e90a9a80";
+if(window.wcs) {
+  wcs_do();
+}
+</script>
+</body>
+</html>

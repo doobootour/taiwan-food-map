@@ -198,7 +198,7 @@ const I18N = {
     nav_home: "Home",
     nav_categories: "Find Spots",
     nav_regions: "Explore by Region",
-    nav_map: "Map",
+    nav_map: "Food Map",
     nav_activity: "Activities",
     nav_shopping: "Shopping",
     nav_blog: "Blog",

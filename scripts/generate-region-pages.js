@@ -363,6 +363,11 @@ function writeEnglishHome(koHtml) {
     homeCategoryLinksMarkup("en", c => `/en/category-${c.id}`, escAttr)
   );
 
+  // The Taroko banner under the home map is Korean in index.html; bake English copy.
+  out = out.replace('<span class="taroko-banner-title">부모님과 당일치기 타이루거 협곡</span>', '<span class="taroko-banner-title">A Taroko Gorge Day Trip with Your Parents</span>');
+  out = out.replace('<span class="taroko-banner-cta">바로가기 →</span>', '<span class="taroko-banner-cta">View tour →</span>');
+  out = out.replace('alt="맑은 날 타이루거 협곡과 에메랄드빛 계곡"', 'alt="Taroko Gorge and its emerald river on a sunny day"');
+
   fs.mkdirSync(path.join(root, "en"), { recursive: true });
   // /en/ is a directory URL on Cloudflare until the worker canonicalizes it.
   // Relative css/ js/ assets/ would resolve under /en/ and 404, so match region pages.
