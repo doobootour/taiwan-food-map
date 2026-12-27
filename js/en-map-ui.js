@@ -139,6 +139,28 @@
       });
     }
     fix(document);
+    // English summaries wrap onto more lines than Korean, so on desktop the taller popup can
+    // slide under the search/filter bars. Nudge the map so the popup stays below them.
+    if (typeof map !== "undefined" && map && map.on) {
+      map.on("popupopen", function () {
+        if (window.innerWidth < 768) return;
+        setTimeout(function () {
+          var pop = document.querySelector(".leaflet-popup");
+          if (!pop) return;
+          var limit = 0;
+          ["#mapFilterBar", ".map-search", ".search-box", "header"].forEach(function () {});
+          var bars = document.querySelectorAll("#mapFilterBar, .leaflet-top");
+          var chips = document.getElementById("mapFilterBar");
+          if (chips) limit = chips.getBoundingClientRect().bottom;
+          var search = document.querySelector("input[type=search], .map-search-input, #mapSearch, #searchInput");
+          if (search) limit = Math.max(limit, search.getBoundingClientRect().bottom);
+          if (!limit) return;
+          var top = pop.getBoundingClientRect().top;
+          var gap = 10;
+          if (top < limit + gap) map.panBy([0, top - (limit + gap)], { animate: true });
+        }, 450);
+      });
+    }
     setInterval(function () { var D = data(); if (D) fixTitles(D); }, 1500);
     new MutationObserver(function (muts) {
       for (var i = 0; i < muts.length; i++) {

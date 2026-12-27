@@ -89,7 +89,7 @@ function withInjectedAssets(response, url = new URL("https://taiwanbite.com/en")
         element(el) {
           // 관광지 안내 페이지처럼 지도 스크립트(home-map/map)가 없는 페이지에도 반응 버튼을 쓰도록
           // reactions.js를 별 마커 스크립트보다 먼저 붙인다(이미 실린 페이지에서는 두 번째 로드가 무시된다).
-          el.after(reactionsAssets + '<script src="/js/attractions.js"></script><script src="/js/activities.js"></script><script src="/js/attraction-stars.js?v=20261227desc2"></script>' + (isEn ? '<script src="/js/en-attractions-i18n.js?v=20261227en2"></script><script src="/js/en-map-ui.js?v=20261227en2"></script>' : ''), { html: true });
+          el.after(reactionsAssets + '<script src="/js/attractions.js"></script><script src="/js/activities.js"></script><script src="/js/attraction-stars.js?v=20261227desc2"></script>' + (isEn ? '<script src="/js/en-attractions-i18n.js?v=20261227en3"></script><script src="/js/en-map-ui.js?v=20261227en3"></script>' : ''), { html: true });
         },
       })
       .transform(response);
