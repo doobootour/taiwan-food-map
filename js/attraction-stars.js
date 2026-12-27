@@ -100,6 +100,7 @@ function tfmHoverPopup(marker) {
       });
     });
     var standaloneActivities = [];
+    var standaloneMarkers = [];
     if (typeof ACTIVITIES !== "undefined") {
       ACTIVITIES.forEach(function (act) {
         var best = null, bestM = DUP_ACT_M;
@@ -129,25 +130,54 @@ function tfmHoverPopup(marker) {
           (it.blog ? '<a class="attr-pop-btn attr-pop-btn2" href="' + esc(it.blog) + '">블로그 글 보기 →</a>' : '') + '</div>',
           popupOpts)
         .addTo(group);
+      standaloneMarkers.push(mk);
       tfmHoverPopup(mk);
     });
+    function clustered() {
+      return !!map._tbMarkerCluster;
+    }
     function overlayShown() {
+      // 클러스터가 있는 맛집 지도는 축소해도 관광지 핀을 클러스터 숫자에 포함한다.
+      if (clustered()) return true;
       return alwaysOn || map.getZoom() >= MIN_ZOOM;
+    }
+    function host() {
+      return map._tbMarkerCluster || group;
+    }
+    function detach(marker) {
+      if (group.hasLayer(marker)) group.removeLayer(marker);
+      if (map._tbMarkerCluster && map._tbMarkerCluster.hasLayer(marker)) map._tbMarkerCluster.removeLayer(marker);
+    }
+    function attach(marker) {
+      var h = host();
+      if (h !== group && group.hasLayer(marker)) group.removeLayer(marker);
+      if (h === group && map._tbMarkerCluster && map._tbMarkerCluster.hasLayer(marker)) map._tbMarkerCluster.removeLayer(marker);
+      if (!h.hasLayer(marker)) h.addLayer(marker);
     }
     function spotCovers(entry) {
       var list = map._tbVisibleAttractionSpots || [];
       for (var i = 0; i < list.length; i++) {
-        var s = list[i];
-        if (s && s.category === "attraction" && distM(s.lat, s.lng, entry.item.lat, entry.item.lng) < DUP_SPOT_M) return true;
+        var spt = list[i];
+        if (spt && spt.category === "attraction" && distM(spt.lat, spt.lng, entry.item.lat, entry.item.lng) < DUP_SPOT_M) return true;
       }
       return false;
     }
     function syncDupes() {
-      var shown = overlayShown() && map.hasLayer(group);
+      var cluster = map._tbMarkerCluster;
+      if (cluster && map.hasLayer(group)) map.removeLayer(group);
+      var shown = overlayShown();
+      if (!cluster) {
+        if (shown && !map.hasLayer(group)) group.addTo(map);
+        if (!shown && map.hasLayer(group)) map.removeLayer(group);
+      }
       attractionEntries.forEach(function (entry) {
-        var hide = shown && spotCovers(entry);
-        if (hide && group.hasLayer(entry.marker)) group.removeLayer(entry.marker);
-        if (!hide && !group.hasLayer(entry.marker)) group.addLayer(entry.marker);
+        var hide = !shown || spotCovers(entry);
+        if (hide) detach(entry.marker);
+        else attach(entry.marker);
+      });
+      standaloneMarkers.forEach(function (mk) {
+        if (!shown) detach(mk);
+        else attach(mk);
       });
     }
     map._tbSyncAttractionDupes = syncDupes;
@@ -167,9 +197,6 @@ function tfmHoverPopup(marker) {
       if (card) card.insertAdjacentHTML("beforeend", attractionBody(best, true));
     });
     function sync() {
-      var show = overlayShown();
-      if (show && !map.hasLayer(group)) group.addTo(map);
-      if (!show && map.hasLayer(group)) map.removeLayer(group);
       syncDupes();
     }
     map.on("zoomend", sync);

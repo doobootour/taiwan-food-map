@@ -46,6 +46,8 @@ let markerLayer = L.markerClusterGroup({
     });
   },
 }).addTo(map);
+map._tbMarkerCluster = markerLayer;
+if (typeof map._tbSyncAttractionDupes === "function") map._tbSyncAttractionDupes();
 let spots = []; // Supabase eats 테이블 캐시
 let votedIds = new Set(JSON.parse(localStorage.getItem("tfm_voted_ids") || "[]"));
 
@@ -54,7 +56,7 @@ function isAdmin() { return !!(window.tfmAdmin && window.tfmAdmin.isUnlocked());
 
 const NEW_SPOT_WINDOW_MS = 1000 * 60 * 60 * 72; // 최근 등록 뱃지 노출 기간(72시간)
 function isNewSpot(spot) {
-  return !!spot.created_at && (Date.now() - new Date(spot.created_at).getTime()) < NEW_SPOT_WINDOW_MS;
+  return !!spot && !!spot.created_at && (Date.now() - new Date(spot.created_at).getTime()) < NEW_SPOT_WINDOW_MS;
 }
 
 function pinIcon(spot, opts = {}) {

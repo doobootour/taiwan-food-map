@@ -36,7 +36,7 @@
 
   const NEW_SPOT_WINDOW_MS = 1000 * 60 * 60 * 72; // 최근 등록 뱃지 노출 기간(72시간)
   function isNewSpot(spot) {
-    return !!spot.created_at && (Date.now() - new Date(spot.created_at).getTime()) < NEW_SPOT_WINDOW_MS;
+    return !!spot && !!spot.created_at && (Date.now() - new Date(spot.created_at).getTime()) < NEW_SPOT_WINDOW_MS;
   }
 
   // 핀이 겹칠 때 자동으로 묶어서 "몇 개 있는지" 숫자 뱃지로 보여주는 클러스터 레이어
@@ -60,6 +60,8 @@
       });
     },
   }).addTo(map);
+  map._tbMarkerCluster = markerLayer;
+  if (typeof map._tbSyncAttractionDupes === "function") map._tbSyncAttractionDupes();
 
   function pinIcon(spot) {
     const cat = catById(spot.category);
