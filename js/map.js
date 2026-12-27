@@ -230,6 +230,8 @@ function renderMarkers() {
     markerLayer.addLayer(marker);
     if (isInitial) initialMarker = marker;
   });
+  map._tbVisibleAttractionSpots = filtered.filter(s => s.category === "attraction");
+  if (typeof map._tbSyncAttractionDupes === "function") map._tbSyncAttractionDupes();
   if (initialMarker) {
     didFocusInitialSpot = true;
     markerLayer.zoomToShowLayer(initialMarker, () => initialMarker.openPopup());

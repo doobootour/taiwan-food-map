@@ -1,6 +1,6 @@
-// 모든 Leaflet 지도에 js/attractions.js의 관광지를 별 마커로 얹는다.
+// 모든 Leaflet 지도에 js/attractions.js의 관광지를 갈색 관람차 핀(맛집 지도의 관광지 카테고리 핀과 같은 모양)으로 얹는다.
 // worker.js가 leaflet.js 바로 뒤에 이 파일과 attractions.js를 끼워 넣으므로
-// 지도 스크립트가 L.map()을 부르기 전에 훅이 등록된다. 지역을 추가하면 자동으로 별이 생긴다.
+// 지도 스크립트가 L.map()을 부르기 전에 훅이 등록된다. 지역을 추가하면 자동으로 핀이 생긴다.
 (function () {
 
 // 마우스가 있는 기기에서는 마커에 커서를 올리면 팝업이 뜨고, 팝업 안으로 옮겨도 잠시 유지된다(링크 클릭 가능).
@@ -38,7 +38,9 @@ function tfmHoverPopup(marker) {
   if (!window.L || !L.Map || typeof ATTRACTIONS === "undefined") return;
   var css = document.createElement("style");
   css.textContent =
-    ".attr-star{font-size:18px;line-height:20px;text-align:center;filter:drop-shadow(0 1px 2px rgba(0,0,0,.55));cursor:pointer}" +
+    ".attr-pin{cursor:pointer}.attr-pin .pin-ico .cat-ico{width:16px;height:16px}" +
+    ".attr-pop-merged{margin-top:10px;padding-top:10px;border-top:1px solid rgba(0,0,0,.08)}" +
+    ".attr-pop-merged .attr-pop-btn{margin-top:8px}" +
     ".attr-popup .leaflet-popup-content-wrapper{border-radius:18px;padding:0;box-shadow:var(--shadow-lg,0 10px 30px rgba(0,0,0,.18))}" +
     ".attr-popup .leaflet-popup-content{margin:0;width:auto!important}" +
     ".attr-pop{box-sizing:border-box;width:min(240px,72vw);padding:14px 16px;font-family:var(--font-body,Pretendard,sans-serif)}" +
@@ -63,40 +65,112 @@ function tfmHoverPopup(marker) {
     // 관광지 전용 지도(#attractionsMap)는 항상 보이고, 다른 지도는 확대했을 때만 보인다
     var alwaysOn = map.getContainer && map.getContainer().id === "attractionsMap";
     var group = L.layerGroup();
-    var icon = L.divIcon({ html: '<div class="attr-star">⭐</div>', className: "", iconSize: [20, 20], iconAnchor: [10, 10], popupAnchor: [0, -10] });
+    var pinHtml = '<div class="spot-pin attr-pin"><span class="pin-ico"><span class="cat-ico" style="--cat-ico:url(/assets/icons/categories/attraction.svg)" aria-hidden="true"></span></span></div>';
+    var icon = L.divIcon({ html: pinHtml, className: "", iconSize: [36, 36], iconAnchor: [18, 34], popupAnchor: [0, -30] });
+    var popupOpts = { className: "attr-popup", maxWidth: 280, minWidth: 0, offset: [0, -4], autoPan: true, autoPanPaddingTopLeft: L.point(8, 70), autoPanPaddingBottomRight: L.point(window.innerWidth < 768 ? 16 : 24, window.innerWidth < 768 ? 60 : 24) };
+    function distM(aLat, aLng, bLat, bLng) {
+      var R = 6371000, t = Math.PI / 180;
+      var dLat = (bLat - aLat) * t, dLng = (bLng - aLng) * t;
+      var h = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(aLat * t) * Math.cos(bLat * t) * Math.sin(dLng / 2) * Math.sin(dLng / 2);
+      return 2 * R * Math.asin(Math.sqrt(h));
+    }
+    // 같은 장소로 볼 거리. 맛집 지도 관광지 핀과 관광지 목록은 최대 75m, 클룩 액티비티와 관광지 목록은 최대 158m 떨어져 겹친다.
+    // 서로 다른 장소인 타이페이 어린이공원과 국립대만과학교육관은 180m라서 그 사이 값으로 둔다.
+    var DUP_SPOT_M = 120;
+    var DUP_ACT_M = 170;
+    var attractionEntries = [];
+    function activityLinks(acts) {
+      return acts.map(function (it) {
+        return '<a class="attr-pop-btn" href="' + esc(it.url) + '" target="_blank" rel="sponsored noopener">클룩에서 보기</a>' +
+          (it.blog ? '<a class="attr-pop-btn attr-pop-btn2" href="' + esc(it.blog) + '">블로그 글 보기 →</a>' : '');
+      }).join('');
+    }
+    function attractionBody(entry, merged) {
+      var it = entry.item;
+      return '<div class="attr-pop' + (merged ? ' attr-pop-merged' : '') + '"><span class="attr-pop-badge">관광지</span>' +
+        (merged ? '<span class="attr-pop-name">' + esc(it.ko) + '</span><span class="attr-pop-zh">' + esc(it.zh) + '</span>' : '<span class="attr-pop-name">' + esc(it.ko) + '</span><span class="attr-pop-zh">' + esc(it.zh) + '</span>') +
+        '<a class="attr-pop-btn" href="' + entry.href + '">관광지 안내 보기 →</a>' +
+        activityLinks(entry.activities) +
+        (window.TBReactions ? window.TBReactions.barHtml("attraction", it.id) : '') + '</div>';
+    }
     Object.keys(ATTRACTIONS).forEach(function (regionId) {
       (ATTRACTIONS[regionId].items || []).forEach(function (it) {
-        var href = "/" + regionId + "-attractions#" + it.id;
-        var mk = L.marker([it.lat, it.lng], { icon: icon, zIndexOffset: 2000, title: it.ko + " " + it.zh, keyboard: true })
-          .bindPopup(
-            '<div class="attr-pop"><span class="attr-pop-badge">★ 관광지</span>' +
-            '<span class="attr-pop-name">' + esc(it.ko) + '</span>' +
-            '<span class="attr-pop-zh">' + esc(it.zh) + '</span>' +
-            '<a class="attr-pop-btn" href="' + href + '">관광지 안내 보기 →</a>' +
-            (window.TBReactions ? window.TBReactions.barHtml("attraction", it.id) : '') + '</div>',
-            { className: "attr-popup", maxWidth: 280, minWidth: 0, offset: [0, -4], autoPan: true, autoPanPaddingTopLeft: L.point(8, 70), autoPanPaddingBottomRight: L.point(window.innerWidth < 768 ? 16 : 24, window.innerWidth < 768 ? 60 : 24) })
-          .addTo(group);
-        tfmHoverPopup(mk);
+        var entry = { item: it, regionId: regionId, href: "/" + regionId + "-attractions#" + it.id, activities: [], marker: null };
+        attractionEntries.push(entry);
       });
     });
+    var standaloneActivities = [];
     if (typeof ACTIVITIES !== "undefined") {
-      ACTIVITIES.forEach(function (it) {
-        var mk = L.marker([it.lat, it.lng], { icon: icon, zIndexOffset: 2000, title: it.ko, keyboard: true })
-          .bindPopup(
-            '<div class="attr-pop"><span class="attr-pop-badge">★ 액티비티</span>' +
-            '<span class="attr-pop-name">' + esc(it.ko) + '</span>' +
-            '<span class="attr-pop-zh">' + esc(it.line) + '</span>' +
-            '<a class="attr-pop-btn" href="' + esc(it.url) + '" target="_blank" rel="sponsored noopener">클룩에서 보기</a>' +
-            (it.blog ? '<a class="attr-pop-btn attr-pop-btn2" href="' + esc(it.blog) + '">블로그 글 보기 →</a>' : '') + '</div>',
-            { className: "attr-popup", maxWidth: 280, minWidth: 0, offset: [0, -4], autoPan: true, autoPanPaddingTopLeft: L.point(8, 70), autoPanPaddingBottomRight: L.point(window.innerWidth < 768 ? 16 : 24, window.innerWidth < 768 ? 60 : 24) })
-          .addTo(group);
-        tfmHoverPopup(mk);
+      ACTIVITIES.forEach(function (act) {
+        var best = null, bestM = DUP_ACT_M;
+        attractionEntries.forEach(function (entry) {
+          var m = distM(act.lat, act.lng, entry.item.lat, entry.item.lng);
+          if (m < bestM) { bestM = m; best = entry; }
+        });
+        if (best) best.activities.push(act);
+        else standaloneActivities.push(act);
       });
     }
+    attractionEntries.forEach(function (entry) {
+      var it = entry.item;
+      var mk = L.marker([it.lat, it.lng], { icon: icon, zIndexOffset: 2000, title: it.ko + " " + it.zh, keyboard: true })
+        .bindPopup(attractionBody(entry, false), popupOpts)
+        .addTo(group);
+      entry.marker = mk;
+      tfmHoverPopup(mk);
+    });
+    standaloneActivities.forEach(function (it) {
+      var mk = L.marker([it.lat, it.lng], { icon: icon, zIndexOffset: 2000, title: it.ko, keyboard: true })
+        .bindPopup(
+          '<div class="attr-pop"><span class="attr-pop-badge">액티비티</span>' +
+          '<span class="attr-pop-name">' + esc(it.ko) + '</span>' +
+          '<span class="attr-pop-zh">' + esc(it.line) + '</span>' +
+          '<a class="attr-pop-btn" href="' + esc(it.url) + '" target="_blank" rel="sponsored noopener">클룩에서 보기</a>' +
+          (it.blog ? '<a class="attr-pop-btn attr-pop-btn2" href="' + esc(it.blog) + '">블로그 글 보기 →</a>' : '') + '</div>',
+          popupOpts)
+        .addTo(group);
+      tfmHoverPopup(mk);
+    });
+    function overlayShown() {
+      return alwaysOn || map.getZoom() >= MIN_ZOOM;
+    }
+    function spotCovers(entry) {
+      var list = map._tbVisibleAttractionSpots || [];
+      for (var i = 0; i < list.length; i++) {
+        var s = list[i];
+        if (s && s.category === "attraction" && distM(s.lat, s.lng, entry.item.lat, entry.item.lng) < DUP_SPOT_M) return true;
+      }
+      return false;
+    }
+    function syncDupes() {
+      var shown = overlayShown() && map.hasLayer(group);
+      attractionEntries.forEach(function (entry) {
+        var hide = shown && spotCovers(entry);
+        if (hide && group.hasLayer(entry.marker)) group.removeLayer(entry.marker);
+        if (!hide && !group.hasLayer(entry.marker)) group.addLayer(entry.marker);
+      });
+    }
+    map._tbSyncAttractionDupes = syncDupes;
+    map.on("popupopen", function (e) {
+      var src = e.popup && e.popup._source;
+      var spot = src && src.spotData;
+      if (!spot || spot.category !== "attraction" || !overlayShown()) return;
+      var best = null, bestM = DUP_SPOT_M;
+      attractionEntries.forEach(function (entry) {
+        var m = distM(spot.lat, spot.lng, entry.item.lat, entry.item.lng);
+        if (m < bestM) { bestM = m; best = entry; }
+      });
+      if (!best) return;
+      var el = e.popup.getElement();
+      if (!el || el.querySelector(".attr-pop-merged")) return;
+      var card = el.querySelector(".popup-card") || el.querySelector(".leaflet-popup-content");
+      if (card) card.insertAdjacentHTML("beforeend", attractionBody(best, true));
+    });
     function sync() {
-      var show = alwaysOn || map.getZoom() >= MIN_ZOOM;
+      var show = overlayShown();
       if (show && !map.hasLayer(group)) group.addTo(map);
       if (!show && map.hasLayer(group)) map.removeLayer(group);
+      syncDupes();
     }
     map.on("zoomend", sync);
     map.whenReady(sync);

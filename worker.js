@@ -47,7 +47,7 @@ export default {
       const indexResponse = await env.ASSETS.fetch(new Request(indexUrl, request));
       const indexType = indexResponse.headers.get("content-type") || "";
       if (!indexType.includes("text/html")) return new Response(indexResponse.body, indexResponse);
-      // /en 홈도 다른 HTML과 같은 주입(관광지 별 마커 + 반응 버튼)을 거치게 한다.
+      // /en 홈도 다른 HTML과 같은 주입(관광지 핀 마커 + 반응 버튼)을 거치게 한다.
       return withInjectedAssets(indexResponse);
     }
 
@@ -59,7 +59,7 @@ export default {
 };
 
 function withInjectedAssets(response, url = new URL("https://taiwanbite.com/en")) {
-    // 관광지 별 마커: leaflet.js를 쓰는 모든 페이지에 attractions.js + attraction-stars.js를 붙인다.
+    // 관광지 핀 마커: leaflet.js를 쓰는 모든 페이지에 attractions.js + attraction-stars.js를 붙인다.
     // HTML 파일을 직접 고치지 않으므로 03:00 재생성 뒤에도 유지된다.
     // 예약게시판(/reservation-board) 메뉴는 블로그 앞에, 식당 예약대행(/reservation) 푸터 링크는 블로그 뒤에 붙인다. 정적 HTML 재생성과 무관하게 유지.
     const isEn = url.pathname === "/en" || url.pathname.startsWith("/en/");
@@ -89,7 +89,7 @@ function withInjectedAssets(response, url = new URL("https://taiwanbite.com/en")
         element(el) {
           // 관광지 안내 페이지처럼 지도 스크립트(home-map/map)가 없는 페이지에도 반응 버튼을 쓰도록
           // reactions.js를 별 마커 스크립트보다 먼저 붙인다(이미 실린 페이지에서는 두 번째 로드가 무시된다).
-          el.after(reactionsAssets + '<script src="/js/attractions.js"></script><script src="/js/activities.js"></script><script src="/js/attraction-stars.js?v=20261227r2"></script>', { html: true });
+          el.after(reactionsAssets + '<script src="/js/attractions.js"></script><script src="/js/activities.js"></script><script src="/js/attraction-stars.js?v=20261227pin"></script>', { html: true });
         },
       })
       .transform(response);

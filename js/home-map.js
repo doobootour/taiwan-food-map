@@ -147,6 +147,8 @@
       });
       markerLayer.addLayer(marker);
     });
+    map._tbVisibleAttractionSpots = filtered.filter(s => s.category === "attraction");
+    if (typeof map._tbSyncAttractionDupes === "function") map._tbSyncAttractionDupes();
   }
 
   async function loadSpots() {
