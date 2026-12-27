@@ -39,8 +39,9 @@ function tfmHoverPopup(marker) {
   var css = document.createElement("style");
   css.textContent =
     ".attr-pin{cursor:pointer}.attr-pin .pin-ico .cat-ico{width:16px;height:16px}" +
-    ".attr-pop-merged{margin-top:10px;padding-top:10px;border-top:1px solid rgba(0,0,0,.08)}" +
-    ".attr-pop-merged .attr-pop-btn{margin-top:8px}" +
+    ".attr-pop.attr-pop-merged{box-sizing:border-box;width:100%;max-width:100%;margin:10px 0 0;padding:10px 0 0;border-top:1px solid rgba(0,0,0,.08);overflow-wrap:anywhere}" +
+    ".attr-pop-merged .attr-pop-desc{box-sizing:border-box;max-width:100%}" +
+    ".attr-pop-merged .attr-pop-btn{box-sizing:border-box;width:100%;max-width:100%;margin-top:8px;white-space:normal}" +
     ".attr-popup .leaflet-popup-content-wrapper{border-radius:18px;padding:0;box-shadow:var(--shadow-lg,0 10px 30px rgba(0,0,0,.18))}" +
     ".attr-popup .leaflet-popup-content{margin:0;width:auto!important}" +
     ".attr-pop{box-sizing:border-box;width:min(240px,72vw);padding:14px 16px;font-family:var(--font-body,Pretendard,sans-serif)}" +
@@ -90,8 +91,15 @@ function tfmHoverPopup(marker) {
     }
     function attractionBody(entry, merged) {
       var it = entry.item;
-      return '<div class="attr-pop' + (merged ? ' attr-pop-merged' : '') + '"><span class="attr-pop-badge">관광지</span>' +
-        (merged ? '<span class="attr-pop-name">' + esc(it.ko) + '</span><span class="attr-pop-zh">' + esc(it.zh) + '</span>' : '<span class="attr-pop-name">' + esc(it.ko) + '</span><span class="attr-pop-zh">' + esc(it.zh) + '</span>') +
+      // 기존 DB 관광지 스팟 팝업에 병합할 때는 제목·반응 버튼이 이미 위에 있으므로
+      // 관광지 배지 + 짧은 소개 + 안내 버튼만 넣는다(중복·가로 넘침 방지).
+      if (merged) {
+        return '<div class="attr-pop attr-pop-merged"><span class="attr-pop-badge">관광지</span>' +
+          (it.summary ? '<p class="attr-pop-desc">' + esc(it.summary) + '</p>' : '') +
+          '<a class="attr-pop-btn" href="' + entry.href + '">관광지 안내 보기 →</a>' + '</div>';
+      }
+      return '<div class="attr-pop"><span class="attr-pop-badge">관광지</span>' +
+        '<span class="attr-pop-name">' + esc(it.ko) + '</span><span class="attr-pop-zh">' + esc(it.zh) + '</span>' +
         (it.summary ? '<p class="attr-pop-desc">' + esc(it.summary) + '</p>' : '') +
         '<a class="attr-pop-btn" href="' + entry.href + '">관광지 안내 보기 →</a>' +
         activityLinks(entry.activities) +
@@ -199,6 +207,16 @@ function tfmHoverPopup(marker) {
       if (!el || el.querySelector(".attr-pop-merged")) return;
       var card = el.querySelector(".popup-card") || el.querySelector(".leaflet-popup-content");
       if (card) card.insertAdjacentHTML("beforeend", attractionBody(best, true));
+      // 병합으로 팝업이 길어진 뒤에 다시 위치를 맞춰, 모바일에서 팝업 윗부분이
+      // 검색창·필터 칩 뒤로 숨지 않게 한다(관광지 핀 팝업과 같은 상단 여백).
+      var mp = e.popup;
+      if (card && mp && typeof mp._adjustPan === "function") {
+        var prevTL = mp.options.autoPanPaddingTopLeft;
+        mp.options.autoPanPaddingTopLeft = L.point(8, window.innerWidth < 768 ? 150 : 140);
+        try { mp._adjustPan(); } catch (err) {}
+        mp.options.autoPanPaddingTopLeft = prevTL;
+        if (mp._updatePosition) { try { mp._updatePosition(); } catch (err2) {} }
+      }
     });
     // 맛집 지도에 관광지 카테고리로 등록된 곳(Supabase eats) 가운데 관광지 목록과 겹치지 않는 핀은
     // 맛집 팝업 모양 그대로라 설명이 없다. 이름 아래에 짧은 소개를 넣는다.

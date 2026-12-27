@@ -20,9 +20,31 @@
     return null;
   }
 
+  // 병합 블록(기존 DB 스팟 팝업 아래 관광지 안내)은 중복 제목을 빼서 .attr-pop-name이 없다.
+  // 안내 링크의 #id로 관광지를 찾아 소개 문구만 영어로 바꾼다.
+  function fixMerged(pop, D) {
+    var desc = pop.querySelector(".attr-pop-desc");
+    var link = pop.querySelector(".attr-pop-btn[href]");
+    if (!desc || !link) return;
+    var href = link.getAttribute("href") || "";
+    var hash = href.indexOf("#");
+    if (hash < 0) return;
+    var id = decodeURIComponent(href.slice(hash + 1));
+    for (var k in D.byKo) {
+      var hit = D.byKo[k];
+      if (hit && hit.id === id) {
+        if (hit.summary) desc.textContent = hit.summary;
+        return;
+      }
+    }
+  }
+
   function fixPopup(pop, D) {
     var nameEl = pop.querySelector(".attr-pop-name");
-    if (!nameEl) return;
+    if (!nameEl) {
+      if (pop.classList.contains("attr-pop-merged")) fixMerged(pop, D);
+      return;
+    }
     var ko = (nameEl.textContent || "").trim();
     var hit = D.byKo[ko];
     if (hit) {
