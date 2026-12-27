@@ -111,6 +111,8 @@
   function itemField(item, field) {
     const tr = enItem(item);
     if (tr && tr[field]) return tr[field];
+    // /en/activity translations store the location hint as "hint"
+    if (field === "location_hint" && tr && tr.hint) return tr.hint;
     return item ? item[field] : "";
   }
   function itemName(item) {
