@@ -1,4 +1,4 @@
-// 모든 Leaflet 지도에 js/attractions.js의 관광지를 갈색 관람차 핀(맛집 지도의 관광지 카테고리 핀과 같은 모양)으로 얹는다.
+// 모든 Leaflet 지도에 js/attractions.js의 관광지를 갈색 카메라 핀(맛집 지도의 관광지 카테고리 핀과 같은 모양)으로 얹는다.
 // worker.js가 leaflet.js 바로 뒤에 이 파일과 attractions.js를 끼워 넣으므로
 // 지도 스크립트가 L.map()을 부르기 전에 훅이 등록된다. 지역을 추가하면 자동으로 핀이 생긴다.
 (function () {
