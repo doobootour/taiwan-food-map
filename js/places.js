@@ -230,7 +230,7 @@
 
   // 쇼핑 분류 안의 우선 노출 규칙 (Chris, 2026-12-27)
   // - 누가크래커: 라뜰리에 루터스를 맨 앞
-  // - 차/주류: 차(茶) 가게 먼저, 그다음 주류 가게. 주류 중에서는 가품양주(카핀양주) 융캉제를 맨 앞
+  // - 차/주류: 차(茶) 가게 먼저, 그다음 주류 가게. 주류 중에서는 가품양주(짜핀양주) 융캉제를 맨 앞
   function isLiquorShop(item) {
     const sub = String((item && item.sub_category) || "");
     if (sub) return /주류|위스키|양주/.test(sub);
@@ -244,7 +244,7 @@
     if (cat === "누가크래커") return name.startsWith("라뜰리에") ? 0 : 1;
     if (cat === "차/주류") {
       if (!isLiquorShop(item)) return 0;
-      return name.startsWith("가품양주") || name.startsWith("카핀양주") ? 1 : 2;
+      return name.startsWith("가품양주") || name.startsWith("짜핀양주") ? 1 : 2;
     }
     return 0;
   }

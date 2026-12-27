@@ -122,7 +122,7 @@ function orderItems(items, kind) {
     if (kind !== "shopping") return 0;
     const cat = String(it.category || "").trim(); const name = String(it.name_ko || "").trim();
     if (cat === "누가크래커") return name.startsWith("라뜰리에") ? 0 : 1;
-    if (cat === "차/주류") { if (!isLiquor(it)) return 0; return name.startsWith("가품양주") || name.startsWith("카핀양주") ? 1 : 2; }
+    if (cat === "차/주류") { if (!isLiquor(it)) return 0; return name.startsWith("가품양주") || name.startsWith("짜핀양주") ? 1 : 2; }
     return 0;
   };
   const pinned = kind === "shopping" ? items.filter(it => it.region === "대만 전역" && it.category === "마트" && ["까르푸", "PX마트"].includes(String(it.name_ko || "").trim())) : [];
