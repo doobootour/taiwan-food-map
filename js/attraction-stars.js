@@ -70,7 +70,7 @@ function tfmHoverPopup(marker) {
     var group = L.layerGroup();
     var pinHtml = '<div class="spot-pin attr-pin"><span class="pin-ico"><span class="cat-ico" style="--cat-ico:url(/assets/icons/categories/attraction.svg)" aria-hidden="true"></span></span></div>';
     var icon = L.divIcon({ html: pinHtml, className: "", iconSize: [36, 36], iconAnchor: [18, 34], popupAnchor: [0, -30] });
-    var popupOpts = { className: "attr-popup", maxWidth: 280, minWidth: 0, offset: [0, -4], autoPan: true, autoPanPaddingTopLeft: L.point(8, window.innerWidth < 768 ? 150 : 70), autoPanPaddingBottomRight: L.point(window.innerWidth < 768 ? 16 : 24, window.innerWidth < 768 ? 60 : 24) };
+    var popupOpts = { className: "attr-popup", maxWidth: 280, minWidth: 0, offset: [0, -4], autoPan: true, autoPanPaddingTopLeft: L.point(8, window.innerWidth < 768 ? 150 : 140), autoPanPaddingBottomRight: L.point(window.innerWidth < 768 ? 16 : 24, window.innerWidth < 768 ? 60 : 24) };
     function distM(aLat, aLng, bLat, bLng) {
       var R = 6371000, t = Math.PI / 180;
       var dLat = (bLat - aLat) * t, dLng = (bLng - aLng) * t;
