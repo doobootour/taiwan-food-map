@@ -29697,6 +29697,362 @@
    },
    "method": "auto",
    "checked_at": "2026-12-27"
+  },
+  "1079": {
+   "name_zh": "FIERY COFFEE 中山天津店",
+   "address_zh": "104臺北市中山區正得里中山北路一段83巷5-11號",
+   "address_en": "104, Taipei City, Zhongshan District, Zhengde Village, Lane 83, Section 1, Zhongshan N Rd, 5-11號FIERY COFFEE 中山天津店",
+   "hours_summary": [
+    "월~목 오전 8:00~오후 4:00",
+    "금~일 오전 9:30~오후 5:30"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": {
+    "label": "중산역 中山站",
+    "zh": "中山站",
+    "distance": "350m",
+    "meters": 350
+   },
+   "menu": [
+    {
+     "name": "아메리카노(美式)"
+    },
+    {
+     "name": "키슈(鹹派)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 NT$200 이하 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$1-200",
+   "intro": "타이베이 中山區 中山北路一段83巷에 있는 카페예요. 중산역 中山站에서 직선 약 350m 거리예요. 구글 지도 기준 휴무일 없이 매일 열어요. 구글 리뷰에서는 아메리카노(美式)와 키슈(鹹派)가 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJu3HA-UypQjQRXX4u7f8GnFE",
+    "rating": 4.9,
+    "reviews": 349
+   },
+   "method": "polished",
+   "checked_at": "2026-12-28"
+  },
+  "1080": {
+   "name_zh": "三山燒肉 博愛店",
+   "address_zh": "804高雄市鼓山區明誠里博愛二路337號",
+   "address_en": "804, Kaohsiung City, Gushan District, Mingcheng Village, Bo-ai 2nd Rd, 337號三山燒肉 博愛店",
+   "hours_summary": [
+    "매일 오전 11:00~오전 2:00"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": {
+    "label": "쥐단역 巨蛋站",
+    "zh": "巨蛋站",
+    "distance": "350m",
+    "meters": 350
+   },
+   "menu": [],
+   "menu_source": "polished",
+   "price_range": "1인 NT$2,000 이상 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$2000+",
+   "intro": "가오슝 鼓山區 博愛二路에 있는 일본식 야키니쿠 식당이에요. 쥐단역 巨蛋站에서 직선 약 350m 거리예요. 구글 지도 기준 휴무일 없이 매일 열고, 자정을 넘겨 새벽 2시까지 영업해요.",
+   "google": {
+    "place_id": "ChIJh1reMgAFbjQRvguGtY0DPbI",
+    "rating": 4.9,
+    "reviews": 20623
+   },
+   "method": "polished",
+   "checked_at": "2026-12-28"
+  },
+  "1081": {
+   "name_zh": "真珠-台灣佳味 微風南山店",
+   "address_zh": "110臺北市信義區西村里松智路17號, Breeze Nan Shan, 5樓",
+   "address_en": "110, Taipei City, Xinyi District, Xicun Village, Songzhi Rd, 17號, Breeze Nan Shan, 真珠-台灣佳味 微風南山店5樓",
+   "hours_summary": [
+    "월~금 오전 11:30~오후 3:00, 오후 5:30~9:30",
+    "토~일 오전 11:00~오후 4:00, 오후 5:00~9:30"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": {
+    "label": "샹산역 象山站",
+    "zh": "象山站",
+    "distance": "350m",
+    "meters": 350
+   },
+   "menu": [
+    {
+     "name": "닭탕(雞湯)"
+    },
+    {
+     "name": "싼베이지(三杯雞)"
+    },
+    {
+     "name": "볶음 미펀(炒米粉)"
+    }
+   ],
+   "menu_source": "topics",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "타이베이 信義區 松智路 微風南山 5층에 있는 대만 요리 식당이에요. 샹산역 象山站에서 직선 약 350m 거리예요. 구글 지도 기준 휴무일 없이 매일 열어요. 구글 리뷰에서는 닭탕(雞湯), 싼베이지(三杯雞), 볶음 미펀(炒米粉)이 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJr_xr30urQjQR_o51snmM0Ss",
+    "rating": 4.7,
+    "reviews": 901
+   },
+   "method": "polished",
+   "checked_at": "2026-12-28"
+  },
+  "1082": {
+   "name_zh": "欣葉・鐘菜",
+   "address_zh": "10491臺北市中山區金泰里樂群二路199號",
+   "address_en": "Shin Yeh Taiwanese Signature, No. 199號, Lequn 2nd Rd, Jintai Village, Zhongshan District, Taipei City, 10491",
+   "hours_summary": [
+    "매일 오전 11:30~오후 3:00, 오후 5:00~9:30"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": {
+    "label": "劍南路站",
+    "zh": "劍南路站",
+    "distance": "600m",
+    "meters": 600
+   },
+   "menu": [
+    {
+     "name": "행인차(杏仁茶)"
+    },
+    {
+     "name": "병어(鯧魚)"
+    },
+    {
+     "name": "굴 튀김 커다(蚵嗲)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "타이베이 中山區 樂群二路에 있는 대만 요리 식당이에요. 劍南路站에서 직선 약 600m 거리예요. 구글 지도 기준 휴무일 없이 매일 열어요. 구글 리뷰에서는 행인차(杏仁茶), 병어(鯧魚), 굴 튀김 커다(蚵嗲)가 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJZ_PFctytQjQRH86SUgMyWG4",
+    "rating": 4.4,
+    "reviews": 1512
+   },
+   "method": "polished",
+   "checked_at": "2026-12-28"
+  },
+  "1083": {
+   "name_zh": "欣葉台菜 信義新天地A9店",
+   "address_zh": "110臺北市信義區西村里松壽路9號8樓",
+   "address_en": "8樓 Shin Yeh Mitsukoshi Xinyi Place A9 Restaurant, No. 9號, Songshou Rd, Xicun Village, Xinyi District, Taipei City, 110",
+   "hours_summary": [
+    "매일 오전 11:00~오후 2:30, 오후 5:00~9:30"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": {
+    "label": "샹산역 象山站",
+    "zh": "象山站",
+    "distance": "500m",
+    "meters": 500
+   },
+   "menu": [
+    {
+     "name": "차이푸단(菜脯蛋)"
+    },
+    {
+     "name": "행인두부(杏仁豆腐)"
+    },
+    {
+     "name": "돼지 간(豬肝)"
+    }
+   ],
+   "menu_source": "topics",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "타이베이 信義區에 있는 대만 레스토랑이에요. 샹산역 象山站에서 직선 약 500m 거리예요. 구글 지도 기준 휴무일 없이 매일 열어요. 구글 리뷰에서는 차이푸단(菜脯蛋), 행인두부(杏仁豆腐), 돼지 간(豬肝) 등이 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJrSZypLCrQjQRdNWuZqKdwqM",
+    "rating": 4.2,
+    "reviews": 2458
+   },
+   "method": "polished",
+   "checked_at": "2026-12-28"
+  },
+  "1084": {
+   "name_zh": "喫飯食堂",
+   "address_zh": "106臺北市大安區永康街8巷5號",
+   "address_en": "喫飯食堂 Jiabon Taiwanese Table, No. 5號, Lane 8, Yongkang St, 大安區 Da’an District, Taipei City, 106",
+   "hours_summary": [
+    "매일 오전 11:30~오후 2:30, 오후 4:50~8:30"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": {
+    "label": "둥먼역 東門站",
+    "zh": "東門站",
+    "distance": "200m",
+    "meters": 200
+   },
+   "menu": [
+    {
+     "name": "돼지 간(豬肝)"
+    },
+    {
+     "name": "라드 비빔밥(豬油拌飯)"
+    },
+    {
+     "name": "동파육(東坡肉)"
+    }
+   ],
+   "menu_source": "topics",
+   "price_range": "1인 약 NT$400~600 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$400-600",
+   "intro": "타이베이 大安區에 있는 대만 레스토랑이에요. 둥먼역 東門站에서 직선 약 200m 거리예요. 구글 지도 기준 휴무일 없이 매일 열어요. 구글 리뷰에서는 돼지 간(豬肝), 라드 비빔밥(豬油拌飯), 동파육(東坡肉) 등이 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJv7oLPIypQjQRzqh7ryK1me0",
+    "rating": 4,
+    "reviews": 2321
+   },
+   "method": "polished",
+   "checked_at": "2026-12-28"
+  },
+  "1085": {
+   "name_zh": "林師傅鐵板燒",
+   "address_zh": "800高雄市新興區正氣里青年一路254號",
+   "address_en": "800, Kaohsiung City, Sinsing District, Zhengqi Village, Qingnian 1st Rd, 254號林師傅鐵板燒",
+   "hours_summary": [
+    "화~일 오전 11:30~오후 2:00, 오후 5:00~9:30"
+   ],
+   "closed_days": "월요일",
+   "mrt": {
+    "label": "중양공원역 中央公園站",
+    "zh": "中央公園站",
+    "distance": "750m",
+    "meters": 750
+   },
+   "menu": [
+    {
+     "name": "닭다리(雞腿)"
+    },
+    {
+     "name": "연어(鮭魚)"
+    },
+    {
+     "name": "새우(草蝦)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 약 NT$200~400 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$200-400",
+   "intro": "가오슝 新興區 青年一路에 있는 철판구이 식당이에요. 중양공원역 中央公園站에서 직선 약 750m 거리예요. 구글 지도 기준 월요일은 쉬어요. 구글 리뷰에서는 닭다리(雞腿), 연어(鮭魚), 새우(草蝦)가 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJm-OsxIQEbjQR3fOLQkXMer8",
+    "rating": 4.6,
+    "reviews": 285
+   },
+   "method": "polished",
+   "checked_at": "2026-12-28"
+  },
+  "1086": {
+   "name_zh": "三牛牛肉麵",
+   "address_zh": "813高雄市左營區埤東里勝利路85號",
+   "address_en": "삼우우육면 No. 85號, Shengli Rd, Pidong Village, Zuoying District, Kaohsiung City, 813",
+   "hours_summary": [
+    "월 오전 11:00~오후 3:00, 오후 5:00~8:30",
+    "수~금 오전 11:00~오후 3:00, 오후 5:00~8:30",
+    "토~일 오전 11:00~오후 8:30"
+   ],
+   "closed_days": "화요일",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "수제비(麵疙瘩)"
+    },
+    {
+     "name": "만두(餃子)"
+    },
+    {
+     "name": "砂鍋"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 NT$200 이하 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$1-200",
+   "intro": "가오슝 左營區 勝利路에 있는 우육면 가게예요. 구글 지도 기준 화요일은 쉬어요. 구글 리뷰에서는 수제비(麵疙瘩), 만두(餃子), 砂鍋가 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJax6_QKEFbjQRwZvaMuD3-yI",
+    "rating": 4.2,
+    "reviews": 8223
+   },
+   "method": "polished",
+   "checked_at": "2026-12-28"
+  },
+  "1087": {
+   "name_zh": "上海生煎湯包",
+   "address_zh": "807高雄市三民區德智里熱河一街208號",
+   "address_en": "Shanghai Sheng Jian Bun, No. 208號, Rehe 1st St, Dezhi Village, Sanmin District, Kaohsiung City, 807",
+   "hours_summary": [
+    "화~토 오전 11:30~오후 2:30, 오후 3:30~8:00"
+   ],
+   "closed_days": "월요일, 일요일",
+   "mrt": {
+    "label": "後驛站",
+    "zh": "後驛站",
+    "distance": "700m",
+    "meters": 700
+   },
+   "menu": [
+    {
+     "name": "성젠바오(生煎包)"
+    },
+    {
+     "name": "유부(油豆腐)"
+    },
+    {
+     "name": "두부탕(豆腐湯)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 NT$200 이하 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$1-200",
+   "intro": "가오슝 三民區 熱河一街에 있는 성젠바오 가게예요. 後驛站에서 직선 약 700m 거리예요. 구글 지도 기준 월요일과 일요일은 쉬어요. 구글 리뷰에서는 성젠바오(生煎包), 유부(油豆腐), 두부탕(豆腐湯)이 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJq5IQzPEEbjQRsz6XRGAplVE",
+    "rating": 4.1,
+    "reviews": 4473
+   },
+   "method": "polished",
+   "checked_at": "2026-12-28"
+  },
+  "1088": {
+   "name_zh": "自強路大腸蚵仔麵線",
+   "address_zh": "801高雄市前金區北金里自強一路154-1號",
+   "address_en": "801, Kaohsiung City, Qianjin District, Beijin Village, Ziqiang 1st Rd, 154-1號 곱창국수",
+   "hours_summary": [
+    "화~토 오전 7:00~오후 2:00"
+   ],
+   "closed_days": "월요일, 일요일",
+   "mrt": {
+    "label": "前金站",
+    "zh": "前金站",
+    "distance": "500m",
+    "meters": 500
+   },
+   "menu": [
+    {
+     "name": "피단(皮蛋)"
+    },
+    {
+     "name": "취두부(臭豆腐)"
+    },
+    {
+     "name": "오리 선지(鴨血)"
+    }
+   ],
+   "menu_source": "topics",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "가오슝 前金區 自強一路에 있는 곱창·굴 면선 가게예요. 前金站에서 직선 약 500m 거리예요. 구글 지도 기준 월요일과 일요일은 쉬어요. 구글 리뷰에서는 피단(皮蛋), 취두부(臭豆腐), 오리 선지(鴨血)가 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJ31ihYesFbjQRszEXbPJ80Xo",
+    "rating": 4.7,
+    "reviews": 238
+   },
+   "method": "polished",
+   "checked_at": "2026-12-28"
   }
  },
  "skipped": {
