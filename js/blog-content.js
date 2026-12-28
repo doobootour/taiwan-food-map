@@ -19,6 +19,28 @@
 
 const BLOG_LIST = [
   {
+    "slug": "taiwan-restaurant-one-dish-per-person-minimum-order",
+    "date": "2026-12-28",
+    "image": "assets/images/blog/taiwan-restaurant-one-dish-per-person-minimum-order-cover.jpg",
+    "regions": [
+      "taipei",
+      "kaohsiung",
+      "tainan"
+    ],
+    "ko": {
+      "eyebrow": "대만 여행 정보 · 주문 규칙",
+      "title": "대만 식당, 1인 1메뉴가 필수일까? 둘이서 한 접시만 시켜도 될까",
+      "desc": "대만에는 사람 수만큼 메뉴를 시켜야 한다는 공통 규칙은 없어요. 가게가 정하는 최저소비(低消)가 1인 기준인지 테이블 기준인지, 어디에 적혀 있는지, 둘이 한 접시를 나눠도 되는 경우를 정리했어요.",
+      "meta": "대만 전국 · 주문 규칙"
+    },
+    "en": {
+      "eyebrow": "Taiwan Travel Guide · Ordering Rules",
+      "title": "Do Taiwan Restaurants Require One Dish per Person? Can Two People Share One Plate?",
+      "desc": "Taiwan has no nationwide rule that every diner must order a dish. Learn how a shop’s minimum charge (低消) works, whether it is per person or per table, where it is posted, and when two people can share one plate.",
+      "meta": "Taiwan-wide · Ordering Rules"
+    }
+  },
+  {
     "slug": "taiwan-christmas-new-year-day-restaurants-night-markets",
     "date": "2026-12-24",
     "image": "assets/images/blog/taiwan-christmas-new-year-day-restaurants-night-markets-cover.jpg",
@@ -2172,6 +2194,244 @@ const BLOG_LIST = [
 ];
 
 const BLOG_POSTS = {
+  "taiwan-restaurant-one-dish-per-person-minimum-order": {
+    "ko": {
+      "pageTitle": "대만 식당 1인 1메뉴 필수일까? 둘이서 한 접시만 시켜도 될까",
+      "metaDescription": "대만 식당에 1인 1메뉴를 의무로 하는 공통 규칙은 없어요. 최저소비(低消)가 1인 음료·금액인지 테이블 금액인지, 훠궈·카페·간식집에서 어떻게 다른지, 안내문을 어디서 확인하는지 정리했어요.",
+      "ogTitle": "대만 식당, 1인 1메뉴가 필수일까? 둘이서 한 접시만 시켜도 될까",
+      "eyebrow": "대만 여행 정보 · 주문 규칙",
+      "title": "대만 식당, 1인 1메뉴가 필수일까? 둘이서 한 접시만 시켜도 될까",
+      "dek": "사람 수만큼 메뉴를 시켜야 하는지는 대만 전체에 정해진 규칙이 아니라, 가게가 최저소비(低消)를 두었는지에 달려 있어요. 앉기 전에 안내문만 확인하면 둘이서 한 접시를 나눠도 되는지 바로 알 수 있어요.",
+      "metaAuthor": "나만 아는 대만맛집 편집팀",
+      "metaTopic": "여행 정보 · 주문 규칙",
+      "intro": "둘이 식당에 들어가 먹고 싶은 메뉴가 하나뿐일 때, 한 접시만 시켜도 되는지 망설이게 돼요. 대만에는 모든 식당이 1인 1메뉴를 받아야 한다는 공통 규칙은 없어요. 대신 가게가 최저소비, 중국어로 低消(디샤오)를 정해 둘 수 있어요. 이 기준은 1인당 음료 한 잔일 수도, 1인당 금액일 수도, 테이블당 금액일 수도 있어서, 사람 수와 주문 개수를 똑같이 맞출 필요는 가게마다 달라요.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-restaurant-one-dish-per-person-minimum-order-cover.jpg",
+          "caption": "대만 식당의 원탁. 여럿이 둘러앉아 음식을 나눠 먹는 자리예요."
+        },
+        {
+          "type": "h2",
+          "text": "01 · 1인 1메뉴는 법이 아니라 가게가 정하는 이용 조건이에요"
+        },
+        {
+          "type": "p",
+          "html": "대만 소비자 관련 안내에서도 低消는 가게가 정하는 <strong>최저 소비</strong>로 설명돼요. 금액으로 정할 수도 있고, 1인 1음료처럼 품목으로 정할 수도 있어요. 손님이 미리 알 수 있게 분명하게 표시해야 한다는 점이 함께 이야기돼요. 그래서 “대만 식당은 무조건 1인 1메뉴”라고 외우기보다, <strong>이 가게에 低消가 있는지, 있다면 누구 기준인지</strong>를 보는 편이 정확해요."
+        },
+        {
+          "type": "p",
+          "html": "회전이 빠른 간식집이나 빙수집은 최저소비를 두지 않는 경우가 많고, 오래 앉아 있는 카페·훠궈·일반 식당은 두는 경우가 더 많다는 현지 보도도 있어요. 같은 훠궈라도 1인 1솥을 요구하는 곳과, 테이블 전체 금액만 보는 곳이 갈릴 수 있어요."
+        },
+        {
+          "type": "h2",
+          "text": "02 · 가게 유형별로 기준이 달라요"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "간식",
+              "b": "면·덮밥·간식집 — 보통 시킨 만큼만",
+              "desc": "한 그릇 단위로 먹고 금방 자리를 비우는 가게는 사람 수만큼 주문하라는 안내가 없는 경우가 많아요. 다만 가게가 따로 적어 두었다면 그 안내가 우선이에요."
+            },
+            {
+              "mark": "카페",
+              "b": "카페·찻집 — 1인 1음료인 곳이 있음",
+              "desc": "자리를 오래 쓰는 카페는 1인당 음료 한 잔을 최저소비로 두는 경우가 있어요. 둘이 디저트 하나만 나누고 오래 앉아 있으려면, 음료를 각자 시켜야 하는지 먼저 보세요."
+            },
+            {
+              "mark": "훠궈",
+              "b": "훠궈 — 1인 1솥 또는 테이블 최저금액",
+              "desc": "훠궈는 1인 1鍋처럼 사람마다 솥을 시키는 방식과, 테이블당 최저 금액을 두는 방식이 있어요. 예를 들어 훠궈 체인 鼎王(딩왕)의 공식 안내에는 테이블당 최저소비 650元, 서비스료 10% 별도라고 적혀 있어요. 사람마다 한 메뉴가 아니라 한 테이블 기준이에요. 지점과 시기에 따라 달라질 수 있으니 방문하는 매장 안내를 확인하세요."
+            },
+            {
+              "mark": "식당",
+              "b": "일반 식당·룸 — 테이블 최저금액인 경우가 있음",
+              "desc": "여럿이 나눠 먹는 대만 요리는 접시를 사람 수에 맞추기보다, 룸이나 특정 시간대에 테이블 최저금액을 두는 곳이 있어요. 둘이서 요리 몇 가지를 나눠 먹는 것 자체는 흔한 방식이에요."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "훠궈 메뉴가 궁금하면 <a href=\"/taipei-hotpot\">타이베이 훠궈</a>와 <a href=\"/category-hotpot\">훠궈 카테고리</a>에서 가게를 볼 수 있고, 오래 앉는 카페는 <a href=\"/taipei-cafe\">타이베이 카페</a> 목록에서 위치를 확인할 수 있어요."
+        },
+        {
+          "type": "h2",
+          "text": "03 · 둘이서 한 접시만 시켜도 될까"
+        },
+        {
+          "type": "p",
+          "html": "低消가 없는 가게라면 둘이 한 접시를 나눠 먹는 것 자체가 금지된 행동은 아니에요. 반대로 1인 1음료나 1인 1솥이라고 적혀 있으면, 접시 하나를 나눠도 그 기준은 채워야 해요. 테이블당 금액이라면 두 사람이 시킨 금액의 합이 그 기준을 넘으면 되고, 메뉴 개수를 사람 수에 맞출 필요는 없어요."
+        },
+        {
+          "type": "p",
+          "html": "애매하면 앉기 전에 직원에게 물어보면 돼요. “我們兩個人，可以只點一份嗎?”는 “저희 두 명인데 한 개만 시켜도 될까요?”라는 뜻이고, “有低消嗎?”는 “최저소비가 있나요?”라는 뜻이에요. 메뉴판 글자가 어렵다면 <a href=\"/blog-taiwan-food-menu-chinese-words\">대만 메뉴판 중국어 단어</a>와 <a href=\"/blog-taiwan-google-translate-camera-menu\">번역 앱 카메라로 메뉴 읽기</a>를 같이 보면 안내 문구를 찾기 쉬워요."
+        },
+        {
+          "type": "h2",
+          "text": "04 · 최저소비 안내는 어디에 적혀 있을까"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "입구",
+              "b": "입구·계산대 안내문",
+              "desc": "低消, 每人低消(1인 최저소비), 每桌低消(테이블 최저소비), 一人一鍋(1인 1솥) 같은 문구를 먼저 보세요."
+            },
+            {
+              "mark": "메뉴",
+              "b": "메뉴판 아래·주문지",
+              "desc": "메뉴 맨 아래나 주문 용지 귀퉁이에 작은 글씨로 적혀 있는 경우가 있어요."
+            },
+            {
+              "mark": "온라인",
+              "b": "구글맵·공식 SNS",
+              "desc": "매장 소개나 최근 공지에 최저소비가 적혀 있기도 해요. 안내가 안 보이면 직원에게 확인하는 것이 가장 빨라요."
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "대만 식당에 사람 수만큼 메뉴를 시켜야 한다는 공통 규칙은 없어요. 가게가 低消를 두었다면 그 기준이 1인인지 테이블인지 확인하고, 안내가 없으면 둘이 한 접시를 나눠도 되는지 직원에게 물어보면 돼요."
+        },
+        {
+          "type": "p",
+          "html": "혼자 먹거나 적게 먹고 싶을 때는 1인 솥 훠궈, 면·덮밥 한 그릇, 야시장에서 조금씩 사 먹는 방식이 편해요. 뷔페·도시락처럼 1인 단위로 계산하는 형태는 <a href=\"/blog-taiwan-zizhucan-buffet-bento-search\">대만 자조찬·뷔페·도시락 찾기</a>에 정리되어 있어요. 지역별 식당과 위치는 <a href=\"/map\">맛집지도</a>와 <a href=\"/region-taipei\">타이베이 맛집</a>에서 볼 수 있어요."
+        },
+        {
+          "type": "note",
+          "text": "최저소비의 금액과 1인·테이블 기준은 가게와 지점, 시간대에 따라 달라질 수 있어요. 방문하는 매장의 안내문과 직원 안내를 기준으로 확인해 주세요. 대표 사진: Ralff Nestor Nacor · CC BY-SA 4.0"
+        },
+        {
+          "type": "cta",
+          "title": "대만 지역별 맛집 지도에서 바로 찾기",
+          "desc": "타이베이·가오슝·타이난 등 지역별로 등록된 식당과 구글맵 위치를 한눈에 확인해 보세요.",
+          "btn": "지도 열기 →",
+          "href": "/map"
+        }
+      ]
+    },
+    "en": {
+      "pageTitle": "Do Taiwan Restaurants Require One Dish per Person? Sharing One Plate",
+      "metaDescription": "Taiwan has no nationwide rule that every diner must order one dish. See how a minimum charge (低消) can be one drink per person, an amount per person, or an amount per table, and where shops post it.",
+      "ogTitle": "Do Taiwan Restaurants Require One Dish per Person? Can Two People Share One Plate?",
+      "eyebrow": "Taiwan Travel Guide · Ordering Rules",
+      "title": "Do Taiwan Restaurants Require One Dish per Person? Can Two People Share One Plate?",
+      "dek": "Whether you must order one item each is not a rule for all of Taiwan. It depends on whether the shop sets a minimum charge (低消). Checking the notice before you sit down tells you if two people can share one plate.",
+      "metaAuthor": "TaiwanBite Editorial Team",
+      "metaTopic": "Travel Info · Ordering Rules",
+      "intro": "When two people sit down and only one dish looks appealing, it is natural to wonder whether ordering just that one plate is allowed. Taiwan has no common rule that every restaurant must sell one dish per person. A shop may set its own minimum spend, called 低消. That minimum can be one drink per person, an amount per person, or an amount for the whole table, so matching the number of dishes to the number of diners depends on the shop.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-restaurant-one-dish-per-person-minimum-order-cover.jpg",
+          "caption": "A round table set for a shared meal in a Taiwanese restaurant."
+        },
+        {
+          "type": "h2",
+          "text": "01 · One Dish per Person Is a Shop Rule, Not a Law"
+        },
+        {
+          "type": "p",
+          "html": "Consumer guidance in Taiwan describes 低消 as a <strong>minimum charge</strong> set by the shop. It can be a money amount, or an item such as one drink per person. The same guidance says the rule should be posted clearly so customers can see it in advance. Instead of assuming every restaurant requires one dish each, check <strong>whether this shop has a 低消, and whether it applies per person or per table</strong>."
+        },
+        {
+          "type": "p",
+          "html": "Local reporting notes that snack shops and ice shops, where tables turn over quickly, often have no minimum, while cafes, hot pot restaurants, and sit-down restaurants are more likely to set one. Even among hot pot shops, some ask for one pot per person and others only look at a table total."
+        },
+        {
+          "type": "h2",
+          "text": "02 · The Rule Changes by Type of Shop"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "Snacks",
+              "b": "Noodles, rice plates, snack shops — usually order what you want",
+              "desc": "Places built around one bowl, where people leave quickly, often have no notice requiring one order per person. If a shop does post a rule, that notice comes first."
+            },
+            {
+              "mark": "Cafes",
+              "b": "Cafes and tea houses — sometimes one drink per person",
+              "desc": "A cafe where people stay a long time may set one drink per person as the minimum. If two people want to share one dessert and linger, check whether each person needs a drink."
+            },
+            {
+              "mark": "Hot pot",
+              "b": "Hot pot — one pot per person, or a table minimum",
+              "desc": "Hot pot shops may require one pot (一人一鍋) per diner, or set a minimum for the table. The official FAQ of the hot pot chain 鼎王 (Ding Wang), for example, says the minimum is NT$650 per table, with a 10% service charge extra. That is a table rule, not one dish per person. Branches and dates can differ, so check the shop you visit."
+            },
+            {
+              "mark": "Meals",
+              "b": "Sit-down restaurants and private rooms — sometimes a table minimum",
+              "desc": "Taiwanese dishes are often shared, so the number of plates does not have to match the number of people. Some rooms or time slots use a table minimum instead."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "For hot pot options, see the <a href=\"/en/category-hotpot\">hot pot category</a> and the <a href=\"/en/region-taipei\">Taipei restaurant list</a>."
+        },
+        {
+          "type": "h2",
+          "text": "03 · Can Two People Order Only One Plate?"
+        },
+        {
+          "type": "p",
+          "html": "If the shop has no 低消, sharing one plate between two people is not forbidden by a general rule. If the notice says one drink per person or one pot per person, sharing a plate does not replace that minimum. If the minimum is an amount for the table, the total of what the two of you order needs to reach it, and the number of dishes does not need to match the number of people."
+        },
+        {
+          "type": "p",
+          "html": "If it is unclear, ask before you sit down. “我們兩個人，可以只點一份嗎?” means “There are two of us — can we order just one portion?” and “有低消嗎?” means “Is there a minimum charge?” For menu wording, see <a href=\"/en/blog-taiwan-food-menu-chinese-words\">Chinese words on Taiwan menus</a>."
+        },
+        {
+          "type": "h2",
+          "text": "04 · Where the Minimum Charge Is Posted"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "Door",
+              "b": "Entrance or counter notice",
+              "desc": "Look for 低消, 每人低消 (minimum per person), 每桌低消 (minimum per table), or 一人一鍋 (one pot per person)."
+            },
+            {
+              "mark": "Menu",
+              "b": "Bottom of the menu or order slip",
+              "desc": "The rule is sometimes printed in small type at the bottom of the menu or on the corner of the order sheet."
+            },
+            {
+              "mark": "Online",
+              "b": "Google Maps or the shop’s social posts",
+              "desc": "A shop description or recent post may mention the minimum. If nothing is posted, asking staff is the fastest check."
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "Taiwan has no common rule that you must order one dish per person. If a shop sets a 低消, check whether it is per person or per table. If nothing is posted, ask staff whether two people can share one plate."
+        },
+        {
+          "type": "p",
+          "html": "If you are eating alone or want a smaller meal, a one-person hot pot, a single bowl of noodles or rice, or small portions at a night market are easy choices. If you want a meal priced per person, such as a buffet or bento, the <a href=\"/en/map\">food map</a> shows nearby options. Restaurant locations by area are on the <a href=\"/en/map\">food map</a> and the <a href=\"/en/region-taipei\">Taipei restaurant list</a>."
+        },
+        {
+          "type": "note",
+          "text": "Minimum amounts and whether they apply per person or per table can differ by shop, branch, and time of day. Follow the notice and the staff at the shop you visit. Cover photo: Ralff Nestor Nacor · CC BY-SA 4.0"
+        },
+        {
+          "type": "cta",
+          "title": "Find restaurants on the Taiwan food map",
+          "desc": "See listed restaurants and Google Maps locations by area, including Taipei, Kaohsiung, and Tainan.",
+          "btn": "Open the map →",
+          "href": "/en/map"
+        }
+      ]
+    }
+  },
   "taiwan-christmas-new-year-day-restaurants-night-markets": {
     "ko": {
       "pageTitle": "크리스마스·1월 1일 대만 식당·야시장 영업 여부 | 2026~2027 휴무 확인법",
