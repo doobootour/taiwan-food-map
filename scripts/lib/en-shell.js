@@ -50,6 +50,25 @@ function applyLangSwitcher(html, koHref, enHref, activeLang) {
   return out;
 }
 
+// English footer "Explore": Food Map, Activities, Shopping, Blog (no Korean-only reservation links).
+// "Add a Spot" points at the English map.
+function normalizeEnglishFooter(html) {
+  const items = [
+    '<li><a href="/en#categories" data-i18n="footer_categories">Find Spots</a></li>',
+    '<li><a href="/en#regions" data-i18n="footer_regions">Explore by Region</a></li>',
+    '<li><a href="/en/map" data-i18n="footer_map">Food Map</a></li>',
+    '<li><a href="/en/activity" data-i18n="footer_activity">Activities</a></li>',
+    '<li><a href="/en/shopping" data-i18n="footer_shopping">Shopping</a></li>',
+    '<li><a href="/en/blog" data-i18n="footer_blog">Blog</a></li>',
+  ];
+  let out = html.replace(
+    /(<h4 data-i18n="footer_explore">[^<]*<\/h4>\s*<ul>)[\s\S]*?(\s*<\/ul>)/,
+    (m, open, close) => open + "\n" + items.map(x => "          " + x).join("\n") + close
+  );
+  out = out.replace(/<a href="\/map" data-i18n="footer_register">/g, '<a href="/en/map" data-i18n="footer_register">');
+  return out;
+}
+
 function englishSiteNav(html, active) {
   const items = [
     ["home", "/en", "nav_home", "Home"],
@@ -65,6 +84,7 @@ function englishSiteNav(html, active) {
   let out = html.replace(/<nav id="site-nav">[\s\S]*?<\/nav>/, `<nav id="site-nav">\n${links}\n    </nav>`);
   // Footer "Map" link on English pages goes to the English map.
   out = out.replace(/<a href="\/map" data-i18n="footer_map">[^<]*<\/a>/g, '<a href="/en/map" data-i18n="footer_map">Food Map</a>');
+  out = normalizeEnglishFooter(out);
   return out;
 }
 
@@ -148,6 +168,7 @@ module.exports = {
   ensureHreflang,
   applyLangSwitcher,
   englishSiteNav,
+  normalizeEnglishFooter,
   pointHubLinksAtEnglish,
   loadEnglishDict,
   bakeEnglishCopy,

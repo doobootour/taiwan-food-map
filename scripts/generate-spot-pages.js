@@ -16,7 +16,7 @@ const { isIndexableSpot } = require("./lib/indexable");
 
 const root = path.join(__dirname, "..");
 const SITE = "https://taiwanbite.com";
-const ASSET_V = "1794023100";
+const ASSET_V = "20261228nav";
 const MIN_COMBO_SPOTS = 3;
 
 function loadGlobals(files) {
@@ -168,6 +168,7 @@ ${robots ? `<meta name="robots" content="${robots}" />\n` : ""}<meta property="o
       <a href="/activity" data-i18n="nav_activity">체험/액티비티</a>
       <a href="/shopping" data-i18n="nav_shopping">쇼핑</a>
       <a href="/blog" data-i18n="nav_blog">블로그</a>
+      <a href="/reservation-board" data-i18n="nav_reservation_board">예약게시판</a>
     </nav>
 
     <div class="header-right">
@@ -203,8 +204,12 @@ ${bodyHtml}
         <ul>
           <li><a href="/#categories" data-i18n="footer_categories">카테고리</a></li>
           <li><a href="/#regions" data-i18n="footer_regions">지역별 탐험</a></li>
-          <li><a href="/map" data-i18n="footer_map">지도</a></li>
+          <li><a href="/map" data-i18n="footer_map">맛집지도</a></li>
+          <li><a href="/activity" data-i18n="footer_activity">체험/액티비티</a></li>
+          <li><a href="/shopping" data-i18n="footer_shopping">쇼핑</a></li>
           <li><a href="/blog" data-i18n="footer_blog">블로그</a></li>
+          <li><a href="/reservation" data-i18n="footer_reservation">식당 예약대행</a></li>
+          <li><a href="/reservation-board" data-i18n="footer_reservation_board">예약게시판</a></li>
         </ul>
       </div>
       <div class="footer-col">

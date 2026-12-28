@@ -61,17 +61,9 @@ export default {
 function withInjectedAssets(response, url = new URL("https://taiwanbite.com/en")) {
     // 관광지 핀 마커: leaflet.js를 쓰는 모든 페이지에 attractions.js + attraction-stars.js를 붙인다.
     // HTML 파일을 직접 고치지 않으므로 03:00 재생성 뒤에도 유지된다.
-    // 예약게시판(/reservation-board) 메뉴는 블로그 앞에, 식당 예약대행(/reservation) 푸터 링크는 블로그 뒤에 붙인다. 정적 HTML 재생성과 무관하게 유지.
+    // 상단 메뉴 예약게시판(/reservation-board)과 푸터의 식당 예약대행·예약게시판 링크는 정적 HTML에 직접 들어 있다(2026-12-28). 여기서 덧붙이면 중복되므로 주입하지 않는다.
     const isEn = url.pathname === "/en" || url.pathname.startsWith("/en/");
     let rewriter = new HTMLRewriter();
-    if (!isEn) {
-      rewriter = rewriter
-        .on('footer a[data-i18n="footer_blog"]', {
-          element(el) {
-            el.after('</li><li><a href="/reservation" data-i18n="footer_reservation">식당 예약대행</a></li><li><a href="/reservation-board" data-i18n="nav_reservation">예약게시판</a>', { html: true });
-          },
-        });
-    }
     // 방문객 원클릭 반응 버튼(가봤어요/가고싶어요/강추): 맛집 지도 팝업(home-map/map)과
     // /activity·/shopping 카드(places)를 그리는 스크립트 바로 앞에 reactions.js/css를 붙인다.
     // HTML 파일을 직접 고치지 않으므로 정적 페이지 재생성 뒤에도 유지된다.

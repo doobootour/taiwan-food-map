@@ -59,6 +59,8 @@ function commonEnglish(html, kind) {
   out = out.replace(/<li><a href="\/shopping">쇼핑리스트<\/a><\/li>/g, '<li><a href="/en/shopping">Shopping</a></li>');
   out = out.replace(/href="\/blog"/g, 'href="/en/blog"');
   out = out.replace(/href="\/map(\?add=1)?"/g, 'href="/en/map$1"');
+  // Explore footer: Food Map + Activities + Shopping, no Korean-only reservation links; Add a Spot -> /en/map.
+  out = shell.normalizeEnglishFooter(out);
 
   return shell.rootAbsoluteLocalAssets(out);
 }

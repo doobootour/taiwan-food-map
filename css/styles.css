@@ -164,6 +164,20 @@ h1, h2, h3, h4, .display {
   transition: background 0.18s ease, color 0.18s ease;
 }
 #site-nav a:hover, #site-nav a.active { background: var(--surface-alt); color: var(--terracotta-dark); }
+/* 6개 메뉴(예약게시판 추가): 좁은 PC·태블릿 가로에서 메뉴 글자가 두 줄로 꺾이지 않게 한다. */
+#site-nav { flex: 0 0 auto; }
+#site-nav a { white-space: nowrap; }
+@media (min-width: 721px) and (max-width: 1180px) {
+  #site-nav { gap: 2px; }
+  #site-nav a { padding: 10px 11px; }
+  #site-header .wrap { gap: 12px; }
+}
+@media (min-width: 721px) and (max-width: 900px) {
+  #site-nav a { padding: 9px 8px; font-size: 13.5px; }
+  #site-header .brand .name small { display: none; }
+  #site-header .wrap { gap: 8px; }
+  .header-right { gap: 6px; }
+}
 
 .header-right { display: flex; align-items: center; gap: 10px; }
 .lang-switch { position: relative; }
