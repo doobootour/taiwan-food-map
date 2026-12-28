@@ -255,7 +255,7 @@ function buildPlaces(kind) {
   });
 
   // English copy data before places.js
-  out = out.replace(/(<script src="\/js\/places\.js[^"]*"><\/script>)/, '<script src="/js/places-en.js?v=20261227en"></script>\n$1');
+  out = out.replace(/(<script src="\/js\/places\.js[^"]*"><\/script>)/, '<script src="/js/places-en.js?v=20261229beer"></script>\n$1');
 
   fs.writeFileSync(path.join(root, "en", `${kind}.html`), out);
   const left = (out.replace(/<script type="application\/json" id="initialPlacesData">[\s\S]*?<\/script>/, "").match(/[\uac00-\ud7a3]+/g) || []);

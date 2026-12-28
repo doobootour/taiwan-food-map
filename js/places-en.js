@@ -430,8 +430,8 @@
    "name": "Carrefour",
    "hint": "Carrefour stores across Taiwan",
    "review": "Carrefour stores around Taiwan are handy for buying souvenirs and snacks in one go, and each branch gathers its recommended items.",
-   "tip": "Lao Jiang nougat crackers · Eclipse lychee · snowflake crisps · egg rolls · 3:15 PM milk tea · bear air freshener · Darlie toothpaste · scallop hondashi · cooling sanitary pads · spinning magnets · limited-scent Snuggle sachets · I-Mei puffs · fried-egg chips · black pearl sheet masks · lemon wafers · strawberry jelly · Dr.Q konjac jelly · Kinmen Kaoliang liquor · I-Mei QQ chocolate balls · Kuai Kuai coconut corn sticks · Lay's durian potato chips · Doritos century egg flavor · Oreo Space Dunk soda flavor · Kotex regular sanitary pads · Ten Ren jasmine green tea · Ten Ren selected high mountain oolong · Kavalan Distillery Select",
-   "item_tip": "Lao Jiang nougat crackers · Eclipse lychee · snowflake crisps · egg rolls · 3:15 PM milk tea · bear air freshener · Darlie toothpaste · scallop hondashi · cooling sanitary pads · spinning magnets · limited-scent Snuggle sachets · I-Mei puffs · fried-egg chips · black pearl sheet masks · lemon wafers · strawberry jelly · Dr.Q konjac jelly · Kinmen Kaoliang liquor · I-Mei QQ chocolate balls · Kuai Kuai coconut corn sticks · Lay's durian potato chips · Doritos century egg flavor · Oreo Space Dunk soda flavor · Kotex regular sanitary pads · Ten Ren jasmine green tea · Ten Ren selected high mountain oolong · Kavalan Distillery Select",
+   "tip": "Lao Jiang nougat crackers · Eclipse lychee · snowflake crisps · egg rolls · 3:15 PM milk tea · bear air freshener · Darlie toothpaste · scallop hondashi · cooling sanitary pads · spinning magnets · limited-scent Snuggle sachets · I-Mei puffs · fried-egg chips · black pearl sheet masks · lemon wafers · strawberry jelly · Dr.Q konjac jelly · Kinmen Kaoliang liquor · I-Mei QQ chocolate balls · Kuai Kuai coconut corn sticks · Lay's durian potato chips · Doritos century egg flavor · Oreo Space Dunk soda flavor · Kotex regular sanitary pads · Ten Ren jasmine green tea · Ten Ren selected high mountain oolong · Kavalan Distillery Select · Taiwan Beer 18 Days fresh beer",
+   "item_tip": "Lao Jiang nougat crackers · Eclipse lychee · snowflake crisps · egg rolls · 3:15 PM milk tea · bear air freshener · Darlie toothpaste · scallop hondashi · cooling sanitary pads · spinning magnets · limited-scent Snuggle sachets · I-Mei puffs · fried-egg chips · black pearl sheet masks · lemon wafers · strawberry jelly · Dr.Q konjac jelly · Kinmen Kaoliang liquor · I-Mei QQ chocolate balls · Kuai Kuai coconut corn sticks · Lay's durian potato chips · Doritos century egg flavor · Oreo Space Dunk soda flavor · Kotex regular sanitary pads · Ten Ren jasmine green tea · Ten Ren selected high mountain oolong · Kavalan Distillery Select · Taiwan Beer 18 Days fresh beer",
    "location_hint": "Carrefour stores across Taiwan"
   },
   "22": {
@@ -494,8 +494,8 @@
    "name": "PX Mart",
    "hint": "PX Mart stores across Taiwan",
    "review": "PX Mart stores across Taiwan are great for stocking up on unusual-flavored snacks, toothpaste, and milk tea, more so than regular supermarkets.",
-   "tip": "Unusual-flavored snacks · salt toothpaste · Darlie toothpaste · 3:15 PM milk tea · Dr.Q konjac jelly · Ja Sheng brown sugar milk tea · Lay's Kyushu seaweed potato chips · My Shine Assam milk tea",
-   "item_tip": "Unusual-flavored snacks · salt toothpaste · Darlie toothpaste · 3:15 PM milk tea · Dr.Q konjac jelly · Ja Sheng brown sugar milk tea · Lay's Kyushu seaweed potato chips · My Shine Assam milk tea",
+   "tip": "Unusual-flavored snacks · salt toothpaste · Darlie toothpaste · 3:15 PM milk tea · Dr.Q konjac jelly · Ja Sheng brown sugar milk tea · Lay's Kyushu seaweed potato chips · My Shine Assam milk tea · Taiwan Beer 18 Days fresh beer",
+   "item_tip": "Unusual-flavored snacks · salt toothpaste · Darlie toothpaste · 3:15 PM milk tea · Dr.Q konjac jelly · Ja Sheng brown sugar milk tea · Lay's Kyushu seaweed potato chips · My Shine Assam milk tea · Taiwan Beer 18 Days fresh beer",
    "location_hint": "PX Mart stores across Taiwan"
   },
   "31": {
