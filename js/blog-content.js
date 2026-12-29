@@ -19,6 +19,50 @@
 
 const BLOG_LIST = [
   {
+    "slug": "taiwan-carrefour-recommended-shopping-list",
+    "date": "2026-12-29",
+    "image": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-cover.jpg",
+    "regions": [
+      "taipei",
+      "kaohsiung",
+      "tainan"
+    ],
+    "ko": {
+      "eyebrow": "대만 여행 가이드 · 쇼핑",
+      "title": "대만 까르푸 추천 쇼핑리스트 28가지",
+      "desc": "대만 까르푸에서 추천하는 쇼핑 품목 28가지를 중국어 표기, 맛과 특징, 누구에게 좋은지, 구매 팁으로 정리했어요.",
+      "meta": "대만 전국 · 쇼핑"
+    },
+    "en": {
+      "eyebrow": "Taiwan Travel Guide · Shopping",
+      "title": "28 Recommended Items to Buy at Carrefour in Taiwan",
+      "desc": "A list of 28 recommended shopping items at Carrefour in Taiwan, with Chinese names, taste and features, who each item suits, and buying tips.",
+      "meta": "Taiwan-wide · Shopping"
+    }
+  },
+  {
+    "slug": "taiwan-px-mart-recommended-shopping-list",
+    "date": "2026-12-29",
+    "image": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-cover.jpg",
+    "regions": [
+      "taipei",
+      "kaohsiung",
+      "tainan"
+    ],
+    "ko": {
+      "eyebrow": "대만 여행 가이드 · 쇼핑",
+      "title": "대만 PX마트 추천 쇼핑리스트 9가지",
+      "desc": "대만 PX마트에서 추천하는 쇼핑 품목 9가지를 중국어 표기, 맛과 특징, 누구에게 좋은지, 구매 팁으로 정리했어요.",
+      "meta": "대만 전국 · 쇼핑"
+    },
+    "en": {
+      "eyebrow": "Taiwan Travel Guide · Shopping",
+      "title": "9 Recommended Items to Buy at PX Mart in Taiwan",
+      "desc": "A list of 9 recommended shopping items at PX Mart in Taiwan, with Chinese names, taste and features, who each item suits, and buying tips.",
+      "meta": "Taiwan-wide · Shopping"
+    }
+  },
+  {
     "slug": "taiwan-restaurant-one-dish-per-person-minimum-order",
     "date": "2026-12-28",
     "image": "assets/images/blog/taiwan-restaurant-one-dish-per-person-minimum-order-cover.jpg",
@@ -2194,6 +2238,1234 @@ const BLOG_LIST = [
 ];
 
 const BLOG_POSTS = {
+  "taiwan-carrefour-recommended-shopping-list": {
+    "ko": {
+      "pageTitle": "대만 까르푸 쇼핑리스트 28가지 · 나만 아는 대만맛집",
+      "metaDescription": "대만 까르푸에서 추천하는 쇼핑 품목 28가지를 중국어 표기, 맛과 특징, 누구에게 좋은지, 구매 팁으로 정리했어요.",
+      "ogTitle": "대만 까르푸 추천 쇼핑리스트 28가지",
+      "eyebrow": "대만 여행 가이드 · 쇼핑",
+      "title": "대만 까르푸 추천 쇼핑리스트 28가지",
+      "dek": "까르푸 추천 품목을 누가크래커부터 18일 맥주까지 순서대로 살펴봐요.",
+      "metaAuthor": "나만 아는 대만맛집 편집팀",
+      "metaTopic": "여행 정보 · 쇼핑",
+      "intro": "대만 전역에 매장이 있는 까르푸(家樂福, Carrefour)는 기념품과 간식을 한 번에 사기 좋은 마트예요. 이 글에서는 쇼핑 페이지의 까르푸 추천 품목 28가지를 순서대로 정리했어요. 품목마다 중국어 표기, 맛과 특징, 누구에게 좋은지, 구매 팁을 적었어요.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-cover.jpg",
+          "caption": "타이베이 네이후의 까르푸 매장이에요."
+        },
+        {
+          "type": "h2",
+          "text": "01 · 품목별 정리"
+        },
+        {
+          "type": "h2",
+          "text": "라오지앙 누가크래커"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 老江紅茶牛奶 牛軋餅<br>가오슝의 老江紅茶牛奶(라오지앙)에서 파는 누가크래커로 알려진 제품이에요. 바삭한 크래커 사이에 쫀득한 누가(牛軋糖)를 끼운 형태이고, 짭짤한 크래커와 달콤한 누가가 함께 들어 있어요.<br><strong>누구에게 좋은지:</strong> 누가크래커를 선물로 챙기려는 분, 단짠 과자를 좋아하는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 까르푸에는 여러 브랜드의 누가크래커가 함께 있을 수 있어요. 포장의 브랜드명을 확인하고, 유통기한을 보고 고르세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-01.jpg",
+          "caption": "老江紅茶牛奶의 누가크래커예요."
+        },
+        {
+          "type": "h2",
+          "text": "이클립스 리치맛"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 易口舒 荔枝口味 (Eclipse)<br>리치 향이 나는 이클립스 츄잉 민트예요. 겉은 단단하고 속은 말랑한 식감이며, 박하 민트보다 과일 향이 앞에 나요.<br><strong>누구에게 좋은지:</strong> 상큼한 과일 향 캔디를 좋아하는 분, 작은 간식을 나눠 주려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 맛 이름이 포장에 적혀 있으니 리치(荔枝)인지 확인하고 고르세요. 여러 봉지를 사도 부피가 크지 않아요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-02.jpg",
+          "caption": "리치맛 이클립스 츄잉 민트예요. 사진은 해외 판매 포장이에요."
+        },
+        {
+          "type": "h2",
+          "text": "설화병"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 雪花餅<br>누가에 크래커와 견과·건과일을 섞어 만든 과자예요. 하얀 누가가 눈처럼 보여 설화병이라고 불러요. 겉은 바삭하고 속은 쫀득하며, 크랜베리·딸기 같은 맛이 있어요.<br><strong>누구에게 좋은지:</strong> 우유 향이 나는 단 과자를 좋아하는 분, 차와 함께 먹을 간식을 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 개별 포장 제품이 많아 나눠 주기 좋아요. 더운 날에는 눅눅해질 수 있으니 서늘한 곳에 두고, 유통기한을 확인하세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-03.jpg",
+          "caption": "설화병(雪花餅)이에요. 사진은 新東陽 제품이에요."
+        },
+        {
+          "type": "h2",
+          "text": "에그롤"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 蛋捲<br>달걀과 버터 반죽을 얇게 구워 돌돌 만 대만식 롤 과자예요. 바삭하고 고소하며 잘 부서져요. 참깨·김 같은 맛도 있어요.<br><strong>누구에게 좋은지:</strong> 무난한 간식을 찾는 분, 차와 함께 먹을 과자를 고르는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 잘 부서지므로 캐리어 안에서 옷 사이에 넣어 주세요. 선물용이라면 통이 눌리지 않은 상자 제품이 다루기 편해요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-04.jpg",
+          "caption": "에그롤(蛋捲)이에요. 사진은 義美 제품이에요."
+        },
+        {
+          "type": "h2",
+          "text": "3시15분 밀크티"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 3點1刻 奶茶<br>가루를 물에 푸는 방식이 아니라, 찻잎이 든 티백에 크리머와 설탕이 함께 들어 있는 밀크티예요. 뜨거운 물을 붓고 잠시 우려 마셔요. 클래식(原味), 숯불(炭燒) 같은 맛이 있어요.<br><strong>누구에게 좋은지:</strong> 대만 밀크티를 숙소에서 마셔 보려는 분, 가벼운 차 선물을 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 가볍고 부피가 작아 여러 봉을 담기 좋아요. 물 양은 봉지에 적힌 안내를 따르고, 유통기한을 확인하세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-05.jpg",
+          "caption": "3시15분(3點1刻) 밀크티예요."
+        },
+        {
+          "type": "h2",
+          "text": "곰돌이 방향제"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 熊寶貝 衣物香氛袋 (Snuggle)<br>스너글(熊寶貝)의 곰돌이 그림이 있는 옷장용 향 주머니예요. 옷장·서랍·신발장·차 안에 두고 쓰는 제품이고, 향 종류가 여러 가지예요.<br><strong>누구에게 좋은지:</strong> 작은 선물을 찾는 분, 옷장 냄새를 관리하려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 향 이름은 상자 옆 중국어 표기를 보고 고르세요. 액체가 아니라 수하물에 넣기 부담이 적은 편이에요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-06.jpg",
+          "caption": "스너글(熊寶貝) 곰돌이 방향제예요."
+        },
+        {
+          "type": "h2",
+          "text": "달리 치약"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 好來牙膏 (DARLIE, 이전 이름 黑人牙膏)<br>박하 향이 강한 민트 치약이에요. 미백이나 구취 관리를 내세운 제품이 많고, 대만에서는 好來라는 이름으로 팔려요.<br><strong>누구에게 좋은지:</strong> 상쾌한 민트 향을 좋아하는 분, 생활용품 선물을 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 진열대에서 好來 글자를 보고 찾으면 돼요. 여러 개 묶음은 무거우니 캐리어 무게를 보고 담으세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-07.jpg",
+          "caption": "달리(好來) 치약이에요."
+        },
+        {
+          "type": "h2",
+          "text": "가리비 혼다시"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 烹大師 干貝風味調味料<br>아지노모토 혼다시 계열의 가리비(干貝) 맛 분말 조미료예요. 국물이나 볶음에 조금 넣으면 감칠맛이 나요.<br><strong>누구에게 좋은지:</strong> 집에서 국물 요리를 하는 분, 요리하는 가족에게 줄 선물을 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 용량이 여러 가지이니 무게와 쓸 양을 보고 고르세요. 가루라서 개봉 뒤에는 밀봉해 습기를 피하세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-08.jpg",
+          "caption": "가리비 맛 혼다시(烹大師 干貝風味調味料)예요."
+        },
+        {
+          "type": "h2",
+          "text": "쿨링 생리대"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 涼感衛生棉<br>민트 성분으로 시원한 느낌을 주는 생리대예요. 브랜드마다 쿨링 정도가 달라요.<br><strong>누구에게 좋은지:</strong> 더운 날 생리 기간의 답답함이 신경 쓰이는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 처음이면 쿨링이 약한 제품부터 보는 편이 좋아요. 피부가 민감하면 향과 멘톨 성분을 확인하고, 길이는 cm 표시를 한국 제품과 비교하세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-09.jpg",
+          "caption": "쿨링 생리대예요. 사진은 蘇菲 清新涼感 제품이에요."
+        },
+        {
+          "type": "h2",
+          "text": "회전 마그넷"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 轉動磁鐵 / 旋轉冰箱貼<br>손으로 돌리면 원판이 돌아가는 냉장고 자석이에요. 대만 명소나 음식을 그린 디자인이 많아요.<br><strong>누구에게 좋은지:</strong> 가볍고 작은 기념품을 찾는 분, 마그넷을 모으는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 까르푸 기념품 코너에서 디자인을 보고 고르세요. 작고 가벼워 다른 선물과 함께 넣기 좋아요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-10.jpg",
+          "caption": "돌아가는 대만 기념 마그넷이에요."
+        },
+        {
+          "type": "h2",
+          "text": "스너글 한정 향 샤쉐"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 熊寶貝 衣物香氛袋 台灣限定<br>곰돌이 방향제와 같은 스너글 향 주머니 가운데, 대만 한정 향으로 나온 제품이에요. 예를 들어 지우펀 우롱차(九份甘潤烏龍茶) 향이 있어요.<br><strong>누구에게 좋은지:</strong> 대만에서 고른 향을 선물하려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 한정 향은 매장과 시기에 따라 재고가 달라요. 상자에 적힌 향 이름과 구성 개수를 확인하세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-11.jpg",
+          "caption": "스너글 대만 한정 지우펀 우롱차 향 샤쉐예요."
+        },
+        {
+          "type": "h2",
+          "text": "이메이 퍼프과자"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 義美 小泡芙<br>작은 퍼프 안에 초콜릿이나 우유 크림을 채운 義美 과자예요. 한입 크기이고, 소포장과 상자 제품이 있어요.<br><strong>누구에게 좋은지:</strong> 아이 간식, 커피나 차와 함께 먹을 과자를 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 초콜릿 크림은 더위에 녹을 수 있으니 직사광선을 피하세요. 상자형은 부피가 있으니 캐리어 공간을 먼저 보세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-12.jpg",
+          "caption": "이메이 퍼프과자(義美 小泡芙)예요."
+        },
+        {
+          "type": "h2",
+          "text": "계란후라이칩"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 華元 波的多 香煎荷包蛋風味洋芋片<br>감자칩에 계란 프라이 느낌의 고소하고 짭짤한 양념을 입힌 과자예요. 브랜드는 華元 波的多예요.<br><strong>누구에게 좋은지:</strong> 짭짤한 과자를 좋아하는 분, 안주용 과자를 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 부스러지기 쉬우니 캐리어 안쪽에 넣으세요. 봉지가 크지 않아 여러 개 사서 나눠 주기 좋아요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-13.jpg",
+          "caption": "계란후라이칩(華元 波的多 香煎荷包蛋風味)이에요."
+        },
+        {
+          "type": "h2",
+          "text": "흑진주 마스크팩"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 我的美麗日記 黑珍珠面膜<br>검은 진주 성분을 내세운 我的美麗日記 시트 마스크예요. 보습용으로 많이 찾는 제품이에요.<br><strong>누구에게 좋은지:</strong> 대만 마스크팩을 써 보려는 분, 여행 중 쓸 마스크팩을 챙기려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 낱개와 상자가 있으니 필요한 개수만 담으세요. 무게가 있으니 수량을 정하고, 유통기한을 확인하세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-14.jpg",
+          "caption": "흑진주 마스크팩(我的美麗日記 黑珍珠面膜)이에요."
+        },
+        {
+          "type": "h2",
+          "text": "레몬웨하스"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 義美 檸檬夾心酥<br>얇은 과자 사이에 레몬 크림을 넣은 義美 제품이에요. 상큼한 레몬 향이 나고, 낱개 포장된 제품이 많아요.<br><strong>누구에게 좋은지:</strong> 초콜릿보다 상큼한 단 과자를 좋아하는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 잘 부서지므로 무거운 짐 아래에 두지 마세요. 개별 포장이라 나눠 주기 좋아요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-15.jpg",
+          "caption": "레몬웨하스(義美 檸檬夾心酥)예요."
+        },
+        {
+          "type": "h2",
+          "text": "딸기젤리"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 草莓果凍<br>딸기 향이 나는 젤리예요. 한입 크기 개별 포장 제품이 많아요.<br><strong>누구에게 좋은지:</strong> 아이 간식, 상큼한 간식을 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 봉지째 사서 낱개로 나누기 좋아요. 젤리는 기내 반입 때 액체류로 볼 수 있으니 위탁 수하물에 넣는 편이 안전해요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-16.jpg",
+          "caption": "딸기젤리(草莓果凍)예요. 사진은 竹葉堂 제품이에요."
+        },
+        {
+          "type": "h2",
+          "text": "Dr.Q 곤약젤리"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 盛香珍 Dr.Q 蒟蒻果凍<br>과즙에 곤약을 넣은 짜 먹는 젤리예요. 리치·포도·망고·딸기 같은 맛이 있고, 포장을 눌러 먹어요.<br><strong>누구에게 좋은지:</strong> 가볍게 먹을 간식, 나눠 줄 간식을 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 봉지가 가볍지 않으니 여러 개 살 때는 무게를 보세요. 여러 맛을 섞으면 나눠 주기 좋고, 기내에는 위탁 수하물로 넣으세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-17.jpg",
+          "caption": "Dr.Q 곤약젤리(盛香珍 Dr.Q 蒟蒻果凍)예요."
+        },
+        {
+          "type": "h2",
+          "text": "금문고량주"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 金門高粱酒<br>금문에서 수수(高粱)로 빚는 증류주예요. 도수가 높은 제품이 많고, 58도 제품이 대표적이에요. 맑고 곡물 향이 진해요.<br><strong>누구에게 좋은지:</strong> 전통 증류주를 좋아하는 분, 대만 술을 선물하려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 술은 위탁 수하물에 넣고, 병이 깨지지 않게 옷 사이에 싸 주세요. 한국 입국 때 주류 면세 한도를 확인하고, 미성년자는 살 수 없어요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-18.jpg",
+          "caption": "금문고량주(金門高粱酒)예요."
+        },
+        {
+          "type": "h2",
+          "text": "이메이 구미 초코볼"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 義美 QQ糖巧克球<br>겉은 초콜릿이고 속은 과일맛 젤리인 義美 과자예요. 포도맛이 대표적이고, 딸기 같은 맛도 있어요.<br><strong>누구에게 좋은지:</strong> 초콜릿과 쫀득한 젤리를 같이 좋아하는 분, 아이 간식을 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 더운 날에는 초콜릿이 녹을 수 있으니 서늘하게 두세요. 작고 가벼워 여러 개 사기 좋아요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-19.jpg",
+          "caption": "이메이 구미 초코볼(義美 QQ糖巧克球)이에요."
+        },
+        {
+          "type": "h2",
+          "text": "꽈이꽈이 코코넛 옥수수과자"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 乖乖 玉米脆條 奶油椰子<br>옥수수로 만든 바삭한 과자에 버터와 코코넛 맛을 입힌 乖乖 제품이에요. 달고 고소해요.<br><strong>누구에게 좋은지:</strong> 아이 간식, 대만에서 오래 팔린 과자를 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 봉지가 가볍고 부피만 차지하니 캐리어 빈 곳에 넣기 좋아요. 포장의 乖乖 글자를 보고 고르면 돼요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-20.jpg",
+          "caption": "꽈이꽈이 코코넛 옥수수과자(乖乖 奶油椰子)예요."
+        },
+        {
+          "type": "h2",
+          "text": "레이즈 두리안 감자칩"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 樂事 榴槤口味洋芋片<br>두리안 향이 나는 레이즈 감자칩이에요. 단맛과 두리안 향이 강해서 호불호가 갈려요.<br><strong>누구에게 좋은지:</strong> 두리안을 좋아하는 분, 특이한 맛 과자를 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 냄새가 강하니 좁은 실내에서 열 때는 주변을 생각하세요. 한정으로 나오는 경우가 있어 매장마다 재고가 다를 수 있어요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-21.jpg",
+          "caption": "레이즈 두리안 감자칩(樂事 榴槤口味)이에요."
+        },
+        {
+          "type": "h2",
+          "text": "도리토스 피단맛"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 多力多滋 皮蛋口味<br>피단(皮蛋) 맛을 낸 도리토스예요. 검은색 칩이 섞여 있고, 짭짤하면서 피단 특유의 향이 나요.<br><strong>누구에게 좋은지:</strong> 피단이나 특이한 맛 과자를 먹어 보려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 시기와 매장에 따라 없을 수 있으니 진열대에서 직접 확인하세요. 처음이면 한 봉지만 사서 맛을 보는 편이 좋아요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-22.jpg",
+          "caption": "도리토스 피단맛(多力多滋 皮蛋口味)이에요."
+        },
+        {
+          "type": "h2",
+          "text": "오레오 스페이스 덩크 소다맛"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 奧利奧 OREO SPACEDUNK<br>우주를 주제로 한 한정 패키지의 오레오예요. 대만 소개에서는 아이스크림 소다 맛(冰淇淋汽水風味)으로 설명되고, 쿠키에 우주 무늬가 있어요.<br><strong>누구에게 좋은지:</strong> 오레오 한정판을 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 기간 한정 제품이라 항상 있지는 않아요. 보이면 담고, 없으면 다른 오레오 맛을 보면 돼요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-23.jpg",
+          "caption": "오레오 스페이스 덩크(OREO SPACEDUNK)예요."
+        },
+        {
+          "type": "h2",
+          "text": "코텍스 일반 생리대"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 靠得住 衛生棉 (Kotex)<br>코텍스(靠得住)의 일반 생리대예요. 쿨링 성분이 없는 기본 제품이고, 길이와 흡수량에 따라 여러 종류가 있어요.<br><strong>누구에게 좋은지:</strong> 쿨링 제품이 부담스러운 분, 일반 생리대를 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 대만 제품은 길이를 cm로 적으니 쓰던 제품과 비교해 고르세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-24.jpg",
+          "caption": "코텍스(靠得住) 일반 생리대예요."
+        },
+        {
+          "type": "h2",
+          "text": "천인명차 재스민 녹차"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 天仁茗茶 茉莉綠茶<br>녹차에 자스민 향을 입힌 천인명차 제품이에요. 꽃 향이 나고, 티백이나 잎차 형태로 팔려요.<br><strong>누구에게 좋은지:</strong> 자스민 차를 좋아하는 분, 식사 뒤에 마실 차를 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 티백 대용량은 가볍고 포장이 작아 선물용으로 담기 좋아요. 습기를 피해 보관하고 유통기한을 확인하세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-25.jpg",
+          "caption": "천인명차 재스민 녹차(天仁茗茶 茉莉綠茶)예요."
+        },
+        {
+          "type": "h2",
+          "text": "천인명차 특선 고산 우롱차"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 天仁茗茶 特選高山烏龍茶<br>높은 산지에서 자란 찻잎으로 만든 우롱차예요. 꽃 향과 과일 향이 은은하고, 통이나 상자에 담긴 잎차가 많아요.<br><strong>누구에게 좋은지:</strong> 대만 우롱차를 선물하려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 티백과 잎차가 함께 있으니 제품명과 형태를 확인하세요. 잎차는 개봉 뒤 밀봉해 습기와 냄새를 피하세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-26.jpg",
+          "caption": "천인명차 특선 고산 우롱차(天仁茗茶 特選高山烏龍茶)예요."
+        },
+        {
+          "type": "h2",
+          "text": "카발란 디스틸러리 셀렉트"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 噶瑪蘭 珍選 單一麥芽威士忌 (Kavalan Distillery Select)<br>이란(宜蘭)의 카발란 증류소에서 만든 싱글몰트 위스키예요. 열대 과일 향이 나는 제품으로 소개돼요.<br><strong>누구에게 좋은지:</strong> 대만 위스키를 선물하려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 위탁 수하물에 넣고 병이 깨지지 않게 싸 주세요. 한국 입국 때 주류 면세 한도를 확인하고, 미성년자는 살 수 없어요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-27.jpg",
+          "caption": "카발란 디스틸러리 셀렉트(噶瑪蘭 珍選)예요."
+        },
+        {
+          "type": "h2",
+          "text": "18일 맥주"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 台灣啤酒18天生啤酒 (Taiwan Beer 18 Days)<br>고온 살균을 하지 않은 대만 생맥주예요. 알코올 도수는 5%이고, 냉장 유통하며 유통기한이 18일이에요.<br><strong>누구에게 좋은지:</strong> 여행 중에 대만 생맥주를 마셔 보려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 유통기한이 짧고 냉장이 필요해서, 오래 두고 마시기보다 여행 중 숙소에서 마시는 용도에 맞아요. 냉장 진열대에서 고르세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-28.jpg",
+          "caption": "18일 맥주(台灣啤酒18天生啤酒)예요."
+        },
+        {
+          "type": "h2",
+          "text": "02 · 마트에서 살 때 알아 둘 점"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "환급",
+              "b": "택스리펀",
+              "desc": "외국인 관광객은 쇼핑 환급 특약 상점에서 같은 날 같은 매장 구매액이 신타이완달러 2,000元 이상이면, 여권을 가지고 당일 환급을 신청할 수 있어요. 매장이 특약 상점인지는 계산 전에 확인하세요."
+            },
+            {
+              "mark": "봉투",
+              "b": "비닐봉투",
+              "desc": "대만 마트는 비닐봉투를 유료로 주는 경우가 많아요. 접이식 가방을 챙기면 편해요."
+            },
+            {
+              "mark": "수하물",
+              "b": "액체·젤리·술",
+              "desc": "음료와 젤리는 기내 반입 때 액체류 규정이 적용될 수 있어요. 술도 위탁 수하물에 넣는 편이 안전해요."
+            },
+            {
+              "mark": "맥주",
+              "b": "18일 맥주",
+              "desc": "살균하지 않은 생맥주라 냉장이 필요하고 유통기한이 18일이에요. 오래 보관하기보다 여행 중에 마시는 용도로 보세요."
+            },
+            {
+              "mark": "보관",
+              "b": "유통기한",
+              "desc": "과자, 밀크티, 초콜릿은 봉지 뒤 유통기한을 보고, 더운 날에는 차 안에 두지 마세요."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "03 · 마무리"
+        },
+        {
+          "type": "p",
+          "html": "까르푸는 간식, 생활용품, 차, 술, 기념품을 한곳에서 고르기 좋은 마트예요. 진열과 재고는 지점과 시기에 따라 달라질 수 있으니, 사고 싶은 품목을 미리 적어 가면 찾기 쉬워요."
+        },
+        {
+          "type": "p",
+          "html": "쇼핑 목록과 체크리스트는 <a href=\"/shopping\">쇼핑 페이지</a>에서 볼 수 있어요. PX마트 품목은 <a href=\"/blog-taiwan-px-mart-recommended-shopping-list\">대만 PX마트 추천 쇼핑리스트</a>에 따로 정리했어요. 선물 후보는 <a href=\"/blog-taipei-souvenir-gift-guide\">대만 여행 선물 추천</a>, 액체와 술은 <a href=\"/blog-taipei-liquid-checked-baggage-guide\">기내 반입과 위탁 수하물 안내</a>, 마트 분류는 <a href=\"/category-mart\">대만 마트</a>에서도 이어서 볼 수 있어요. 카발란은 <a href=\"/blog-yilan-kavalan-distillery-cafe-course\">이란 카발란 증류소 코스</a>와 함께 보면 좋아요."
+        }
+      ]
+    },
+    "en": {
+      "pageTitle": "Carrefour Taiwan Shopping List: 28 Recommended Items · My Secret Taiwan Eats",
+      "metaDescription": "A list of 28 recommended shopping items at Carrefour in Taiwan, with Chinese names, taste and features, who each item suits, and buying tips.",
+      "ogTitle": "28 Recommended Items to Buy at Carrefour in Taiwan",
+      "eyebrow": "Taiwan Travel Guide · Shopping",
+      "title": "28 Recommended Items to Buy at Carrefour in Taiwan",
+      "dek": "The recommended Carrefour items, from nougat crackers to Taiwan Beer 18 Days, in list order.",
+      "metaAuthor": "My Secret Taiwan Eats editors",
+      "metaTopic": "Travel guide · Shopping",
+      "intro": "Carrefour (家樂福) has stores across Taiwan and is a convenient supermarket for buying souvenirs and snacks in one trip. This article follows the 28 recommended Carrefour items on the shopping page, in order. Each item includes the Chinese name, taste and features, who it suits, and a buying tip.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-cover.jpg",
+          "caption": "The Carrefour store in Neihu, Taipei."
+        },
+        {
+          "type": "h2",
+          "text": "01 · Item by item"
+        },
+        {
+          "type": "h2",
+          "text": "Lao Jiang nougat crackers"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 老江紅茶牛奶 牛軋餅<br>Nougat crackers associated with Lao Jiang (老江紅茶牛奶) in Kaohsiung. A chewy nougat (牛軋糖) is sandwiched between crisp crackers, so the salty cracker and the sweet nougat are eaten together.<br><strong>Who it suits:</strong> A good pick if you want nougat crackers as a gift, or if you like sweet-and-salty snacks.<br><strong>Buying tip:</strong> Carrefour may stock nougat crackers from several brands. Check the brand name on the pack and the expiry date."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-01.jpg",
+          "caption": "Lao Jiang (老江紅茶牛奶) nougat crackers."
+        },
+        {
+          "type": "h2",
+          "text": "Eclipse lychee"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 易口舒 荔枝口味 (Eclipse)<br>Eclipse chewing mints with a lychee flavor. The outside is firm and the center is soft, and the fruit flavor is stronger than a peppermint.<br><strong>Who it suits:</strong> A good pick if you like fruity candy, or want a small snack to share.<br><strong>Buying tip:</strong> Check that the pack says lychee (荔枝). Several packs do not take much space."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-02.jpg",
+          "caption": "Lychee Eclipse chewing mints. The photo shows packaging sold outside Taiwan."
+        },
+        {
+          "type": "h2",
+          "text": "Snowflake crisps"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 雪花餅<br>A sweet made by mixing nougat with crackers, nuts, and dried fruit. The white nougat looks like snow, which is why it is called 雪花餅. The outside is crisp, the inside is chewy, and flavors include cranberry and strawberry.<br><strong>Who it suits:</strong> A good pick if you like milky sweets, or want a snack to eat with tea.<br><strong>Buying tip:</strong> Many packs are individually wrapped, so they are easy to share. Keep them cool in hot weather, and check the expiry date."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-03.jpg",
+          "caption": "Snowflake crisps (雪花餅). The photo shows a 新東陽 product."
+        },
+        {
+          "type": "h2",
+          "text": "Egg rolls"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 蛋捲<br>A Taiwanese rolled cookie made by baking a thin egg-and-butter batter and rolling it up. It is crisp and fragrant, and it breaks easily. Sesame and seaweed flavors are also sold.<br><strong>Who it suits:</strong> A good pick if you want a familiar snack, or something to eat with tea.<br><strong>Buying tip:</strong> They break easily, so pack them between clothes in the suitcase. For gifts, a boxed pack that is not crushed is easier to carry."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-04.jpg",
+          "caption": "Egg rolls (蛋捲). The photo shows an 義美 product."
+        },
+        {
+          "type": "h2",
+          "text": "3:15 PM milk tea"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 3點1刻 奶茶<br>A milk tea that is steeped rather than stirred from powder. The tea bag holds tea leaves together with creamer and sugar. Pour hot water and steep briefly. Flavors include classic (原味) and charcoal-roasted (炭燒).<br><strong>Who it suits:</strong> A good pick if you want to drink Taiwanese milk tea at your hotel, or want a light tea gift.<br><strong>Buying tip:</strong> The packs are light and small, so several are easy to pack. Follow the water amount on the pack, and check the expiry date."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-05.jpg",
+          "caption": "3:15 PM (3點1刻) milk tea."
+        },
+        {
+          "type": "h2",
+          "text": "Bear air freshener"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 熊寶貝 衣物香氛袋 (Snuggle)<br>A wardrobe scent sachet from Snuggle (熊寶貝), with a bear illustration. It is used in closets, drawers, shoe cabinets, and cars, and several scents are sold.<br><strong>Who it suits:</strong> A good pick if you want a small gift, or want to freshen a closet.<br><strong>Buying tip:</strong> Choose the scent by the Chinese name on the side of the box. It is not a liquid, so it is easier to pack in checked baggage."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-06.jpg",
+          "caption": "Snuggle (熊寶貝) bear air freshener."
+        },
+        {
+          "type": "h2",
+          "text": "Darlie toothpaste"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 好來牙膏 (DARLIE, formerly 黑人牙膏)<br>A mint toothpaste with a strong peppermint flavor. Many versions highlight whitening or breath care. In Taiwan it is sold under the name 好來.<br><strong>Who it suits:</strong> A good pick if you like a fresh mint flavor, or want a household gift.<br><strong>Buying tip:</strong> Look for the characters 好來 on the shelf. Multi-packs are heavy, so check your suitcase weight."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-07.jpg",
+          "caption": "Darlie (好來) toothpaste."
+        },
+        {
+          "type": "h2",
+          "text": "Scallop hondashi"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 烹大師 干貝風味調味料<br>A powdered seasoning in the Ajinomoto hondashi line, with a scallop (干貝) flavor. A small amount adds savoriness to soup or stir-fries.<br><strong>Who it suits:</strong> A good pick if you cook soups at home, or want a gift for someone who cooks.<br><strong>Buying tip:</strong> Sizes vary, so choose by weight and how much you will use. After opening, seal it and keep it away from moisture."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-08.jpg",
+          "caption": "Scallop hondashi (烹大師 干貝風味調味料)."
+        },
+        {
+          "type": "h2",
+          "text": "Cooling sanitary pads"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 涼感衛生棉<br>Sanitary pads that use mint ingredients for a cool feeling. How cool they feel differs by brand.<br><strong>Who it suits:</strong> A good pick if stuffiness during a period is a concern on hot days.<br><strong>Buying tip:</strong> If it is your first time, start with a milder cooling product. If your skin is sensitive, check the scent and menthol, and compare the length in centimeters with pads you already use."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-09.jpg",
+          "caption": "Cooling sanitary pads. The photo shows 蘇菲 清新涼感."
+        },
+        {
+          "type": "h2",
+          "text": "Spinning magnets"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 轉動磁鐵 / 旋轉冰箱貼<br>Refrigerator magnets whose disc turns when you spin it by hand. Many designs show Taiwan sights or food.<br><strong>Who it suits:</strong> A good pick if you want a small, light souvenir, or collect magnets.<br><strong>Buying tip:</strong> Look through the designs in the Carrefour souvenir corner. They are small and light, so they fit with other gifts."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-10.jpg",
+          "caption": "Spinning Taiwan souvenir magnets."
+        },
+        {
+          "type": "h2",
+          "text": "Snuggle limited-scent sachets"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 熊寶貝 衣物香氛袋 台灣限定<br>Snuggle scent sachets sold in Taiwan-limited scents, such as Jiufen oolong tea (九份甘潤烏龍茶).<br><strong>Who it suits:</strong> A good pick if you want to give a scent chosen in Taiwan.<br><strong>Buying tip:</strong> Limited scents depend on the store and the season. Check the scent name and the number of sachets on the box."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-11.jpg",
+          "caption": "Snuggle Taiwan-limited Jiufen oolong tea sachet."
+        },
+        {
+          "type": "h2",
+          "text": "I-Mei puffs"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 義美 小泡芙<br>Small puffs from 義美 filled with chocolate or milk cream. They are bite-sized, and both small packs and boxes are sold.<br><strong>Who it suits:</strong> A good pick for a child's snack, or a snack with coffee or tea.<br><strong>Buying tip:</strong> Chocolate cream can melt in heat, so keep it out of direct sun. Boxes take space, so check your suitcase first."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-12.jpg",
+          "caption": "I-Mei puffs (義美 小泡芙)."
+        },
+        {
+          "type": "h2",
+          "text": "Fried-egg chips"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 華元 波的多 香煎荷包蛋風味洋芋片<br>Potato chips seasoned to taste savory and salty, like a fried egg. The brand is 華元 波的多.<br><strong>Who it suits:</strong> A good pick if you like salty snacks, or want chips to eat with a drink.<br><strong>Buying tip:</strong> They crumble easily, so pack them toward the middle of the suitcase. The bags are not large, so several are easy to share."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-13.jpg",
+          "caption": "Fried-egg chips (華元 波的多 香煎荷包蛋風味)."
+        },
+        {
+          "type": "h2",
+          "text": "Black pearl sheet masks"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 我的美麗日記 黑珍珠面膜<br>Sheet masks from 我的美麗日記 that highlight black pearl ingredients. They are often chosen for moisture.<br><strong>Who it suits:</strong> A good pick if you want to try a Taiwanese sheet mask, or pack masks for the trip.<br><strong>Buying tip:</strong> Single masks and boxes are both sold, so buy only the number you need. They have some weight, so decide the quantity and check the expiry date."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-14.jpg",
+          "caption": "Black pearl sheet masks (我的美麗日記 黑珍珠面膜)."
+        },
+        {
+          "type": "h2",
+          "text": "Lemon wafers"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 義美 檸檬夾心酥<br>An 義美 snack with lemon cream between thin biscuits. It has a fresh lemon flavor, and many packs are individually wrapped.<br><strong>Who it suits:</strong> A good pick if you prefer a fresh sweet snack over chocolate.<br><strong>Buying tip:</strong> They break easily, so do not put heavy items on top. Individual wrapping makes them easy to share."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-15.jpg",
+          "caption": "Lemon wafers (義美 檸檬夾心酥)."
+        },
+        {
+          "type": "h2",
+          "text": "Strawberry jelly"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 草莓果凍<br>Jelly with a strawberry flavor. Many products are bite-sized and individually wrapped.<br><strong>Who it suits:</strong> A good pick for a child's snack, or a fresh-tasting snack.<br><strong>Buying tip:</strong> Buy a bag and share the pieces. Jelly may be treated as a liquid for cabin baggage, so checked baggage is safer."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-16.jpg",
+          "caption": "Strawberry jelly (草莓果凍). The photo shows a 竹葉堂 product."
+        },
+        {
+          "type": "h2",
+          "text": "Dr.Q konjac jelly"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 盛香珍 Dr.Q 蒟蒻果凍<br>Squeezable jelly made with fruit juice and konjac. Flavors include lychee, grape, mango, and strawberry, and you squeeze the pouch to eat it.<br><strong>Who it suits:</strong> A good pick if you want a light snack, or snacks to share.<br><strong>Buying tip:</strong> The bags are not light, so watch the weight if you buy several. Mixing flavors is handy for sharing, and put them in checked baggage for the flight."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-17.jpg",
+          "caption": "Dr.Q konjac jelly (盛香珍 Dr.Q 蒟蒻果凍)."
+        },
+        {
+          "type": "h2",
+          "text": "Kinmen Kaoliang liquor"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 金門高粱酒<br>A distilled spirit made from sorghum (高粱) in Kinmen. Many bottles are high proof, and 58% is the best known. It is clear, with a strong grain aroma.<br><strong>Who it suits:</strong> A good pick if you like traditional spirits, or want to give Taiwanese liquor as a gift.<br><strong>Buying tip:</strong> Pack alcohol in checked baggage, and wrap the bottle in clothes so it does not break. Check Korea's duty-free allowance for alcohol on arrival. People under the legal drinking age cannot buy it."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-18.jpg",
+          "caption": "Kinmen Kaoliang liquor (金門高粱酒)."
+        },
+        {
+          "type": "h2",
+          "text": "I-Mei QQ chocolate balls"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 義美 QQ糖巧克球<br>An 義美 snack with chocolate on the outside and fruit-flavored jelly inside. Grape is the best-known flavor, and strawberry is also sold.<br><strong>Who it suits:</strong> A good pick if you like chocolate and chewy jelly together, or want a child's snack.<br><strong>Buying tip:</strong> Chocolate can melt on hot days, so keep it cool. The pieces are small and light, so several are easy to buy."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-19.jpg",
+          "caption": "I-Mei QQ chocolate balls (義美 QQ糖巧克球)."
+        },
+        {
+          "type": "h2",
+          "text": "Kuai Kuai coconut corn sticks"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 乖乖 玉米脆條 奶油椰子<br>A 乖乖 snack of crisp corn sticks with butter and coconut flavor. It is sweet and nutty.<br><strong>Who it suits:</strong> A good pick for a child's snack, or if you want a snack that has been sold in Taiwan for a long time.<br><strong>Buying tip:</strong> The bag is light and mostly takes space, so it fits in empty corners of a suitcase. Look for the characters 乖乖 on the pack."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-20.jpg",
+          "caption": "Kuai Kuai coconut corn sticks (乖乖 奶油椰子)."
+        },
+        {
+          "type": "h2",
+          "text": "Lay's durian potato chips"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 樂事 榴槤口味洋芋片<br>Lay's potato chips with durian flavor. The sweetness and durian aroma are strong, so opinions differ.<br><strong>Who it suits:</strong> A good pick if you like durian, or want an unusual-flavored snack.<br><strong>Buying tip:</strong> The smell is strong, so be considerate if you open the bag in a small indoor space. They are sometimes sold as a limited product, so stock can differ by store."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-21.jpg",
+          "caption": "Lay's durian potato chips (樂事 榴槤口味)."
+        },
+        {
+          "type": "h2",
+          "text": "Doritos century egg"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 多力多滋 皮蛋口味<br>Doritos flavored like century egg (皮蛋). Some chips are black, and the taste is salty with the distinctive aroma of century egg.<br><strong>Who it suits:</strong> A good pick if you want to try century egg or an unusual chip flavor.<br><strong>Buying tip:</strong> They may be missing depending on the season and the store, so check the shelf yourself. If it is your first time, buy one bag and decide afterward."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-22.jpg",
+          "caption": "Doritos century egg flavor (多力多滋 皮蛋口味)."
+        },
+        {
+          "type": "h2",
+          "text": "Oreo Space Dunk soda flavor"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 奧利奧 OREO SPACEDUNK<br>An Oreo in a limited space-themed package. Taiwan introductions describe the flavor as ice-cream soda (冰淇淋汽水風味), and the cookies have space patterns.<br><strong>Who it suits:</strong> A good pick if you look for limited Oreo editions.<br><strong>Buying tip:</strong> It is a limited-time product, so it is not always in stock. Buy it if you see it, and look at other Oreo flavors if it is missing."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-23.jpg",
+          "caption": "Oreo Space Dunk (OREO SPACEDUNK)."
+        },
+        {
+          "type": "h2",
+          "text": "Kotex regular sanitary pads"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 靠得住 衛生棉 (Kotex)<br>Regular sanitary pads from Kotex (靠得住). They are the basic product without a cooling ingredient, and length and absorbency vary.<br><strong>Who it suits:</strong> A good pick if cooling products feel uncomfortable, or you want regular pads.<br><strong>Buying tip:</strong> Taiwan products list length in centimeters, so compare with the pads you already use."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-24.jpg",
+          "caption": "Kotex (靠得住) regular sanitary pads."
+        },
+        {
+          "type": "h2",
+          "text": "Ten Ren jasmine green tea"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 天仁茗茶 茉莉綠茶<br>A Ten Ren green tea scented with jasmine. It has a floral aroma, and it is sold as tea bags or loose leaf.<br><strong>Who it suits:</strong> A good pick if you like jasmine tea, or want tea to drink after a meal.<br><strong>Buying tip:</strong> Large tea-bag packs are light and compact, so they are easy to pack as gifts. Store them away from moisture and check the expiry date."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-25.jpg",
+          "caption": "Ten Ren jasmine green tea (天仁茗茶 茉莉綠茶)."
+        },
+        {
+          "type": "h2",
+          "text": "Ten Ren selected high mountain oolong"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 天仁茗茶 特選高山烏龍茶<br>An oolong made from leaves grown at higher elevations. It has a light floral and fruity aroma, and loose-leaf tins or boxes are common.<br><strong>Who it suits:</strong> A good pick if you want to give Taiwanese oolong as a gift.<br><strong>Buying tip:</strong> Tea bags and loose leaf are sold side by side, so check the product name and form. After opening loose leaf, seal it away from moisture and odors."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-26.jpg",
+          "caption": "Ten Ren selected high mountain oolong (天仁茗茶 特選高山烏龍茶)."
+        },
+        {
+          "type": "h2",
+          "text": "Kavalan Distillery Select"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 噶瑪蘭 珍選 單一麥芽威士忌 (Kavalan Distillery Select)<br>A single malt whisky from the Kavalan distillery in Yilan (宜蘭). It is introduced as a whisky with tropical fruit aromas.<br><strong>Who it suits:</strong> A good pick if you want to give Taiwanese whisky as a gift.<br><strong>Buying tip:</strong> Pack it in checked baggage and wrap the bottle so it does not break. Check Korea's duty-free allowance for alcohol on arrival. People under the legal drinking age cannot buy it."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-27.jpg",
+          "caption": "Kavalan Distillery Select (噶瑪蘭 珍選)."
+        },
+        {
+          "type": "h2",
+          "text": "Taiwan Beer 18 Days"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 台灣啤酒18天生啤酒 (Taiwan Beer 18 Days)<br>A Taiwanese draft beer that is not pasteurized at high temperature. The alcohol content is 5%, it is kept refrigerated, and the shelf life is 18 days.<br><strong>Who it suits:</strong> A good pick if you want to try Taiwanese draft beer during the trip.<br><strong>Buying tip:</strong> The shelf life is short and it needs refrigeration, so it suits drinking at the hotel during the trip rather than keeping it for a long time. Choose it from the refrigerated shelf."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-28.jpg",
+          "caption": "Taiwan Beer 18 Days (台灣啤酒18天生啤酒)."
+        },
+        {
+          "type": "h2",
+          "text": "02 · Things to know when shopping at the supermarket"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "Refund",
+              "b": "Tax refund",
+              "desc": "Foreign visitors can apply for a tax refund on the same day, with a passport, when purchases at one designated tax-refund store on the same day total NT$2,000 or more. Check whether the store is a designated store before you pay."
+            },
+            {
+              "mark": "Bags",
+              "b": "Plastic bags",
+              "desc": "Taiwan supermarkets often charge for plastic bags. A foldable bag is convenient."
+            },
+            {
+              "mark": "Baggage",
+              "b": "Liquids, jelly, and alcohol",
+              "desc": "Drinks and jelly may fall under liquid rules for cabin baggage. Alcohol is safer in checked baggage."
+            },
+            {
+              "mark": "Beer",
+              "b": "Taiwan Beer 18 Days",
+              "desc": "It is unpasteurized draft beer, so it needs refrigeration and has an 18-day shelf life. Treat it as a drink for the trip, not for long storage."
+            },
+            {
+              "mark": "Storage",
+              "b": "Expiry dates",
+              "desc": "Check the expiry date on snacks, milk tea, and chocolate, and do not leave them in a car on hot days."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "03 · Wrap-up"
+        },
+        {
+          "type": "p",
+          "html": "Carrefour is a supermarket where snacks, household goods, tea, alcohol, and souvenirs are easy to choose in one place. Displays and stock can differ by branch and season, so it helps to write down the items you want before you go."
+        },
+        {
+          "type": "p",
+          "html": "The shopping list and checklist are on the <a href=\"/en/shopping\">shopping page</a>. PX Mart items are listed separately in <a href=\"/en/blog-taiwan-px-mart-recommended-shopping-list\">Taiwan PX Mart shopping list</a>. Supermarket listings are also on <a href=\"/en/category-mart\">Taiwan supermarkets</a>. For Kavalan, see the <a href=\"/en/blog-yilan-kavalan-distillery-cafe-course\">Yilan Kavalan distillery course</a>."
+        }
+      ]
+    }
+  },
+  "taiwan-px-mart-recommended-shopping-list": {
+    "ko": {
+      "pageTitle": "대만 PX마트 쇼핑리스트 9가지 · 나만 아는 대만맛집",
+      "metaDescription": "대만 PX마트에서 추천하는 쇼핑 품목 9가지를 중국어 표기, 맛과 특징, 누구에게 좋은지, 구매 팁으로 정리했어요.",
+      "ogTitle": "대만 PX마트 추천 쇼핑리스트 9가지",
+      "eyebrow": "대만 여행 가이드 · 쇼핑",
+      "title": "대만 PX마트 추천 쇼핑리스트 9가지",
+      "dek": "PX마트 추천 품목을 이색 맛 과자부터 18일 맥주까지 순서대로 살펴봐요.",
+      "metaAuthor": "나만 아는 대만맛집 편집팀",
+      "metaTopic": "여행 정보 · 쇼핑",
+      "intro": "PX마트(全聯福利中心, PX Mart)는 대만 동네마다 있는 생활 마트예요. 이 글에서는 쇼핑 페이지의 PX마트 추천 품목 9가지를 순서대로 정리했어요. 품목마다 중국어 표기, 맛과 특징, 누구에게 좋은지, 구매 팁을 적었어요.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-cover.jpg",
+          "caption": "펀위안의 PX마트 매장이에요."
+        },
+        {
+          "type": "h2",
+          "text": "01 · 품목별 정리"
+        },
+        {
+          "type": "h2",
+          "text": "이색 맛 과자"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 特殊口味零食<br>고수(香菜), 피단(皮蛋), 두리안(榴槤)처럼 한국 과자에서는 잘 보지 못하는 맛을 낸 과자를 묶어 부르는 말이에요. 특정 브랜드 하나가 아니라, PX마트 과자 코너에서 이런 맛을 찾아보는 항목이에요.<br><strong>누구에게 좋은지:</strong> 새로운 맛을 먹어 보려는 분, 색다른 과자를 선물하려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 신제품이 자주 바뀌고 매장마다 재고가 달라요. 한 봉지씩 사서 맛을 본 뒤 더 살지 정하고, 봉지가 눌리지 않게 싸 주세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-01.jpg",
+          "caption": "이색 맛 과자의 예로, 카디나(卡迪那) 고수맛 감자칩이에요."
+        },
+        {
+          "type": "h2",
+          "text": "소금치약"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 百齡 鹽粒牙膏<br>소금 성분을 넣은 치약이에요. 대표적으로 百齡(Smiling) 鹽粒牙膏가 있어요. 짭짤한 소금 맛과 민트 향이 함께 나요.<br><strong>누구에게 좋은지:</strong> 소금치약을 써 보려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 브랜드와 제품이 여러 가지이니 상자 이름을 확인하세요. 짭짤한 맛이 낯설 수 있으니 먼저 하나만 사 보는 방법도 있어요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-02.jpg",
+          "caption": "소금치약(百齡 鹽粒牙膏)이에요."
+        },
+        {
+          "type": "h2",
+          "text": "달리 치약"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 好來牙膏 (DARLIE)<br>박하 향이 강한 민트 치약이에요. 대만에서는 好來라는 이름으로 팔려요.<br><strong>누구에게 좋은지:</strong> 상쾌한 치약을 좋아하는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 묶음 제품의 행사 여부는 시기와 지점마다 달라요. 여러 개를 담으면 무거우니 수하물 무게를 생각하세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-03.jpg",
+          "caption": "달리(好來) 치약이에요."
+        },
+        {
+          "type": "h2",
+          "text": "3시15분 밀크티"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 3點1刻 奶茶<br>찻잎 티백에 크리머와 설탕이 들어 있는 밀크티예요. 뜨거운 물에 잠시 우려 마셔요.<br><strong>누구에게 좋은지:</strong> 대만 밀크티를 숙소에서 마셔 보려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 가볍고 부피가 작아 여러 봉을 담기 좋아요. 유통기한과 봉지의 물 양 안내를 확인하세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-04.jpg",
+          "caption": "3시15분(3點1刻) 밀크티예요."
+        },
+        {
+          "type": "h2",
+          "text": "Dr.Q 곤약젤리"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 盛香珍 Dr.Q 蒟蒻果凍<br>과즙에 곤약을 넣은 짜 먹는 젤리예요. 리치·포도·망고·딸기 같은 맛이 있어요.<br><strong>누구에게 좋은지:</strong> 아이 간식, 가볍게 나눠 먹을 간식을 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 봉지가 가볍지 않으니 필요한 만큼만 담고, 여러 맛을 섞으면 나눠 주기 좋아요. 기내에는 위탁 수하물로 넣으세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-05.jpg",
+          "caption": "Dr.Q 곤약젤리(盛香珍 Dr.Q 蒟蒻果凍)예요."
+        },
+        {
+          "type": "h2",
+          "text": "자셍 흑설탕 밀크티"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 매장 포장에서 확인<br>흑설탕(黑糖) 맛이 나는 밀크티예요. 차 향보다 흑설탕의 단맛이 앞에 나는 제품으로 소개돼요. 브랜드 이름은 매장 포장에서 확인해 주세요.<br><strong>누구에게 좋은지:</strong> 단맛이 진한 밀크티를 좋아하는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 진열대에서 제품명과 포장을 직접 보고 고르세요. 단맛이 강할 수 있으니 물 양을 조절하고, 유통기한을 확인하세요."
+        },
+        {
+          "type": "h2",
+          "text": "레이즈 규슈 김맛 감자칩"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 樂事 九州岩燒海苔口味洋芋片<br>구운 김 맛을 입힌 레이즈 감자칩이에요. 김의 짭짤하고 고소한 맛이 나요.<br><strong>누구에게 좋은지:</strong> 김 맛을 좋아하는 분, 짭짤한 과자를 찾는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 작은 봉지와 큰 봉지가 있으니 용도에 맞게 고르세요. 부서지기 쉬우니 캐리어 안쪽에 넣으세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-06.jpg",
+          "caption": "레이즈 규슈 김맛 감자칩(樂事 九州岩燒海苔口味)이에요."
+        },
+        {
+          "type": "h2",
+          "text": "마이샹 아쌈 밀크티"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 統一 麥香 阿薩姆奶茶<br>대만에서 오래 팔린 병 음료 밀크티예요. 아쌈 홍차 맛의 달콤한 밀크티이고, 600ml 페트병 제품이 흔해요.<br><strong>누구에게 좋은지:</strong> 여행 중에 대만 밀크티 음료를 마셔 보려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 액체라서 기내 반입이 어렵고 위탁 수하물에 넣어야 해요. 무거우니 가져갈 개수를 정해 두세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-07.jpg",
+          "caption": "마이샹 아쌈 밀크티(統一 麥香 阿薩姆奶茶)예요."
+        },
+        {
+          "type": "h2",
+          "text": "18일 맥주"
+        },
+        {
+          "type": "p",
+          "html": "<strong>중국어/현지 표기:</strong> 台灣啤酒18天生啤酒 (Taiwan Beer 18 Days)<br>고온 살균을 하지 않은 대만 생맥주예요. 알코올 도수는 5%이고, 냉장 유통하며 유통기한이 18일이에요.<br><strong>누구에게 좋은지:</strong> 여행 중에 대만 생맥주를 마셔 보려는 분에게 잘 맞아요.<br><strong>구매 팁:</strong> 냉장 코너에서 고르세요. 유통기한이 짧아 오래 보관하기보다 여행 중에 마시는 용도에 맞아요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-08.jpg",
+          "caption": "18일 맥주(台灣啤酒18天生啤酒)예요."
+        },
+        {
+          "type": "h2",
+          "text": "02 · 마트에서 살 때 알아 둘 점"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "환급",
+              "b": "택스리펀",
+              "desc": "외국인 관광객은 쇼핑 환급 특약 상점에서 같은 날 같은 매장 구매액이 신타이완달러 2,000元 이상이면, 여권을 가지고 당일 환급을 신청할 수 있어요. 작은 지점은 대상이 아닐 수 있으니 계산 전에 확인하세요."
+            },
+            {
+              "mark": "봉투",
+              "b": "비닐봉투",
+              "desc": "대만 마트는 비닐봉투를 유료로 주는 경우가 많아요. 접이식 가방을 챙기면 편해요."
+            },
+            {
+              "mark": "수하물",
+              "b": "액체·젤리·술",
+              "desc": "마이샹 밀크티 같은 음료와 젤리는 기내 반입 때 액체류 규정이 적용될 수 있어요. 18일 맥주도 위탁 수하물에 넣는 편이 안전해요."
+            },
+            {
+              "mark": "맥주",
+              "b": "18일 맥주",
+              "desc": "살균하지 않은 생맥주라 냉장이 필요하고 유통기한이 18일이에요. 여행 중에 마시는 용도로 보세요."
+            },
+            {
+              "mark": "매장",
+              "b": "지점마다 다른 진열",
+              "desc": "PX마트는 동네 매장이 많아 지점마다 품목이 다를 수 있어요. 없는 품목은 다른 지점이나 까르푸에서 찾아보세요."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "03 · 마무리"
+        },
+        {
+          "type": "p",
+          "html": "PX마트는 동네에서 들르기 쉬운 생활 마트예요. 9가지 품목은 매장 규모와 시기에 따라 진열이 다를 수 있으니, 숙소 근처 지점에서 직접 확인해 보세요."
+        },
+        {
+          "type": "p",
+          "html": "쇼핑 목록과 체크리스트는 <a href=\"/shopping\">쇼핑 페이지</a>에서 볼 수 있어요. 까르푸 품목은 <a href=\"/blog-taiwan-carrefour-recommended-shopping-list\">대만 까르푸 추천 쇼핑리스트</a>에 따로 정리했어요. 차는 <a href=\"/blog-kaohsiung-local-tea-shop-buying-guide\">가오슝 동네 차행 안내</a>, 액체 음료는 <a href=\"/blog-taipei-liquid-checked-baggage-guide\">기내 반입과 위탁 수하물 안내</a>, 마트 분류는 <a href=\"/category-mart\">대만 마트</a>에서도 이어서 볼 수 있어요."
+        }
+      ]
+    },
+    "en": {
+      "pageTitle": "PX Mart Taiwan Shopping List: 9 Recommended Items · My Secret Taiwan Eats",
+      "metaDescription": "A list of 9 recommended shopping items at PX Mart in Taiwan, with Chinese names, taste and features, who each item suits, and buying tips.",
+      "ogTitle": "9 Recommended Items to Buy at PX Mart in Taiwan",
+      "eyebrow": "Taiwan Travel Guide · Shopping",
+      "title": "9 Recommended Items to Buy at PX Mart in Taiwan",
+      "dek": "The recommended PX Mart items, from unusual-flavored snacks to Taiwan Beer 18 Days, in list order.",
+      "metaAuthor": "My Secret Taiwan Eats editors",
+      "metaTopic": "Travel guide · Shopping",
+      "intro": "PX Mart (全聯福利中心) is a neighborhood supermarket found across Taiwan. This article follows the 9 recommended PX Mart items on the shopping page, in order. Each item includes the Chinese name, taste and features, who it suits, and a buying tip.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-cover.jpg",
+          "caption": "The PX Mart store in Fenyuan."
+        },
+        {
+          "type": "h2",
+          "text": "01 · Item by item"
+        },
+        {
+          "type": "h2",
+          "text": "Unusual-flavored snacks"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 特殊口味零食<br>A group name for snacks flavored with things less common in Korean snacks, such as cilantro (香菜), century egg (皮蛋), and durian (榴槤). It is not one brand. It means looking for these flavors in the PX Mart snack aisle.<br><strong>Who it suits:</strong> A good pick if you want to try a new flavor, or give an unusual snack as a gift.<br><strong>Buying tip:</strong> New products change often, and stock differs by store. Buy one bag, taste it, then decide whether to buy more, and pack the bags so they are not crushed."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-01.jpg",
+          "caption": "An example of an unusual-flavored snack: Cadina (卡迪那) cilantro potato chips."
+        },
+        {
+          "type": "h2",
+          "text": "Salt toothpaste"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 百齡 鹽粒牙膏<br>Toothpaste with salt. A well-known example is 百齡 (Smiling) 鹽粒牙膏. A salty taste and a mint flavor come together.<br><strong>Who it suits:</strong> A good pick if you want to try salt toothpaste.<br><strong>Buying tip:</strong> Several brands and products are sold, so check the name on the box. The salty taste can feel unfamiliar, so buying one first is an option."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-02.jpg",
+          "caption": "Salt toothpaste (百齡 鹽粒牙膏)."
+        },
+        {
+          "type": "h2",
+          "text": "Darlie toothpaste"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 好來牙膏 (DARLIE)<br>A mint toothpaste with a strong peppermint flavor. In Taiwan it is sold under the name 好來.<br><strong>Who it suits:</strong> A good pick if you like a fresh toothpaste.<br><strong>Buying tip:</strong> Whether multi-packs are on promotion depends on the season and the branch. Several packs are heavy, so think about baggage weight."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-03.jpg",
+          "caption": "Darlie (好來) toothpaste."
+        },
+        {
+          "type": "h2",
+          "text": "3:15 PM milk tea"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 3點1刻 奶茶<br>Milk tea with creamer and sugar in a tea-leaf bag. Steep it briefly in hot water.<br><strong>Who it suits:</strong> A good pick if you want to drink Taiwanese milk tea at your hotel.<br><strong>Buying tip:</strong> The packs are light and small, so several are easy to pack. Check the expiry date and the water amount on the pack."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-04.jpg",
+          "caption": "3:15 PM (3點1刻) milk tea."
+        },
+        {
+          "type": "h2",
+          "text": "Dr.Q konjac jelly"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 盛香珍 Dr.Q 蒟蒻果凍<br>Squeezable jelly made with fruit juice and konjac. Flavors include lychee, grape, mango, and strawberry.<br><strong>Who it suits:</strong> A good pick for a child's snack, or a light snack to share.<br><strong>Buying tip:</strong> The bags are not light, so buy only what you need. Mixing flavors makes them easy to share, and put them in checked baggage for the flight."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-05.jpg",
+          "caption": "Dr.Q konjac jelly (盛香珍 Dr.Q 蒟蒻果凍)."
+        },
+        {
+          "type": "h2",
+          "text": "Brown sugar milk tea (자셍)"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> Check the package in the store<br>A milk tea with brown sugar (黑糖) flavor. It is described as a product where the sweetness of brown sugar comes before the tea flavor. Check the brand name on the package in the store.<br><strong>Who it suits:</strong> A good pick if you like a sweeter milk tea.<br><strong>Buying tip:</strong> Check the product name and package on the shelf yourself. It can be quite sweet, so adjust the amount of water, and check the expiry date."
+        },
+        {
+          "type": "h2",
+          "text": "Lay's Kyushu seaweed potato chips"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 樂事 九州岩燒海苔口味洋芋片<br>Lay's potato chips with roasted seaweed flavor. They taste salty and savory, like seaweed.<br><strong>Who it suits:</strong> A good pick if you like seaweed flavor, or want a salty snack.<br><strong>Buying tip:</strong> Small and large bags are sold, so choose by use. They break easily, so pack them toward the middle of the suitcase."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-06.jpg",
+          "caption": "Lay's Kyushu seaweed potato chips (樂事 九州岩燒海苔口味)."
+        },
+        {
+          "type": "h2",
+          "text": "My Shine Assam milk tea"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 統一 麥香 阿薩姆奶茶<br>A bottled milk tea that has been sold in Taiwan for a long time. It is a sweet milk tea with Assam black tea flavor, and 600 ml plastic bottles are common.<br><strong>Who it suits:</strong> A good pick if you want to try a Taiwanese milk tea drink during the trip.<br><strong>Buying tip:</strong> It is a liquid, so it is hard to carry on board and should go in checked baggage. It is heavy, so decide how many bottles to take."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-07.jpg",
+          "caption": "My Shine Assam milk tea (統一 麥香 阿薩姆奶茶)."
+        },
+        {
+          "type": "h2",
+          "text": "Taiwan Beer 18 Days"
+        },
+        {
+          "type": "p",
+          "html": "<strong>Chinese / local name:</strong> 台灣啤酒18天生啤酒 (Taiwan Beer 18 Days)<br>A Taiwanese draft beer that is not pasteurized at high temperature. The alcohol content is 5%, it is kept refrigerated, and the shelf life is 18 days.<br><strong>Who it suits:</strong> A good pick if you want to try Taiwanese draft beer during the trip.<br><strong>Buying tip:</strong> Choose it from the refrigerated section. The shelf life is short, so it suits drinking during the trip rather than long storage."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taiwan-px-mart-recommended-shopping-list-08.jpg",
+          "caption": "Taiwan Beer 18 Days (台灣啤酒18天生啤酒)."
+        },
+        {
+          "type": "h2",
+          "text": "02 · Things to know when shopping at the supermarket"
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "Refund",
+              "b": "Tax refund",
+              "desc": "Foreign visitors can apply for a tax refund on the same day, with a passport, when purchases at one designated tax-refund store on the same day total NT$2,000 or more. Smaller branches may not qualify, so check before you pay."
+            },
+            {
+              "mark": "Bags",
+              "b": "Plastic bags",
+              "desc": "Taiwan supermarkets often charge for plastic bags. A foldable bag is convenient."
+            },
+            {
+              "mark": "Baggage",
+              "b": "Liquids, jelly, and alcohol",
+              "desc": "Drinks such as My Shine milk tea, and jelly, may fall under liquid rules for cabin baggage. Taiwan Beer 18 Days is also safer in checked baggage."
+            },
+            {
+              "mark": "Beer",
+              "b": "Taiwan Beer 18 Days",
+              "desc": "It is unpasteurized draft beer, so it needs refrigeration and has an 18-day shelf life. Treat it as a drink for the trip."
+            },
+            {
+              "mark": "Stores",
+              "b": "Shelves differ by branch",
+              "desc": "PX Mart has many neighborhood stores, so items can differ by branch. If an item is missing, check another branch or Carrefour."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "03 · Wrap-up"
+        },
+        {
+          "type": "p",
+          "html": "PX Mart is a neighborhood supermarket that is easy to stop at. The nine items can be displayed differently depending on store size and season, so check a branch near your hotel."
+        },
+        {
+          "type": "p",
+          "html": "The shopping list and checklist are on the <a href=\"/en/shopping\">shopping page</a>. Carrefour items are listed separately in <a href=\"/en/blog-taiwan-carrefour-recommended-shopping-list\">Taiwan Carrefour shopping list</a>. Supermarket listings are also on <a href=\"/en/category-mart\">Taiwan supermarkets</a>."
+        }
+      ]
+    }
+  },
   "taiwan-restaurant-one-dish-per-person-minimum-order": {
     "ko": {
       "pageTitle": "대만 식당 1인 1메뉴 필수일까? 둘이서 한 접시만 시켜도 될까",

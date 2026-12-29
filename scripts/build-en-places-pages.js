@@ -92,6 +92,16 @@ function renderCard(item, kind) {
   if (/^https?:/.test(maps)) actions += `<a class="place-action-btn maps" href="${esc(maps)}" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>`;
   if (/^https?:/.test(klook)) actions += `<a class="place-action-btn klook" href="${esc(klook)}" target="_blank" rel="noopener noreferrer sponsored">Book on Klook →</a>`;
   if (isShopping) actions += `<button type="button" class="place-action-btn check" data-check-key="${esc(item.name_ko + "::" + item.region)}">+ Add to Checklist</button>`;
+  if (isShopping) {
+    const id = String(item.id || "");
+    const name = String(item.name_ko || "").trim();
+    const slug = (id === "21" || name === "까르푸")
+      ? "taiwan-carrefour-recommended-shopping-list"
+      : (id === "29" || name === "PX마트")
+        ? "taiwan-px-mart-recommended-shopping-list"
+        : "";
+    if (slug) actions += `<a class="place-action-btn blog" href="/en/blog-${slug}">Read more on our blog</a>`;
+  }
   return `
         <article class="place-card" data-region="${esc(item.region)}" data-category="${esc(item.category)}">
           ${img ? `<div class="place-card-media"><img src="${esc(img)}" alt="${esc(name)}" loading="lazy" decoding="async" width="640" height="400" /></div>` : ""}

@@ -380,6 +380,16 @@
   border-color: var(--sage);
   color: #4f5d3f;
 }
+.place-action-btn.blog {
+  flex: 1 1 100%;
+  background: var(--terracotta-tint, #f6e7dc);
+  color: var(--terracotta-dark, #8a4b2a);
+  border: 1px solid var(--terracotta, #c2703f);
+}
+.place-action-btn.blog:hover {
+  background: var(--terracotta, #c2703f);
+  color: #fff;
+}
 .place-action-btn.check.checked {
   background: var(--sage);
   border-color: var(--sage);

@@ -41,6 +41,8 @@
     "kaohsiung-shoushan-zoo-tickets-kids-tips",
     "taiwan-christmas-new-year-day-restaurants-night-markets",
     "taiwan-restaurant-one-dish-per-person-minimum-order",
+    "taiwan-carrefour-recommended-shopping-list",
+    "taiwan-px-mart-recommended-shopping-list",
   ];
   if (typeof module === "object" && module.exports) module.exports = { EN_BLOG_SLUGS };
   root.EN_BLOG_SLUGS = EN_BLOG_SLUGS;

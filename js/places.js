@@ -312,6 +312,20 @@
     }
   }
 
+
+  function martBlogHref(item) {
+    if (!IS_SHOPPING || !item) return "";
+    const id = itemId(item);
+    const name = String(item.name_ko || "").trim();
+    const slug = (id === "21" || name === "까르푸")
+      ? "taiwan-carrefour-recommended-shopping-list"
+      : (id === "29" || name === "PX마트")
+        ? "taiwan-px-mart-recommended-shopping-list"
+        : "";
+    if (!slug) return "";
+    return (EN_ON ? "/en/blog-" : "/blog-") + slug;
+  }
+
   function renderCard(item) {
     const key = itemChecklistKey(item);
     const checked = IS_SHOPPING && checklist.has(key);
@@ -336,6 +350,10 @@
     }
     if (IS_SHOPPING) {
       actions += `<button type="button" class="place-action-btn check${checked ? " checked" : ""}" data-check-key="${esc(key)}">${checked ? UI.checkRemove : UI.checkAdd}</button>`;
+      const blogHref = martBlogHref(item);
+      if (blogHref) {
+        actions += `<a class="place-action-btn blog" href="${blogHref}">${EN_ON ? "Read more on our blog" : "블로그에서 자세히 보기"}</a>`;
+      }
     }
 
     return `
