@@ -19,6 +19,26 @@
 
 const BLOG_LIST = [
   {
+    "slug": "taoyuan-airport-phone-charging",
+    "date": "2026-12-31",
+    "image": "assets/images/blog/taoyuan-airport-phone-charging-cover.jpg",
+    "regions": [
+      "taipei"
+    ],
+    "ko": {
+      "eyebrow": "대만 여행 가이드 · 공항",
+      "title": "타오위안 공항 충전 장소: 1·2터미널 무료 콘센트와 보조배터리 기내 반입 규정",
+      "desc": "타오위안 국제공항 1·2터미널에서 휴대폰을 무료로 충전할 수 있는 곳을 출국 심사 전후로 나눠 정리했어요. 전압과 어댑터, 보조배터리 대여와 기내 반입 규정도 확인하세요.",
+      "meta": "타오위안공항 · 여행 정보"
+    },
+    "en": {
+      "eyebrow": "Taiwan Travel Guide · Airport",
+      "title": "Where to Charge Your Phone at Taoyuan Airport: Free Outlets in Terminals 1 and 2 and Power Bank Rules",
+      "desc": "Find free phone charging spots in Taoyuan International Airport Terminals 1 and 2, before and after departure immigration, plus information on plugs, power bank rentals, and carry-on rules.",
+      "meta": "Taoyuan Airport · Travel Tips"
+    }
+  },
+  {
     "slug": "taiwan-carrefour-recommended-shopping-list",
     "date": "2026-12-29",
     "image": "assets/images/blog/taiwan-carrefour-recommended-shopping-list-cover.jpg",
@@ -2238,6 +2258,395 @@ const BLOG_LIST = [
 ];
 
 const BLOG_POSTS = {
+  "taoyuan-airport-phone-charging": {
+    "heroImage": "assets/images/blog/taoyuan-airport-phone-charging-cover.jpg",
+    "ko": {
+      "pageTitle": "타오위안 공항 충전 장소: 1·2터미널 무료 콘센트와 보조배터리 기내 반입 규정 · 나만 아는 대만맛집",
+      "metaDescription": "타오위안 국제공항 1·2터미널에서 휴대폰을 무료로 충전할 수 있는 곳을 출국 심사 전후로 나눠 정리했어요. 전압과 어댑터, 보조배터리 대여와 기내 반입 규정도 확인하세요.",
+      "ogTitle": "타오위안 공항 충전 장소: 1·2터미널 무료 콘센트와 보조배터리 기내 반입 규정",
+      "eyebrow": "대만 여행 가이드 · 공항",
+      "title": "타오위안 공항 충전 장소: 1·2터미널 무료 콘센트와 보조배터리 기내 반입 규정",
+      "dek": "1·2터미널에서 출국 전후에 휴대폰을 충전할 수 있는 곳과 대만 전원, 보조배터리 반입 규정을 정리했어요.",
+      "metaAuthor": "나만 아는 대만맛집 편집팀",
+      "metaTopic": "타오위안공항 · 여행 정보",
+      "intro": "타오위안 국제공항(桃園國際機場, TPE)에서는 1터미널과 2터미널 모두 휴대폰을 무료로 충전할 수 있어요. 출국 심사 전에는 출발층 휴게 좌석을, 심사를 마친 뒤에는 탑승구 대합실과 4층 무료 휴게 공간인 &#x27;機場體驗區(공항 체험 구역)&#x27;를 찾아보세요. 대만에 막 도착했다면 두 터미널 1층 입국장에도 충전이 되는 자리가 있어요. 일부 좌석과 테이블에 일반 콘센트나 USB 포트가 설치되어 있어서 모든 자리에서 충전할 수 있는 건 아니니, 앉기 전에 확인해 보세요.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taoyuan-airport-phone-charging-cover.jpg",
+          "caption": "타오위안 국제공항 1터미널 외관"
+        },
+        {
+          "type": "p",
+          "html": "대표 사진: KCS · CC BY-SA 4.0"
+        },
+        {
+          "type": "compareTable",
+          "cities": [
+            "위치",
+            "1터미널",
+            "2터미널"
+          ],
+          "rows": [
+            {
+              "label": "입국장",
+              "values": [
+                "1층 입국장 일부 좌석",
+                "1층 입국장, 수하물 찾는 곳 주변 일부 좌석"
+              ]
+            },
+            {
+              "label": "출국 심사 전",
+              "values": [
+                "2층 출발층 휴게 공간",
+                "3층 출발층 휴게 공간"
+              ]
+            },
+            {
+              "label": "출국 심사 후",
+              "values": [
+                "3층 각 탑승구 대합실, 3층 안내데스크 옆, 4층 機場體驗區",
+                "탑승구 대합실, 3층 D9 맞은편 桃花源圖書館, 4층 북쪽 機場體驗區"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "01 · 1터미널 충전 장소"
+        },
+        {
+          "type": "p",
+          "html": "체크인을 마치고 아직 출국 심사를 받지 않았다면 2층 출발층의 휴게 공간을 살펴보세요. 배웅 나온 사람과 조금 더 시간을 보내거나 출국 심사 전에 쉬어 갈 때 쓸 수 있는 곳이에요."
+        },
+        {
+          "type": "p",
+          "html": "보안 검색과 출국 심사를 마쳤다면 3층 탑승구 대합실에서 좌석 근처의 콘센트와 USB 포트를 확인하면 돼요. 빈자리가 없으면 3층 출국 구역 안내데스크(服務台) 옆으로 가도 충전할 수 있어요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taoyuan-airport-phone-charging-01.jpg",
+          "caption": "타오위안공항 1터미널 A8 탑승구 대합실"
+        },
+        {
+          "type": "p",
+          "html": "사진: LiCheng Shih · CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "html": "오래 기다리면서 앉아 있고 싶다면 4층 환야(Plaza Premium, 環亞) 라운지 옆 機場體驗區가 좋아요. 출국 심사를 마친 승객이 무료로 이용하며 24시간 열려 있어요. 긴 테이블과 소파가 있고 무료 USB 충전도 할 수 있어요. 같은 공간에 무료 샤워실도 있어요. 이용 시간과 준비물은 <a href=\"/blog-taoyuan-airport-terminal1-free-shower\">타오위안공항 1터미널 무료 샤워실</a> 글을 참고하세요."
+        },
+        {
+          "type": "h2",
+          "text": "02 · 2터미널 충전 장소"
+        },
+        {
+          "type": "p",
+          "html": "2터미널 출발층은 3층이에요. 출국 심사 전에는 3층 남북쪽 휴게 구역의 일부 좌석에서 충전할 수 있어요. 새벽 비행기를 타기 위해 전날 밤부터 공항에 와 있다면 휴대전화와 충전기가 잘 보이는 곳에 앉으세요."
+        },
+        {
+          "type": "p",
+          "html": "출국 심사를 마친 뒤에는 각 탑승구 대합실에 있는 USB 포트나 콘센트를 이용하세요. D구역에서 기다린다면 3층 D9 탑승구 맞은편의 도화원 도서관(桃花源圖書館)에도 무료 충전 시설이 있어요. D구역의 &#x27;台灣好&#x27; 광장에서도 휴대폰을 충전하며 쉴 수 있어요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taoyuan-airport-phone-charging-02.jpg",
+          "caption": "타오위안공항 2터미널 내부"
+        },
+        {
+          "type": "p",
+          "html": "사진: Illinois_Roadbuff (Rogue Jr) · CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "html": "2터미널의 무료 機場體驗區는 출국 심사 후 들어가는 4층 북쪽에 있어요. 테이블과 좌석 주변에 일반 콘센트와 USB 포트가 있고, 이용 시간은 06:00~24:00예요. 심야나 새벽에 출국 심사를 마쳤다면 4층보다 탑승구 대합실을 먼저 둘러보는 편이 나아요."
+        },
+        {
+          "type": "h2",
+          "text": "03 · 대만에 도착했을 때 충전하려면"
+        },
+        {
+          "type": "p",
+          "html": "두 터미널 모두 1층 입국장의 일부 좌석에서 충전할 수 있어요. 2터미널은 수하물 찾는 곳 주변에도 충전 좌석이 있어요. 도착하자마자 지도 앱을 켜거나 교통편을 찾아야 한다면 시내로 나가기 전에 잠깐 충전해도 괜찮아요. 배터리 걱정 없이 입국 절차를 밟으려면 <a href=\"/blog-taiwan-arrival-card-twac-guide\">대만 입국신고서 TWAC 작성 방법</a>을 미리 읽고 신고서 화면을 캡처해 두세요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taoyuan-airport-phone-charging-03.jpg",
+          "caption": "타오위안공항 2터미널 입국장"
+        },
+        {
+          "type": "p",
+          "html": "사진: Cheng-en Cheng · CC BY-SA 2.0"
+        },
+        {
+          "type": "p",
+          "html": "휴대폰이 거의 꺼져 간다면 공항철도 역에서 보조배터리를 빌리는 방법도 있어요. 타오위안 공항철도 공식 사이트에는 A12 공항 1터미널역과 A13 공항 2터미널역에 보조배터리(行動電源) 서비스가 안내되어 있어요. 2026년에 운영 업체가 바뀌었고, 그 뒤로 대여나 반납이 어렵다는 불만도 나왔어요. 빌리기 전에 기기에 표시된 요금을 확인하고, 빌린 곳과 같은 업체의 반납 장소가 어디인지 알아 두세요. 다른 브랜드의 반납기에 넣으면 정상적으로 반납되지 않을 수 있어요."
+        },
+        {
+          "type": "p",
+          "html": "입국 후 인터넷이 없으면 우버 호출도, 지도 확인도 어려워요. 어떤 데이터를 쓸지 정하지 않았다면 <a href=\"/blog-taiwan-esim-data-vs-tourist-sim\">대만 eSIM과 현지 유심 비교</a>를 참고하세요. <a href=\"/blog-taiwan-uber-sms-verification-airport-pickup\">대만 우버 문자 인증과 공항 픽업</a>, <a href=\"/blog-taoyuan-airport-bus-to-taichung-ticket-counter\">타오위안공항에서 타이중까지 가는 버스</a>도 따로 정리해 두었어요. 늦게 도착했다면 <a href=\"/blog-taoyuan-airport-midnight-arrival-transport\">타오위안공항 새벽 도착 교통</a> 글을 보고 이동 수단을 먼저 확인하세요."
+        },
+        {
+          "type": "h2",
+          "text": "04 · 무료 좌석이 없을 때: 유료 라운지"
+        },
+        {
+          "type": "p",
+          "html": "라운지를 이용할 수 있는 승객이라면 그곳에서 충전하며 쉬어도 돼요. 예를 들어 1터미널 4층 출국 구역에 있는 환야 라운지(Plaza Premium Lounge, D구역)는 충전 시설을 갖추고 있어요. 유료 라운지는 입장 조건이 있고, 機場體驗區는 별도의 무료 공간이니 입구의 이름을 보고 들어가세요."
+        },
+        {
+          "type": "h2",
+          "text": "05 · 한국 충전기에 어댑터가 필요할까요?"
+        },
+        {
+          "type": "p",
+          "html": "대만의 일반 전압은 110V, 60Hz이고 콘센트는 납작한 두 갈래 플러그를 꽂는 A타입과 접지 단자가 하나 더 있는 B타입이에요. 한국의 둥근 두 갈래 플러그는 그대로 들어가지 않으니 변환 어댑터를 가져오세요. USB 포트가 있고 내 케이블과 맞는다면 어댑터 없이 바로 연결할 수 있어요."
+        },
+        {
+          "type": "p",
+          "html": "변압기까지 필요한지는 충전기에 적힌 입력 전압을 보면 알 수 있어요. &#x27;INPUT 100-240V&#x27;라고 적혀 있으면 110V에서도 쓸 수 있고 플러그 모양만 바꾸면 돼요. 220V 전용 제품을 변환 어댑터에만 꽂아 쓰면 안 돼요. 충전기와 짧은 케이블은 위탁 수하물이 아닌 기내 가방에 넣어 두세요."
+        },
+        {
+          "type": "h2",
+          "text": "06 · 보조배터리 기내 반입 규정"
+        },
+        {
+          "type": "p",
+          "html": "대만 민항국(CAA)은 2026년 4월 8일부터 국제민간항공기구(ICAO) 규정에 맞춰 승객 1인당 보조배터리를 2개까지만 허용하고 있어요. 보조배터리는 위탁 수하물에 넣을 수 없고 기내로 직접 들고 타야 해요. 비행 중에는 보조배터리를 사용하거나 보조배터리 자체를 충전할 수 없으니 탑승 전에 휴대폰을 충전해 두세요. 단락을 막기 위해 단자를 보호하고 하나씩 따로 보관하는 것도 중요해요."
+        },
+        {
+          "type": "p",
+          "html": "용량 제한도 바뀌었어요. 중화항공, 스타럭스항공, 타이거에어타이완은 이미 100Wh를 넘는 보조배터리의 반입을 막고 있고, 에바항공과 대한항공도 2027년 1월 1일부터 같은 제한을 적용해요. 국제항공운송협회(IATA)의 새 위험물 규정도 2027년 1월 1일부터 100Wh 초과 리튬이온 보조배터리를 허용하지 않아요."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "보조배터리 본체에서 Wh 표시를 확인하세요."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "mAh만 적혀 있다면 Wh = mAh ÷ 1,000 × 정격 전압(V)으로 계산할 수 있어요. 정격 전압이 3.7V인 20,000mAh 제품은 74Wh예요."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "대한항공은 보조배터리를 직접 휴대하거나 좌석 앞주머니에 보관하라고 안내해요."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "항공사마다 세부 규정이 다르니 탑승할 항공사의 최신 안내를 확인하세요."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "한국으로 돌아가는 날에는 숙소에서 미리 충전하고 나오는 게 가장 편해요. 마지막 날까지 시내에서 시간을 보내고 공항에 갈 계획이라면 이동 중에 배터리가 줄어드는 것도 생각해 두세요. 공항 가기 전 일정은 <a href=\"/blog-taipei-afternoon-flight-last-day-itinerary\">타이베이 마지막 날 오후 비행기 전 일정</a>을 참고하세요. 공항에 도착해 출국 심사를 먼저 마치고 탑승구 근처에서 충전하면 이동 시간을 아끼면서 탑승 안내도 놓치지 않을 수 있어요. 남은 시간에 선물을 더 고르고 싶다면 <a href=\"/shopping\">대만 쇼핑 가이드</a>를 참고하세요."
+        },
+        {
+          "type": "p",
+          "html": "이 글은 1터미널과 2터미널 기준이에요. 3터미널은 북쪽 탑승 구역(D11~D18)이 2025년 12월에 먼저 문을 열었고, 그곳에 서서 이용하는 충전 콘센트가 있어요. 이 구역은 2터미널 D10 탑승구 너머로 이어지며 이동에 약 15분이 걸려요. 3터미널 본관은 2027년 12월 25일 개장을 목표로 하고 있으니, 방문할 때는 본인의 터미널과 탑승구를 항공편 안내에서 확인하세요."
+        }
+      ]
+    },
+    "en": {
+      "pageTitle": "Where to Charge Your Phone at Taoyuan Airport: Free Outlets in Terminals 1 and 2 and Power Bank Rules · My Secret Taiwan Eats",
+      "metaDescription": "Find free phone charging spots in Taoyuan International Airport Terminals 1 and 2, before and after departure immigration, plus information on plugs, power bank rentals, and carry-on rules.",
+      "ogTitle": "Where to Charge Your Phone at Taoyuan Airport: Free Outlets in Terminals 1 and 2 and Power Bank Rules",
+      "eyebrow": "Taiwan Travel Guide · Airport",
+      "title": "Where to Charge Your Phone at Taoyuan Airport: Free Outlets in Terminals 1 and 2 and Power Bank Rules",
+      "dek": "Find places to charge your phone before and after departure immigration in Terminals 1 and 2, plus Taiwan plug and power bank information.",
+      "metaAuthor": "My Secret Taiwan Eats Editorial",
+      "metaTopic": "Taoyuan Airport · Travel Tips",
+      "intro": "You can charge your phone for free in both Terminal 1 and Terminal 2 at Taoyuan International Airport (桃園國際機場, TPE). Before departure immigration, look for seating in the departure hall rest areas. After going through immigration, check the waiting areas at the boarding gates and the free rest space on the 4th floor called 機場體驗區 (Airport Experience Zone). If you&#x27;ve just arrived in Taiwan, some seats in the 1st-floor arrivals halls of both terminals also offer charging. Power outlets or USB ports are only built into some seats and tables, so check before you sit down.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taoyuan-airport-phone-charging-cover.jpg",
+          "caption": "Exterior of Terminal 1 at Taoyuan International Airport"
+        },
+        {
+          "type": "p",
+          "html": "Cover photo: KCS · CC BY-SA 4.0"
+        },
+        {
+          "type": "compareTable",
+          "cities": [
+            "Location",
+            "Terminal 1",
+            "Terminal 2"
+          ],
+          "rows": [
+            {
+              "label": "Arrivals",
+              "values": [
+                "Some seats in the 1st-floor arrivals hall",
+                "Some seats in the 1st-floor arrivals hall and around baggage claim"
+              ]
+            },
+            {
+              "label": "Before departure immigration",
+              "values": [
+                "2nd-floor departure hall rest area",
+                "3rd-floor departure hall rest area"
+              ]
+            },
+            {
+              "label": "After departure immigration",
+              "values": [
+                "3rd-floor gate waiting areas, next to the 3rd-floor service desk, 4th-floor 機場體驗區",
+                "Gate waiting areas, 桃花源圖書館 (Taohuayuan Library) opposite D9 on the 3rd floor, north side of the 4th-floor 機場體驗區"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "01 · Charging in Terminal 1"
+        },
+        {
+          "type": "p",
+          "html": "If you&#x27;ve checked in but haven&#x27;t gone through departure immigration yet, look around the rest area of the 2nd-floor departure hall. It&#x27;s useful when you&#x27;re spending a little more time with people seeing you off or resting before going through immigration."
+        },
+        {
+          "type": "p",
+          "html": "After security and departure immigration, check for outlets and USB ports near your seat in the 3rd-floor gate waiting areas. If no seats are free, you can also charge next to the service desk (服務台) in the 3rd-floor restricted area."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taoyuan-airport-phone-charging-01.jpg",
+          "caption": "Waiting area at Gate A8 in Taoyuan Airport Terminal 1"
+        },
+        {
+          "type": "p",
+          "html": "Photo: LiCheng Shih · CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "html": "For a longer wait, head to the 4th-floor 機場體驗區 next to the Plaza Premium Lounge (環亞). It&#x27;s free for passengers who have cleared departure procedures and is open 24 hours. There are long tables and sofas, along with free USB charging. The free showers in the same area have separate hours and requirements, which you can read about in our guide to the <a href=\"/blog-taoyuan-airport-terminal1-free-shower\">free showers in Taoyuan Airport Terminal 1</a>."
+        },
+        {
+          "type": "h2",
+          "text": "02 · Charging in Terminal 2"
+        },
+        {
+          "type": "p",
+          "html": "Departures in Terminal 2 are on the 3rd floor. Before departure immigration, you can charge at some seats in the north and south rest areas on the 3rd floor. If you&#x27;re at the airport the night before an early flight, choose a seat where you can keep an eye on your phone and charger."
+        },
+        {
+          "type": "p",
+          "html": "After departure immigration, use the USB ports or power outlets in the gate waiting areas. If you&#x27;re waiting in the D area, the 桃花源圖書館 (Taohuayuan Library), opposite Gate D9 on the 3rd floor, also has free charging facilities. You can also rest while charging your phone at the 台灣好 plaza in the D area."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taoyuan-airport-phone-charging-02.jpg",
+          "caption": "Interior of Taoyuan Airport Terminal 2"
+        },
+        {
+          "type": "p",
+          "html": "Photo: Illinois_Roadbuff (Rogue Jr) · CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "html": "Terminal 2&#x27;s free 機場體驗區 is on the north side of the 4th floor, after departure immigration. There are power outlets and USB ports around the tables and seats, and it&#x27;s open from 06:00 to 24:00. If you clear departure procedures late at night or before dawn, it&#x27;s better to check the gate waiting areas first."
+        },
+        {
+          "type": "h2",
+          "text": "03 · Charging when you arrive in Taiwan"
+        },
+        {
+          "type": "p",
+          "html": "You can charge at some seats in the 1st-floor arrivals halls of both terminals. In Terminal 2, there are also charging seats around the baggage claim area. If you need to open a map app or find transportation as soon as you land, you can take a few minutes to charge. To make the arrival process easier without worrying about your battery, read our <a href=\"/en/blog-taiwan-arrival-card-twac-guide\">Taiwan Arrival Card (TWAC) guide</a> in advance and take a screenshot of your completed arrival card."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/taoyuan-airport-phone-charging-03.jpg",
+          "caption": "Arrivals hall in Taoyuan Airport Terminal 2"
+        },
+        {
+          "type": "p",
+          "html": "Photo: Cheng-en Cheng · CC BY-SA 2.0"
+        },
+        {
+          "type": "p",
+          "html": "If your phone is about to die, you can rent a power bank at the Airport MRT stations. The official Taoyuan Metro website lists power bank (行動電源) services at A12 Airport Terminal 1 Station and A13 Airport Terminal 2 Station. The operator changed in 2026, and passengers subsequently complained that borrowing or returning power banks was difficult. Before renting, check the price shown on the machine and where you can return the power bank to the same company. Putting it into another brand&#x27;s machine may not register as a return."
+        },
+        {
+          "type": "p",
+          "html": "Without internet after arriving, it&#x27;s hard to call an Uber or check a map. If you haven&#x27;t decided how to get online, see our guide to <a href=\"/blog-taiwan-esim-data-vs-tourist-sim\">comparing Taiwan eSIMs and local SIMs</a>. We also have separate guides to <a href=\"/blog-taiwan-uber-sms-verification-airport-pickup\">Uber SMS verification and airport pickup in Taiwan</a> and <a href=\"/blog-taoyuan-airport-bus-to-taichung-ticket-counter\">buses from Taoyuan Airport to Taichung</a>. If you land late, check your transportation options first in our guide to <a href=\"/en/blog-taoyuan-airport-midnight-arrival-transport\">getting into the city after a late-night arrival</a>."
+        },
+        {
+          "type": "h2",
+          "text": "04 · If there are no free seats: paid lounges"
+        },
+        {
+          "type": "p",
+          "html": "If you have lounge access, you can charge your phone while resting there. For example, the Plaza Premium Lounge in Zone D, on the 4th floor of Terminal 1&#x27;s restricted departure area, has charging stations. Paid lounges have entry requirements, while the 機場體驗區 is a separate free space, so check the name at the entrance."
+        },
+        {
+          "type": "h2",
+          "text": "05 · Do you need an adapter for a Korean charger?"
+        },
+        {
+          "type": "p",
+          "html": "Taiwan&#x27;s standard electricity supply is 110V at 60Hz. Outlets are Type A, which takes two flat pins, and Type B, which has an additional grounding pin. Korean plugs with two round pins won&#x27;t fit directly, so bring a plug adapter. If there&#x27;s a USB port that fits your cable, you can connect it directly without an adapter."
+        },
+        {
+          "type": "p",
+          "html": "To see whether you need a voltage converter, check the input rating printed on your charger. If it says &quot;INPUT 100-240V,&quot; it works on 110V and only needs a plug adapter. Don&#x27;t use a 220V-only device with just a plug adapter. Keep your charger and a short cable in your carry-on bag, not in your checked luggage."
+        },
+        {
+          "type": "h2",
+          "text": "06 · Taking power banks on the plane"
+        },
+        {
+          "type": "p",
+          "html": "Since April 8, 2026, Taiwan&#x27;s Civil Aeronautics Administration (CAA) has followed International Civil Aviation Organization (ICAO) rules and limited each passenger to two power banks. Power banks can&#x27;t go in checked luggage; you must carry them into the cabin. During the flight, you can&#x27;t use a power bank or recharge the power bank itself, so charge your phone before boarding. It&#x27;s also important to protect the terminals and pack each battery separately to prevent short circuits."
+        },
+        {
+          "type": "p",
+          "html": "Capacity limits have changed as well. China Airlines, STARLUX Airlines, and Tigerair Taiwan already prohibit power banks over 100Wh, and EVA Air and Korean Air will apply the same limit from January 1, 2027. The International Air Transport Association&#x27;s (IATA) new dangerous goods regulations also won&#x27;t allow lithium-ion power banks over 100Wh from January 1, 2027."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "Check the Wh marking on the power bank itself."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "If only mAh is printed, calculate Wh = mAh ÷ 1,000 × rated voltage (V). A 20,000mAh power bank with a rated voltage of 3.7V is 74Wh."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "Korean Air advises passengers to keep power banks on their person or in the seat pocket in front of them."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "Detailed rules differ by airline, so check the latest guidance from the airline you&#x27;re flying with."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "On the day you return to Korea, the easiest option is to charge your phone at your accommodation before leaving. If you plan to spend time in the city before going to the airport, as in our guide to <a href=\"/blog-taipei-afternoon-flight-last-day-itinerary\">planning your last day in Taipei before an afternoon flight</a>, keep in mind how much battery you&#x27;ll use while traveling. Once you reach the airport, clearing departure procedures first and charging near your gate saves travel time and helps you avoid missing boarding announcements. If you want to pick up more gifts in your remaining time, see our <a href=\"/en/shopping\">Taiwan shopping guide</a>."
+        },
+        {
+          "type": "p",
+          "html": "This guide focuses on Terminals 1 and 2. In Terminal 3, the North Concourse (D11–D18) opened first, in December 2025, and has standing spots with power outlets. This concourse extends beyond Gate D10 in Terminal 2 and takes about 15 minutes to walk to. The main Terminal 3 building is targeting an opening on December 25, 2027, so check your flight information to confirm your terminal and gate when you visit."
+        }
+      ]
+    }
+  },
   "taiwan-carrefour-recommended-shopping-list": {
     "ko": {
       "pageTitle": "대만 까르푸 쇼핑리스트 28가지 · 나만 아는 대만맛집",
