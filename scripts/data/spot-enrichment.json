@@ -30053,6 +30053,256 @@
    },
    "method": "polished",
    "checked_at": "2026-12-28"
+  },
+  "1089": {
+   "name_zh": "京都府牛排",
+   "address_zh": "234新北市永和區保平里中山路一段13號",
+   "address_en": "234, New Taipei City, Yonghe District, Baoping Village, Section 1, Zhongshan Rd, 13號京都府牛排",
+   "hours_summary": [
+    "월~목 오전 11:00~오후 3:30, 오후 5:00~9:30",
+    "금~일 오전 11:00~오후 11:00"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": {
+    "label": "딩시역 頂溪站",
+    "zh": "頂溪站",
+    "distance": "400m",
+    "meters": 400
+   },
+   "menu": [
+    {
+     "name": "철판 스테이크(牛排)"
+    },
+    {
+     "name": "페이스트리 수프(酥皮濃湯)"
+    },
+    {
+     "name": "돈가스(豬排)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": null,
+   "price_range_schema": null,
+   "intro": "신베이 永和區 中山路一段에 있는 스테이크 식당으로, 딩시역 頂溪站에서 직선 약 400m 거리예요. 구글 지도 기준 매일 영업하며 월요일부터 목요일까지는 오후 브레이크 타임이 있어요. 구글 리뷰에서는 스테이크와 페이스트리 수프, 돈가스가 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJlWEkCwCpQjQRzo7E0BF3THE",
+    "rating": 4.4,
+    "reviews": 117
+   },
+   "method": "polished",
+   "checked_at": "2026-12-31"
+  },
+  "1090": {
+   "name_zh": "老丁手擀牛肉麵",
+   "address_zh": "251新北市淡水區中興里水源街一段40號",
+   "address_en": "Lao Ding Shou Gan Beef Noodle Restaurant, No. 40號, Section 1, Shuiyuan St, Zhongxing Village, Tamsui District, New Taipei City, 251",
+   "hours_summary": [
+    "월 오전 11:00~오후 8:00",
+    "수~일 오전 11:00~오후 8:00"
+   ],
+   "closed_days": "화요일",
+   "mrt": {
+    "label": "단수이역 淡水站",
+    "zh": "淡水站",
+    "distance": "500m",
+    "meters": 500
+   },
+   "menu": [
+    {
+     "name": "우육면(牛肉麵)"
+    },
+    {
+     "name": "물만두(水餃)"
+    },
+    {
+     "name": "루웨이(滷味)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 NT$200 이하 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$1-200",
+   "intro": "신베이 淡水區 水源街一段에 있는 수타면 식당으로, 단수이역 淡水站에서 직선 약 500m 거리예요. 구글 지도 기준 화요일은 쉬어요. 구글 리뷰에서는 우육면(牛肉麵), 물만두(水餃), 루웨이(滷味)가 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJUbgDMQClQjQRGNajOysLzdE",
+    "rating": 4.7,
+    "reviews": 214
+   },
+   "method": "polished",
+   "checked_at": "2026-12-31"
+  },
+  "1091": {
+   "name_zh": "野營咖哩 Kyanpu Curry",
+   "address_zh": "251新北市淡水區新生里中正路330-1號",
+   "address_en": "野營咖哩Kyanpu Curry, No. 330-1號, Zhongzheng Rd, Xinsheng Village, Tamsui District, New Taipei City, 251",
+   "hours_summary": [
+    "월~목 오전 11:30~오후 10:00",
+    "금~토 오전 11:30~오후 10:30"
+   ],
+   "closed_days": "일요일",
+   "mrt": {
+    "label": "단수이역 淡水站",
+    "zh": "淡水站",
+    "distance": "1050m",
+    "meters": 1050
+   },
+   "menu": [
+    {
+     "name": "카레(咖哩)"
+    },
+    {
+     "name": "리소토(燉飯)"
+    },
+    {
+     "name": "플랫브레드(薄餅)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 약 NT$200~400 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$200-400",
+   "intro": "신베이 淡水區 中正路에 있는 캠핑 테마의 카레 식당으로, 단수이역 淡水站에서 직선 약 1,050m 거리예요. 구글 지도 기준 일요일은 쉬어요. 구글 리뷰에서는 카레(咖哩), 리소토(燉飯), 플랫브레드(薄餅)가 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJffP0nFqlQjQRbcgENpu2qkY",
+    "rating": 4.3,
+    "reviews": 1433
+   },
+   "method": "polished",
+   "checked_at": "2026-12-31"
+  },
+  "1092": {
+   "name_zh": "合味台灣小吃",
+   "address_zh": "251新北市淡水區長庚里中正路30號",
+   "address_en": "251, New Taipei City, Tamsui District, Changgeng Village, Zhongzheng Rd, 30號合味台灣小吃",
+   "hours_summary": [
+    "수~일 오전 11:00~오후 2:00, 오후 4:30~7:00"
+   ],
+   "closed_days": "월요일, 화요일",
+   "mrt": {
+    "label": "단수이역 淡水站",
+    "zh": "淡水站",
+    "distance": "200m",
+    "meters": 200
+   },
+   "menu": [
+    {
+     "name": "파이구(排骨)"
+    },
+    {
+     "name": "루러우판(滷肉飯)"
+    },
+    {
+     "name": "완탕(餛飩)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 NT$400 이하 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$1-400",
+   "intro": "신베이 淡水區 中正路에 있는 대만 가정식 식당으로, 단수이역 淡水站에서 직선 약 200m 거리예요. 구글 지도 기준 월요일과 화요일은 쉬며, 점심과 저녁 사이에 브레이크 타임이 있어요. 파이구와 루러우판을 파며, 리뷰에서 완탕 요리도 언급돼요.",
+   "google": {
+    "place_id": "ChIJs2Z2UZKlQjQRnViS432QYjw",
+    "rating": 4.6,
+    "reviews": 267
+   },
+   "method": "polished",
+   "checked_at": "2026-12-31"
+  },
+  "1093": {
+   "name_zh": "來鴨Laiya烤鴨專賣店",
+   "address_zh": "260宜蘭縣宜蘭市新民里舊城東路21之1號",
+   "address_en": "260, Yilan County, Yilan City, Xinmin Village, Jiucheng E Rd, 21之1號來鴨Laiya烤鴨專賣店",
+   "hours_summary": [
+    "매일 오전 10:00~오후 7:00"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "오리구이(烤鴨)"
+    },
+    {
+     "name": "오리뼈 볶음(炒鴨骨)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 약 NT$200~400 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$200-400",
+   "intro": "이란 宜蘭市 舊城東路에 있는 포장 위주의 오리구이 전문점으로, 오리를 썬 고기와 볶은 뼈 두 가지 방식으로 제공해요. 구글 지도 기준 매일 오전 10시부터 오후 7시까지 영업하며, 가게는 휴무일을 팬 페이지에 공지한다고 안내해요. 리뷰에서는 오리구이와 오리뼈 볶음이 반복해서 언급돼요.",
+   "google": {
+    "place_id": "ChIJ94mdFNvlZzQRB5fFmYcrieE",
+    "rating": 4.8,
+    "reviews": 278
+   },
+   "method": "polished",
+   "checked_at": "2026-12-31"
+  },
+  "1094": {
+   "name_zh": "「阿華當歸鴨｜阿華鴨肉飯」",
+   "address_zh": "260宜蘭縣宜蘭市健康路二段139號",
+   "address_en": "260, Yilan County, Yilan City, Section 2, Jiankang Rd, 139號「阿華當歸鴨｜阿華鴨肉飯」",
+   "hours_summary": [
+    "화~금 오전 10:30~오후 2:00, 오후 4:30~7:30",
+    "토~일 오전 11:00~오후 8:00"
+   ],
+   "closed_days": "월요일",
+   "mrt": null,
+   "menu": [
+    {
+     "name": "오리고기 덮밥(鴨肉飯)"
+    },
+    {
+     "name": "당귀오리면(當歸鴨肉麵線)"
+    },
+    {
+     "name": "오리고기 도시락(鴨肉便當)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 NT$200 이하 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$1-200",
+   "intro": "이란 宜蘭市 健康路二段에 있는 당귀오리 전문점으로, 가게는 지점 없이 한 곳에서만 운영한다고 안내해요. 구글 지도 기준 월요일은 쉬어요. 가게와 구글 리뷰에서는 오리고기 덮밥(鴨肉飯), 당귀오리면(當歸鴨肉麵線), 도시락이 반복해서 언급돼요.",
+   "google": {
+    "place_id": "ChIJCdvCWFLlZzQRewzWrKwYBRY",
+    "rating": 4.4,
+    "reviews": 127
+   },
+   "method": "polished",
+   "checked_at": "2026-12-31"
+  },
+  "1095": {
+   "name_zh": "永康牛肉麵",
+   "address_zh": "106臺北市大安區永康里金山南路二段31巷17號",
+   "address_en": "융캉우육면 No. 17號, Lane 31, Section 2, Jinshan S Rd, Yongkang Village, Da’an District, Taipei City, 106",
+   "hours_summary": [
+    "매일 오전 11:00~오후 8:30"
+   ],
+   "closed_days": "없음(매일 영업)",
+   "mrt": {
+    "label": "둥먼역 東門站",
+    "zh": "東門站",
+    "distance": "150m",
+    "meters": 150
+   },
+   "menu": [
+    {
+     "name": "우육면(牛肉麵)"
+    },
+    {
+     "name": "곱창(肥腸)"
+    },
+    {
+     "name": "찜 돼지갈비(蒸排骨)"
+    }
+   ],
+   "menu_source": "polished",
+   "price_range": "1인 약 NT$200~400 (구글 리뷰 작성자 보고 기준)",
+   "price_range_schema": "NT$200-400",
+   "intro": "타이베이 大安區 金山南路二段 골목에 있는 우육면 식당으로, 둥먼역 東門站에서 직선 약 150m 거리예요. 구글 지도 기준 매일 오전 11시부터 오후 8시 30분까지 영업해요. 구글 리뷰에서는 우육면(牛肉麵), 곱창(肥腸), 찜 돼지갈비(蒸排骨)가 자주 언급돼요.",
+   "google": {
+    "place_id": "ChIJgRdW94KpQjQRODiapkz_DB0",
+    "rating": 3.7,
+    "reviews": 12338
+   },
+   "method": "polished",
+   "checked_at": "2026-12-31"
   }
  },
  "skipped": {
