@@ -19,6 +19,26 @@
 
 const BLOG_LIST = [
   {
+    "slug": "easy-wallet-korean-language-setup",
+    "date": "2027-01-02",
+    "image": "assets/images/blog/easy-wallet-korean-language-setup-cover.jpg",
+    "regions": [
+      "taipei"
+    ],
+    "ko": {
+      "eyebrow": "대만 여행 가이드 · 교통카드",
+      "title": "이지월렛 한국어 지원될까? 한국어 설정과 한국인 여행자 사용법",
+      "desc": "이지월렛(悠遊付)은 한국어를 지원하지 않고 앱 언어도 번체 중국어뿐이에요. 가입 조건과 이지카드와의 차이, 여행자가 앱 없이 이지카드를 쓰는 방법을 정리했어요.",
+      "meta": "이지카드 · 여행 정보"
+    },
+    "en": {
+      "eyebrow": "Taiwan Travel Guide · Transit Card",
+      "title": "Does Easy Wallet Support Korean? Language Settings and How Korean Travelers Can Use It",
+      "desc": "Easy Wallet (悠遊付) does not support Korean, and the app is available only in Traditional Chinese. Here are the sign-up requirements, how it differs from EasyCard, and how travelers can use EasyCard without the app.",
+      "meta": "EasyCard · Travel Tips"
+    }
+  },
+  {
     "slug": "taoyuan-airport-phone-charging",
     "date": "2026-12-31",
     "image": "assets/images/blog/taoyuan-airport-phone-charging-cover.jpg",
@@ -2258,6 +2278,313 @@ const BLOG_LIST = [
 ];
 
 const BLOG_POSTS = {
+  "easy-wallet-korean-language-setup": {
+    "heroImage": "assets/images/blog/easy-wallet-korean-language-setup-cover.jpg",
+    "ko": {
+      "pageTitle": "이지월렛 한국어 지원될까? 한국어 설정과 한국인 여행자 사용법 · 나만 아는 대만맛집",
+      "metaDescription": "이지월렛(悠遊付)은 한국어를 지원하지 않고 앱 언어도 번체 중국어뿐이에요. 가입 조건과 이지카드와의 차이, 여행자가 앱 없이 이지카드를 쓰는 방법을 정리했어요.",
+      "ogTitle": "이지월렛 한국어 지원될까? 한국어 설정과 한국인 여행자 사용법",
+      "eyebrow": "대만 여행 가이드 · 교통카드",
+      "title": "이지월렛 한국어 지원될까? 한국어 설정과 한국인 여행자 사용법",
+      "dek": "이지월렛의 언어 지원과 가입 조건, 이지카드와의 차이, 여행자가 알아 두면 좋은 사용법을 정리했어요.",
+      "metaAuthor": "나만 아는 대만맛집 편집팀",
+      "metaTopic": "이지카드 · 여행 정보",
+      "intro": "이지월렛(Easy Wallet, 悠遊付)은 한국어를 지원하지 않아요. 앱 언어는 번체 중국어뿐이고, 앱 안에서 언어를 바꾸는 메뉴도 없어요. 게다가 가입하려면 대만 휴대폰 번호와 신분증(외국인은 거류증)이 필요해서, 한국에서 온 단기 여행자는 가입하기가 어려워요. 그래서 여행 중이라면 이지월렛 대신 실물 이지카드(悠遊卡)를 쓰는 편이 훨씬 간단해요.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": "assets/images/blog/easy-wallet-korean-language-setup-cover.jpg",
+          "caption": "타이베이역 MRT 지하에 있는 이지카드 충전기"
+        },
+        {
+          "type": "p",
+          "html": "대표 사진: Solomon203 · CC BY-SA 3.0"
+        },
+        {
+          "type": "h2",
+          "text": "01 · 이지월렛 한국어 설정, 왜 안 되나요?"
+        },
+        {
+          "type": "p",
+          "html": "앱스토어에 등록된 Easy Wallet 悠遊付의 지원 언어는 중국어(번체) 하나뿐이에요. 한국어는 물론 영어도 지원 언어 목록에 없어요. 한국어 지원 시기도 발표된 내용이 없어요. 앱 화면을 꼭 읽어야 한다면 번역 앱의 카메라 번역으로 버튼을 비춰 보는 방법이 가장 현실적이에요."
+        },
+        {
+          "type": "h2",
+          "text": "02 · 이지월렛 가입 조건은?"
+        },
+        {
+          "type": "p",
+          "html": "이지카드 회사의 공식 안내에 따르면 이지월렛에 가입하려면 대만 휴대폰 번호와 신분증 또는 거류증이 필요해요. 외국인은 성인만 가입할 수 있고, 유효기간이 남은 칩 거류증과 대만에서 만든 금융 계좌를 준비해야 해요. 거류증으로 가입하면 居留證驗證을 선택해 거류증 앞뒤를 올리고, 고객센터 확인을 거쳐 약 14일 안에 회원 가입 알림을 받아요."
+        },
+        {
+          "type": "p",
+          "html": "단기 여행자는 대만 휴대폰 번호나 거류증, 대만 금융 계좌가 없는 경우가 대부분이라 가입이 어려워요. 여행 기간에 교통카드가 필요하다면 이지카드 실물 카드를 사서 쓰는 편이 빨라요."
+        },
+        {
+          "type": "h2",
+          "text": "03 · 이지월렛과 이지카드는 어떻게 다른가요?"
+        },
+        {
+          "type": "compareTable",
+          "cities": [
+            "구분",
+            "이지카드(悠遊卡)",
+            "이지월렛(悠遊付)"
+          ],
+          "rows": [
+            {
+              "label": "형태",
+              "values": [
+                "실물 선불 교통카드",
+                "이지카드 회사가 운영하는 전자지갑 앱"
+              ]
+            },
+            {
+              "label": "주요 쓰임",
+              "values": [
+                "MRT·버스·기차·유바이크 승차, 편의점 등 소액 결제",
+                "QR 결제, 온라인 결제, 공과금 납부, 이체, 이지카드 관리"
+              ]
+            },
+            {
+              "label": "여행자 이용",
+              "values": [
+                "공항·MRT역·편의점에서 사서 현금으로 충전",
+                "가입에 대만 휴대폰 번호와 신분증·거류증 필요"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "이지카드는 지하철, 버스, 유바이크, 편의점에서 찍어 쓰는 선불 교통카드예요. 이지월렛은 같은 회사가 운영하는 전자지갑 계정으로, 상점 QR 결제와 온라인 결제, 공과금 납부, 계좌 충전과 이체, 이지카드 등록과 자동 충전 관리를 할 수 있어요. 앱 이름이 &#x27;Easy Wallet&#x27;이라 이지카드 앱처럼 보이지만, 결제 계정은 이지카드와 따로 움직인다고 생각하면 돼요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/easy-wallet-korean-language-setup-01.jpg",
+          "caption": "송산역 개찰구의 이지카드 단말기(왼쪽)와 다른 교통카드 단말기"
+        },
+        {
+          "type": "p",
+          "html": "사진: Solomon203 · CC BY-SA 3.0"
+        },
+        {
+          "type": "h2",
+          "text": "04 · 한국인 여행자는 이지카드를 어떻게 쓰면 될까요?"
+        },
+        {
+          "type": "p",
+          "html": "여행자는 이지카드를 공항, MRT역, 편의점에서 사서 현금으로 충전하면 충분해요. 교통에서 이지카드를 어디까지 쓸 수 있는지는 <a href=\"/blog-taipei-easycard-transport-guide\">타이베이 첫 여행, 이지카드만으로 충분할까?</a>에 정리돼 있어요. 현금이 필요하면 <a href=\"/blog-taiwan-atm-travel-card-no-fee\">대만 ATM 수수료 없이 뽑는 법</a>도 참고하세요."
+        },
+        {
+          "type": "p",
+          "html": "그래도 앱을 써 보고 싶다면, 회원가입 없이 카드 겉면에 적힌 외관 카드번호(外觀卡號)를 입력해 잔액과 거래 내역을 조회할 수 있어요. 이지카드 회사 안내에 따르면 조회일 기준 3일 전부터 3개월 전까지의 거래 내역을 볼 수 있고, 기명 카드처럼 분실 신고가 되는 카드는 생년월일도 입력해야 해요. 최근 며칠 사이의 내역은 MRT역 카드 조회기나 세븐일레븐 ibon, 패밀리마트 FamiPort에서 확인할 수 있어요."
+        },
+        {
+          "type": "p",
+          "html": "앱에서 자주 보이는 중국어 메뉴는 付款碼(결제 QR), 儲值(충전), 我的(내 정보), 交易紀錄(거래 내역), 悠遊卡(이지카드) 정도만 알아 두면 돼요. 앱이 불편하면 역 충전기나 개찰구, 편의점 계산대에서 잔액을 확인하는 방법도 있어요. 휴대폰에 카드를 대서 잔액을 보는 방법은 <a href=\"/blog-taipei-easycard-balance-check-topup\">이지카드 잔액 조회 글</a>에서 카드 종류별로 확인할 수 있어요."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/easy-wallet-korean-language-setup-02.jpg",
+          "caption": "타이베이역 지하 1층의 이지카드 타이베이 고객센터"
+        },
+        {
+          "type": "p",
+          "html": "사진: Solomon203 · CC BY-SA 3.0"
+        },
+        {
+          "type": "h2",
+          "text": "05 · 이지월렛 앱을 꼭 깔아야 할까요?"
+        },
+        {
+          "type": "p",
+          "html": "이지월렛의 핵심 기능인 QR 결제, 계좌 충전, 이지카드 자동 충전은 모두 회원만 쓸 수 있어서 단기 여행자는 이용하기 어려워요. 여행자에게 남는 건 이지카드 잔액과 거래 내역 조회 정도이고, 이것도 역 충전기와 개찰구, 편의점에서 확인할 수 있으니 앱을 깔지 않아도 여행에는 지장이 없어요."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "이지월렛은 한국어를 지원하지 않아요. 앱 언어는 번체 중국어뿐이에요."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "가입에는 대만 휴대폰 번호와 신분증 또는 거류증이 필요해요."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "단기 여행자는 실물 이지카드를 사서 현금으로 충전하면 충분해요."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "앱에서는 가입 없이 외관 카드번호로 잔액과 거래 내역을 조회할 수 있어요."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "식당에서 이지카드를 쓸 수 있는지는 <a href=\"/blog-taipei-restaurant-easycard-payment\">타이베이 식당 이지카드 결제</a> 글에, 이지카드 없이 MRT를 타는 방법은 <a href=\"/blog-taipei-mrt-credit-card-contactless\">타이베이 MRT 신용카드 탑승</a> 글에 있어요. 여행 경비는 <a href=\"/blog-taipei-family-budget-cash-card\">타이베이 가족여행 경비</a>를, 끼니는 <a href=\"/map\">대만 맛집 지도</a>에서 찾아보세요."
+        }
+      ]
+    },
+    "en": {
+      "pageTitle": "Does Easy Wallet Support Korean? Language Settings and How Korean Travelers Can Use It · My Secret Taiwan Eats",
+      "metaDescription": "Easy Wallet (悠遊付) does not support Korean, and the app is available only in Traditional Chinese. Here are the sign-up requirements, how it differs from EasyCard, and how travelers can use EasyCard without the app.",
+      "ogTitle": "Does Easy Wallet Support Korean? Language Settings and How Korean Travelers Can Use It",
+      "eyebrow": "Taiwan Travel Guide · Transit Card",
+      "title": "Does Easy Wallet Support Korean? Language Settings and How Korean Travelers Can Use It",
+      "dek": "Language support and sign-up requirements for Easy Wallet, how it differs from EasyCard, and what travelers should know.",
+      "metaAuthor": "My Secret Taiwan Eats Editorial",
+      "metaTopic": "EasyCard · Travel Tips",
+      "intro": "Easy Wallet (悠遊付) does not support Korean. The app is available only in Traditional Chinese, and there is no menu inside the app to change the language. Signing up also requires a Taiwan mobile phone number and a national ID (an ARC for foreigners), so short-term travelers from Korea will find it hard to register. For a trip, using a physical EasyCard (悠遊卡) instead of Easy Wallet is much simpler.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": "assets/images/blog/easy-wallet-korean-language-setup-cover.jpg",
+          "caption": "EasyCard add-value machines in the MRT area of Taipei Main Station"
+        },
+        {
+          "type": "p",
+          "html": "Cover photo: Solomon203 · CC BY-SA 3.0"
+        },
+        {
+          "type": "h2",
+          "text": "01 · Why can&#x27;t I set Easy Wallet to Korean?"
+        },
+        {
+          "type": "p",
+          "html": "The only language listed for Easy Wallet 悠遊付 on the App Store is Traditional Chinese. Neither Korean nor English is on the list of supported languages. No date for Korean support has been announced. If you really need to read the app screen, the most practical option is to point a translation app&#x27;s camera at the buttons."
+        },
+        {
+          "type": "h2",
+          "text": "02 · What are the sign-up requirements for Easy Wallet?"
+        },
+        {
+          "type": "p",
+          "html": "According to the EasyCard company&#x27;s official guidance, signing up for Easy Wallet requires a Taiwan mobile phone number and a national ID or an ARC. Foreigners must be adults and need a valid chip ARC plus a financial account opened in Taiwan. If you register with an ARC, choose 居留證驗證 (ARC verification), upload both sides of the ARC, and you will receive a membership notification after customer service review, within about 14 days."
+        },
+        {
+          "type": "p",
+          "html": "Most short-term travelers do not have a Taiwan mobile number, an ARC, or a Taiwan bank account, so signing up is difficult. If you need a transit card during your trip, buying a physical EasyCard is faster."
+        },
+        {
+          "type": "h2",
+          "text": "03 · How is Easy Wallet different from EasyCard?"
+        },
+        {
+          "type": "compareTable",
+          "cities": [
+            "",
+            "EasyCard (悠遊卡)",
+            "Easy Wallet (悠遊付)"
+          ],
+          "rows": [
+            {
+              "label": "Format",
+              "values": [
+                "Physical prepaid transit card",
+                "E-wallet app run by the EasyCard company"
+              ]
+            },
+            {
+              "label": "Main uses",
+              "values": [
+                "MRT, bus, train and YouBike rides, small purchases at convenience stores",
+                "QR payments, online payments, bill payments, transfers, EasyCard management"
+              ]
+            },
+            {
+              "label": "For travelers",
+              "values": [
+                "Buy at the airport, MRT stations or convenience stores and top up with cash",
+                "Sign-up needs a Taiwan mobile number and an ID or ARC"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "EasyCard is a prepaid transit card you tap on the MRT, buses, YouBike and at convenience stores. Easy Wallet is an e-wallet account run by the same company. It lets you pay by QR code at shops and online, pay utility bills, top up and transfer from a bank account, and register EasyCards and manage auto top-up. The app is called &#x27;Easy Wallet,&#x27; so it looks like an EasyCard app, but think of the payment account as separate from EasyCard."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/easy-wallet-korean-language-setup-01.jpg",
+          "caption": "An EasyCard reader (left) and another transit card reader at the Songshan Station ticket gate"
+        },
+        {
+          "type": "p",
+          "html": "Photo: Solomon203 · CC BY-SA 3.0"
+        },
+        {
+          "type": "h2",
+          "text": "04 · How can Korean travelers use EasyCard instead?"
+        },
+        {
+          "type": "p",
+          "html": "Travelers can simply buy an EasyCard at the airport, an MRT station or a convenience store and top it up with cash. For where EasyCard works on transport, see <a href=\"/blog-taipei-easycard-transport-guide\">Taipei First Trip: Is an EasyCard Enough?</a>. If you need cash, see <a href=\"/blog-taiwan-atm-travel-card-no-fee\">how to withdraw cash at Taiwan ATMs without fees</a>."
+        },
+        {
+          "type": "p",
+          "html": "If you still want to try the app, you can check the balance and transaction history without signing up by entering the outer card number (外觀卡號) printed on the card. According to the EasyCard company, you can see transactions from 3 days before the query date back to 3 months before, and cards that can be reported lost, such as registered cards, also require the holder&#x27;s birthday. For the most recent few days, use the ticket enquiry machines at MRT stations, or ibon at 7-ELEVEN and FamiPort at FamilyMart."
+        },
+        {
+          "type": "p",
+          "html": "The Chinese menu items you will see most often are 付款碼 (payment QR), 儲值 (top up), 我的 (my page), 交易紀錄 (transaction history) and 悠遊卡 (EasyCard). If the app is inconvenient, you can still check your balance at station add-value machines, ticket gates and convenience store counters. For checking the balance by tapping the card on your phone, see our <a href=\"/blog-taipei-easycard-balance-check-topup\">EasyCard balance check guide</a>, which explains it by card type."
+        },
+        {
+          "type": "figure",
+          "img": "assets/images/blog/easy-wallet-korean-language-setup-02.jpg",
+          "caption": "The EasyCard Taipei Customer Service Center on B1 of Taipei Main Station"
+        },
+        {
+          "type": "p",
+          "html": "Photo: Solomon203 · CC BY-SA 3.0"
+        },
+        {
+          "type": "h2",
+          "text": "05 · Do I really need to install the Easy Wallet app?"
+        },
+        {
+          "type": "p",
+          "html": "The core features of Easy Wallet, namely QR payment, bank-account top-up and EasyCard auto top-up, are for members only, so short-term travelers cannot easily use them. What remains for travelers is checking the EasyCard balance and transaction history, and you can do that at station add-value machines, ticket gates and convenience stores, so skipping the app will not get in the way of your trip."
+        },
+        {
+          "type": "tipList",
+          "items": [
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "Easy Wallet does not support Korean. The app is only in Traditional Chinese."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "Sign-up requires a Taiwan mobile phone number and a national ID or ARC."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "Short-term travelers can just buy a physical EasyCard and top it up with cash."
+            },
+            {
+              "mark": "✓",
+              "b": "",
+              "desc": "In the app, you can check the balance and history with the outer card number without signing up."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "To see where restaurants accept EasyCard, read <a href=\"/blog-taipei-restaurant-easycard-payment\">Paying with EasyCard at Taipei Restaurants</a>. To ride the MRT without an EasyCard, see <a href=\"/blog-taipei-mrt-credit-card-contactless\">Taipei MRT by Contactless Credit Card</a>. For trip costs, see <a href=\"/blog-taipei-family-budget-cash-card\">Family Budget for Taipei</a>, and find meals on the <a href=\"/map\">Taiwan food map</a>."
+        }
+      ]
+    }
+  },
   "taoyuan-airport-phone-charging": {
     "heroImage": "assets/images/blog/taoyuan-airport-phone-charging-cover.jpg",
     "ko": {

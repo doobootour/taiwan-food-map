@@ -5,6 +5,7 @@
 // Shared by the browser (/en/blog list) and the Node generators.
 (function (root) {
   const EN_BLOG_SLUGS = [
+    "easy-wallet-korean-language-setup",
     "taoyuan-airport-phone-charging",
     "taiwan-first-trip-region-choice",
     "taipei-easycard-transport-guide",
