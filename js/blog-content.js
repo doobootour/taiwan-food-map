@@ -2580,7 +2580,7 @@ const BLOG_POSTS = {
         },
         {
           "type": "p",
-          "html": "To see where restaurants accept EasyCard, read <a href=\"/blog-taipei-restaurant-easycard-payment\">Paying with EasyCard at Taipei Restaurants</a>. To ride the MRT without an EasyCard, see <a href=\"/blog-taipei-mrt-credit-card-contactless\">Taipei MRT by Contactless Credit Card</a>. For trip costs, see <a href=\"/blog-taipei-family-budget-cash-card\">Family Budget for Taipei</a>, and find meals on the <a href=\"/map\">Taiwan food map</a>."
+          "html": "To see where restaurants accept EasyCard, read <a href=\"/blog-taipei-restaurant-easycard-payment\">Paying with EasyCard at Taipei Restaurants</a>. To ride the MRT without an EasyCard, see <a href=\"/blog-taipei-mrt-credit-card-contactless\">Taipei MRT by Contactless Credit Card</a>. For trip costs, see <a href=\"/blog-taipei-family-budget-cash-card\">Family Budget for Taipei</a>, and find meals on the <a href=\"/en/map\">Taiwan food map</a>."
         }
       ]
     }
